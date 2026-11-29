@@ -2409,6 +2409,35 @@
       "model": "gemma4:12b",
       "createdAt": "2026-11-28 13:03",
       "note": ""
+    },
+    "W4407241504": {
+      "doi": "10.26803/ijlter.24.1.7",
+      "title": "Exploring Teachers’ Technological Pedagogical Content Knowledge in Utilising Artificial Intelligence (AI) for Teaching",
+      "citedBy": 53,
+      "year": "2025",
+      "status": "skipped",
+      "note": "テーマ外: 本研究は小学校教員全般を対象にAI活用のためのTPACKレベルや属性による差を分析したものであり、算数・数学の学習や指導を特に対象としていないため。",
+      "checkedAt": "2026-11-29 18:00"
+    },
+    "W3140265282": {
+      "doi": "10.31980/plusminus.v1i1.857",
+      "title": "Pendekatan Pendidikan Matematika Realistik terhadap Hasil Belajar Matematika dan Self Confidence Siswa SMP",
+      "citedBy": 53,
+      "year": "2021",
+      "status": "skipped",
+      "note": "タイトルが除外条件に一致",
+      "checkedAt": "2026-11-29 18:00"
+    },
+    "W2953695734": {
+      "doi": "10.29103/ijevs.v1i2.1371",
+      "title": "Improving Student’s Critical Thinking Ability Through Guided Discovery Learning Methods Assisted by Geogebra",
+      "citedBy": 53,
+      "year": "2019",
+      "status": "ready",
+      "titleJa": "GeoGebraを活用した誘導発見学習法による学生の批判的思考力の向上",
+      "model": "gemini-3.6-flash",
+      "createdAt": "2026-11-29 18:01",
+      "note": "Wikipedia の確認に失敗したためリンクなし: Wikipedia APIエラー(429)"
     }
   }
 }

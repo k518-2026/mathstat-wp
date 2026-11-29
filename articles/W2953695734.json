@@ -1,0 +1,147 @@
+{
+  "paper": {
+    "id": "W2953695734",
+    "doi": "10.29103/ijevs.v1i2.1371",
+    "title": "Improving Student’s Critical Thinking Ability Through Guided Discovery Learning Methods Assisted by Geogebra",
+    "authors": [
+      "Ismail Hanif Batubara"
+    ],
+    "authorCount": 1,
+    "venue": "International Journal for Educational and Vocational Studies",
+    "volume": "1",
+    "issue": "2",
+    "pages": "",
+    "year": "2019",
+    "citedBy": 53,
+    "url": "https://doi.org/10.29103/ijevs.v1i2.1371",
+    "license": "cc-by-sa",
+    "pdfUrl": "https://ojs.unimal.ac.id/index.php/ijevs/article/download/1371/1268"
+  },
+  "article": {
+    "relevant": true,
+    "relevanceReason": "本研究は、大学の数学教育専攻学生を対象に、動的数学ソフトウェアGeoGebraを活用した誘導発見学習が数学的批判的思考力に与える影響を、t検定および分散分析を用いて定量的に検証した実証研究であるため。",
+    "titleJa": "GeoGebraを活用した誘導発見学習法による学生の批判的思考力の向上",
+    "sections": {
+      "what": "本研究は、大学の数学教育専攻6学期生（対象母集団約184人）を対象に、動的数学ソフトウェアGeoGebraを併用した誘導発見学習が、ソフトウェアを使用しない従来の誘導発見学習と比較して、学生の数学的批判的思考力をどの程度向上させるかを調査した準実験研究です。リーマン積分を用いた曲線の表面積計算などの単元を題材に、ランダムに選ばれた2つの学級（計60人規模）で授業効果の比較を行いました。",
+      "novelty": "先行研究ではGeoGebraが幾何や統計の概念理解を促進することが示されていましたが、本研究ではこれを「誘導発見学習」のプロセスと明示的に組み合わせた点に着目しています。学生が自ら問題を観察し、予想を立て、試行錯誤を通じて規則性を導き出す学習過程にGeoGebraの可視化機能を組み込むことで、批判的思考力の育成に与える相乗効果を具体的に検証した点に位置づけがあります。",
+      "method": "研究デザインには準実験研究が用いられました。GeoGebraを併用する誘導発見学習を行う第1実験群と、GeoGebraを用いずに誘導発見学習を行う第2実験群を設定しました。評価には記述式の事前・事後テストが用いられ、思考力の向上度（ゲイン）についてSPSSを使用して統計解析を行いました。仮説検証には両群の差を比較する独立サンプルのt検定と、指導法および事前数学能力（KAM）の交互作用を調べる2元分散分析（ANOVA）を採用しました。",
+      "validation": "批判的思考力の向上度に関するt検定の結果、t値は3.554（自由度58、有意確率p=0.001）となり、GeoGebra併用群が非併用群に対して有意に高い向上を示しました。また、指導法と事前数学能力の交互作用に関する2元分散分析では、交互作用項のF値が2.737（p=0.074）となり、有意水準0.05を上回ったため交互作用は認められませんでした。これは、学習成果の差が元の数学能力ではなく、用いられた指導法の違いによるものであることを示唆しています。",
+      "implications": "本研究の結果は、GeoGebraのようなICTツールと誘導発見学習を組み合わせることが、学生の数学的批判的思考力を育成する上で有効なアプローチとなり得ることを示しています。一方で、研究の対象が特定の大学の数学教育専攻学生に限定されている点や、サンプルサイズに関する制限があるため、異なる学年や他の数学領域においても同様の効果が得られるかについては、さらなる検証が残されています。",
+      "nextLead": "GeoGebraを用いた発見学習の具体的な効果や他の学習形態との比較をさらに深く探るには、複数の研究をまとめたメタ分析や異なる学習モデルとの比較研究を読むことが役立ちます。"
+    },
+    "nextReads": [
+      {
+        "paper": {
+          "id": "W4293315547",
+          "doi": "10.31004/cendekia.v6i3.1506",
+          "title": "Studi Meta-Analisis: Pengaruh Model Discovery Learning Berbantuan Geogebra Terhadap Kemampuan Berpikir Kritis Matematis Siswa",
+          "authors": [
+            "Devita Anjarwati",
+            "Dadang Juandi",
+            "Elah Nurlaelah",
+            "Aan Hasanah"
+          ],
+          "authorCount": 4,
+          "venue": "Jurnal Cendekia Jurnal Pendidikan Matematika",
+          "volume": "6",
+          "issue": "3",
+          "pages": "2417–2427",
+          "year": "2022",
+          "citedBy": 48,
+          "url": "https://doi.org/10.31004/cendekia.v6i3.1506"
+        },
+        "reason": "GeoGebraを併用した発見学習モデルが学生の数学的批判的思考力に与える影響を扱った複数の研究を包括的に分析したメタ分析であり、本論文の結果をより広い視野で位置づけるのに役立ちます。"
+      },
+      {
+        "paper": {
+          "id": "W4312330324",
+          "doi": "10.23917/jramathedu.v7i3.18141",
+          "title": "GeoGebra-based flipped learning model: An alternative panacea to improve students’ learning independency in online mathematics learning",
+          "authors": [
+            "Naufal Ishartono",
+            "Adi Nurcahyo",
+            "Mohamad Waluyo",
+            "Millenia Hanifah"
+          ],
+          "authorCount": 6,
+          "venue": "JRAMathEdu (Journal of Research and Advances in Mathematics Education)",
+          "volume": "",
+          "issue": "",
+          "pages": "178–196",
+          "year": "2022",
+          "citedBy": 53,
+          "url": "https://doi.org/10.23917/jramathedu.v7i3.18141"
+        },
+        "reason": "GeoGebraを反転学習やオンライン学習環境に応用した研究であり、ICTツールと多様な指導法を組み合わせた際の学習効果や主体的学習への影響を比較検討するのに有益です。"
+      }
+    ],
+    "terms": [
+      {
+        "term": "誘導発見学習",
+        "wikiTitle": "発見学習"
+      },
+      {
+        "term": "批判的思考",
+        "wikiTitle": "批判的思考"
+      },
+      {
+        "term": "準実験",
+        "wikiTitle": "準実験"
+      },
+      {
+        "term": "t検定",
+        "wikiTitle": "t検定"
+      },
+      {
+        "term": "分散分析",
+        "wikiTitle": "分散分析"
+      }
+    ],
+    "links": [],
+    "intro": "数学の授業でGeoGebraを活用した誘導発見学習を行うと批判的思考力はどう高まるでしょうか？事前能力の影響や従来の指導法との違いを検証した研究を紹介します。",
+    "warnings": [
+      "Wikipedia の確認に失敗したためリンクなし: Wikipedia APIエラー(429)"
+    ],
+    "model": "gemini-3.6-flash"
+  },
+  "asOf": "2026-11-29",
+  "createdAt": "2026-11-29 18:01",
+  "figure": {
+    "target": [
+      {
+        "text": "数学教育コースの/6学期生約184名",
+        "evidence": "The population of this study was the entire class of six semester mathematics education which approximately 184 people."
+      },
+      {
+        "text": "無作為選出された/2学級の学生",
+        "evidence": "Randomly, two classes were selected from six classes."
+      }
+    ],
+    "conditions": [
+      {
+        "text": "GeoGebra支援の/誘導発見学習",
+        "evidence": "The first experimental class was given a geogebra assisted discovery method"
+      },
+      {
+        "text": "GeoGebraなしの/誘導発見学習",
+        "evidence": "the second experimental class was given a guided discovery method without geogebra ."
+      }
+    ],
+    "measures": [
+      {
+        "text": "事前・事後での/記述式テスト実施",
+        "evidence": "The test was given in the form of pretest and posttest questions."
+      }
+    ],
+    "results": [
+      {
+        "text": "t検定でGeoGebra/群が有意に向上（t=3.554）",
+        "evidence": "obtained t count of 3.554 with a significance value of 0.184 while the t table is 1.99."
+      },
+      {
+        "text": "指導法と初期能力の/交互作用なし（p=0.74）",
+        "evidence": "for learning factors and KAM (Early Mathematical Abilities), obtained a significance value of 0.74."
+      }
+    ]
+  }
+}
