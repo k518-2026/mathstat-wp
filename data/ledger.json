@@ -2438,6 +2438,17 @@
       "model": "gemini-3.6-flash",
       "createdAt": "2026-11-29 18:01",
       "note": "Wikipedia の確認に失敗したためリンクなし: Wikipedia APIエラー(429)"
+    },
+    "W2954456153": {
+      "doi": "10.29333/iji.2019.12333a",
+      "title": "Development of a Definition Maps-Based Plane Geometry Module to Improve the Student Teachers’ Mathematical Reasoning Ability",
+      "citedBy": 58,
+      "year": "2019",
+      "status": "ready",
+      "titleJa": "定義マップに基づく平面幾何学モジュールの開発による学生教師の数学的推論能力の向上",
+      "model": "gemma4:12b",
+      "createdAt": "2026-11-30 19:57",
+      "note": "(6) 次に読むべき論文はあるか？ が 336 字"
     }
   }
 }
