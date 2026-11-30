@@ -1,0 +1,90 @@
+{
+  "paper": {
+    "id": "W2954456153",
+    "doi": "10.29333/iji.2019.12333a",
+    "title": "Development of a Definition Maps-Based Plane Geometry Module to Improve the Student Teachers’ Mathematical Reasoning Ability",
+    "authors": [
+      "Risnawati Risnawati",
+      "Dedek Andrian",
+      "Memen Permata Azmi",
+      "Zubaidah Amir MZ"
+    ],
+    "authorCount": 5,
+    "venue": "International Journal of Instruction",
+    "volume": "12",
+    "issue": "3",
+    "pages": "541–560",
+    "year": "2019",
+    "citedBy": 58,
+    "url": "https://doi.org/10.29333/iji.2019.12333a",
+    "license": "",
+    "pdfUrl": "https://doi.org/10.29333/iji.2019.12333a"
+  },
+  "article": {
+    "relevant": true,
+    "relevanceReason": "算数・数学の学習を対象にした量的研究（Ollama gemma4:12b の判定）",
+    "titleJa": "定義マップに基づく平面幾何学モジュールの開発による学生教師の数学的推論能力の向上",
+    "sections": {
+      "what": "この研究は、インドネシアのイスラム大学で数学教育を専攻する学生教師を対象に、平面幾何学における「定義マップ」を用いた学習モジュールを開発し、彼らの数学的推論能力を向上させることを目的としています。特に、四角形の様々な種類（正方形、長方形、ひし形、平行四辺形、凧形、台形）の定義や分類、それらの間の相互関係を理解する能力に焦点を当てています。調査対象は、幾何学の講義を受講している6学期の学生教師97名を含む、複数のクラスで構成されました。",
+      "novelty": "従来の教科書では、四角形の計算問題は提示される一方で、概念的な定義や分類、それらの間の論理的なつながりに関する記述が不足しているという課題がありました。本研究は、学生教師が幾何学の概念を抽象的に理解し、推論を行うための具体的な学習教材として「定義マップ」を導入した点に特徴があります。これは、単なる図形の計算スキルを超えて、幾何学的な構造や分類を体系的に理解するための指導法を提案するものであり、教育現場における概念形成の支援を重視しています。",
+      "method": "研究手法には、教育設計のADDIEモデル（分析、設計、開発、実施、評価）が採用されました。統計的な分析では、まず学習者の幾何学能力をヴァン・ヒーレの思考段階（視覚化、分析、抽象化、演繹、厳密性）に基づいて評価しました。モジュールの有効性を検証するため、モジュールを使用した実験群と使用しなかった対照群に分け、独立標本のt検定を用いて数学的推論能力の差を比較しました。また、データの正規性と等分散性を確認するために、シャピロ・ウィルク検定およびルベーヌ検定がそれぞれ用いられました。",
+      "validation": "開発されたモジュールの妥当性は、専門家および実務家による評価によって確認されました。専門家による評価では、平均スコアが3.83および3.67と高く、非常に実行可能であると判定されました。また、学生向けの質問票やテストの妥当性はアイケン妥当係数を用いて分析され、多くの項目で高い係数が得られました。有効性の検証では、独立標本のt検定の結果、p値が0.000となり、モジュールを使用した群の数学的推論能力が、使用しなかった群よりも有意に高いことが示されました。",
+      "implications": "本研究は、定義マップを用いることで、学生教師が四角形の定義を正確に把握し、それらを論理的に分類・接続する能力が向上する可能性を示唆しています。特に、ヴァン・ヒーレの思考段階において、モジュールを使用した群は抽象化の段階を超え、厳密性の段階にまで到達したことが示されました。一方で、厳密性の段階に到達した学生の割合は44.14%に留まっており、高度な推論能力の習得にはさらなる支援が必要であることも示唆されています。この研究は、概念の体系的な整理が幾何学学習の基礎となることを示しています。",
+      "nextLead": "本研究では、定義マップを用いたモジュールが幾何学の概念理解と推論能力の向上に寄与することが示されました。次に、デジタルツールや他の学習メディアを組み合わせることで、これらの概念形成をさらにどのように促進できるか、あるいは他の数学的スキルとどのように関連するかを探る研究へと進むことが有益です。"
+    },
+    "nextReads": [
+      {
+        "paper": {
+          "id": "W4221104322",
+          "doi": "10.22342/jme.v13i1.pp103-118",
+          "title": "An ePub learning module and students' mathematical reasoning ability: A development study",
+          "authors": [
+            "Wahyu Hidayat",
+            "Euis Eti Rohaeti",
+            "Agie Ginanjar",
+            "Ratu Ilma Indra Putri"
+          ],
+          "authorCount": 4,
+          "venue": "Journal on Mathematics Education",
+          "volume": "13",
+          "issue": "1",
+          "pages": "103–118",
+          "year": "2022",
+          "citedBy": 76,
+          "url": "https://doi.org/10.22342/jme.v13i1.pp103-118"
+        },
+        "reason": "本論文で示された数学的推論能力の向上というテーマを、ePub形式の学習モジュールを用いてさらに具体的に検証しているため、学習メディアの形態による効果の違いを比較する上で非常に価値が高い研究です。"
+      },
+      {
+        "paper": {
+          "id": "W3116796035",
+          "doi": "10.29333/iji.2021.14135a",
+          "title": "The Increasing Self-Efficacy and Self-Regulated through GeoGebra Based Teaching reviewed from Initial Mathematical Ability (IMA) Level",
+          "authors": [
+            "Zetriuslita Zetriuslita",
+            "Nofriyandi Nofriyandi",
+            "Endang Istikomah"
+          ],
+          "authorCount": 3,
+          "venue": "International Journal of Instruction",
+          "volume": "14",
+          "issue": "1",
+          "pages": "587–598",
+          "year": "2021",
+          "citedBy": 67,
+          "url": "https://doi.org/10.29333/iji.2021.14135a"
+        },
+        "reason": "幾何学学習における自己効力感や自己調整学習の側面を、GeoGebraという具体的なデジタルツールを用いて分析しており、本論文の概念形成の支援を技術的にどう補完できるかを知る上で有用です。"
+      }
+    ],
+    "terms": [],
+    "links": [],
+    "intro": "幾何学の概念を「定義マップ」で整理すると、学生の推論能力はどう変わるでしょうか。四角形の分類や論理的つながりを深めるための新しい学習モジュールの開発と、その統計的有効性を検証した研究を紹介します。",
+    "warnings": [
+      "(6) 次に読むべき論文はあるか？ が 336 字"
+    ],
+    "model": "gemma4:12b"
+  },
+  "asOf": "2026-11-30",
+  "createdAt": "2026-11-30 19:57"
+}
