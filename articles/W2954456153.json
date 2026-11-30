@@ -86,5 +86,35 @@
     "model": "gemma4:12b"
   },
   "asOf": "2026-11-30",
-  "createdAt": "2026-11-30 19:57"
+  "createdAt": "2026-11-30 19:57",
+  "figure": {
+    "target": [
+      {
+        "text": "数学教育専攻の/学生教師 97名",
+        "evidence": "The sample in this research was 97 student teachers of the 6th-semester majoring mathematics education."
+      },
+      {
+        "text": "インドネシア/Riau州",
+        "evidence": "State Islamic University of Riau Province, Indonesia"
+      }
+    ],
+    "conditions": [
+      {
+        "text": "モジュール使用群/と未使用群",
+        "evidence": "the class that uses module (experimental group) and the class that does not use module (control group)"
+      }
+    ],
+    "measures": [
+      {
+        "text": "ADDIEモデル/による開発",
+        "evidence": "This research referred to the ADDIE model involving five stages, i.e. analyze, design, develop, implement, and evaluate."
+      }
+    ],
+    "results": [
+      {
+        "text": "独立標本t検定/p < 0.05",
+        "evidence": "the p-value of the Independent-Sample T-Test statistic less than 0.05 (p-value <0.05)."
+      }
+    ]
+  }
 }
