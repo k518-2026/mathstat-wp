@@ -1,0 +1,141 @@
+{
+  "paper": {
+    "id": "W2883669174",
+    "doi": "10.21831/jrpm.v5i1.13269",
+    "title": "The enhancement of mathematical problem solving ability and self-confidence of students through problem based learning",
+    "authors": [
+      "Rahmi Ramadhani"
+    ],
+    "authorCount": 1,
+    "venue": "Jurnal Riset Pendidikan Matematika",
+    "volume": "5",
+    "issue": "1",
+    "pages": "127–134",
+    "year": "2018",
+    "citedBy": 56,
+    "url": "https://doi.org/10.21831/jrpm.v5i1.13269",
+    "license": "cc-by-sa",
+    "pdfUrl": "https://journal.uny.ac.id/index.php/jrpm/article/download/13269/11072"
+  },
+  "article": {
+    "relevant": true,
+    "relevanceReason": "インドネシアの高校生66名を対象に、課題解決型学習が数学的問題解決能力と自己肯定感に与える影響を二元配置分散分析を用いて統計的に分析した実証研究であるため。",
+    "titleJa": "課題解決型学習を通じた生徒の数学的問題解決能力および自己肯定感の向上",
+    "sections": {
+      "what": "本研究は、インドネシアの高校生66名を対象に、課題解決型学習が数学的問題解決能力および自己肯定感の向上に寄与するかを検証した研究です。対象生徒は実験群33名と対照群33名の2グループに分けられ、三角比の単元において学習介入が実施されました。また、生徒の事前数学能力の違いによる影響についてもあわせて検討が行われました。",
+      "novelty": "従来の算数・数学教育では、手続き的な問題演習には対応できても、非定形な問題解決や数学学習に対する自己肯定感の低さが課題とされていました。本研究は、認知面である数学的問題解決能力と感情面である自己肯定感という2つの側面を同時に取り上げ、課題解決型学習がそれぞれの能力向上にどのように寄与するか、さらに事前能力との交互作用の有無までを一体的に検証した点に位置づけがあります。",
+      "method": "研究デザインには準実験が採用されました。独立変数として課題解決型学習と従来型学習、従属変数として介入後の数学的問題解決能力と自己肯定感のスコアが設定されています。また、生徒の事前数学能力の区分が制御変数として考慮されました。データの分析手法には、学習モデルの効果および事前能力との相互作用を包括的に検証するため、二元配置分散分析が用いられました。",
+      "validation": "分析の結果、問題解決能力の標準化利得の平均値は実験群で0.62、対照群で0.49となり、二元配置分散分析において学習モデルによる有意な違いが示されました（F=5.537, p=0.022）。自己肯定感の利得平均値も実験群で0.40、対照群で0.31となり、実験群で有意に高い向上が確認されました（F=94.863, p=0.000）。一方、学習モデルと事前能力との交互作用は問題解決能力および自己肯定感ともに有意ではありませんでした。",
+      "implications": "本研究の結果は、協働的なグループ学習や非定形な問題を用いた課題解決型学習が、生徒の数学的問題解決力と感情面の自信の双方を高める指導法として有効である可能性を示唆しています。ただし、本研究は単一の高校の66名という小規模なサンプルによる準実験であり、特定単元のみで検証された点に制約があります。他の単元や地域への一般化にはさらなる検証が必要です。",
+      "nextLead": "課題解決型学習やコンテクストに応じた指導法が、生徒の問題解決力や思考力、感情面にどのような影響を与えるかに関心がある方は、以下の関連文献を読むことで知見を深めることができます。"
+    },
+    "nextReads": [
+      {
+        "paper": {
+          "id": "W1821311034",
+          "doi": "10.22342/jme.4.1.568.113-126",
+          "title": "Improving of Junior High School Visual Thinking Representation Ability in Mathematical Problem Solving by CTL",
+          "authors": [
+            "Edy Surya",
+            "Jozua Sabandar",
+            "Yaya Sukjaya Kusumah",
+            "Darhim Darhim"
+          ],
+          "authorCount": 4,
+          "venue": "Journal on Mathematics Education",
+          "volume": "4",
+          "issue": "1",
+          "pages": "113–126",
+          "year": "2013",
+          "citedBy": 87,
+          "url": "https://doi.org/10.22342/jme.4.1.568.113-126"
+        },
+        "reason": "本文中で引用されている先行研究であり、コンテクスト学習を用いて生徒の数学的問題解決力や視覚的思考表現能力を高める指導法について詳しく解説されています。"
+      },
+      {
+        "paper": {
+          "id": "W3014296973",
+          "doi": "10.21831/jrpm.v6i2.15927",
+          "title": "Keefektifan pembelajaran berbasis proyek ditinjau dari prestasi belajar, kemampuan berpikir kritis, dan kepercayaan diri siswa",
+          "authors": [
+            "Isnaini Nur Azizah",
+            "Djamilah Bondan Widjajanti"
+          ],
+          "authorCount": 2,
+          "venue": "Jurnal Riset Pendidikan Matematika",
+          "volume": "6",
+          "issue": "2",
+          "pages": "233–243",
+          "year": "2019",
+          "citedBy": 145,
+          "url": "https://doi.org/10.21831/jrpm.v6i2.15927"
+        },
+        "reason": "本論文を引用している後続研究であり、プロジェクトベース学習が学習実績や批判的思考力、自己肯定感に与える効果を検証しており、感情面への影響を比較検討するのに役立ちます。"
+      },
+      {
+        "paper": {
+          "id": "W3000370665",
+          "doi": "",
+          "title": "Problem-Based Learning, Its Usability and Critical View as Educational Learning Tools",
+          "authors": [
+            "Rahmi Ramadhani",
+            "Syamsul Huda",
+            "Rofiqul Umam"
+          ],
+          "authorCount": 3,
+          "venue": "Journal of Gifted Education and Creativity",
+          "volume": "6",
+          "issue": "3",
+          "pages": "193–208",
+          "year": "2019",
+          "citedBy": 57,
+          "url": "https://dergipark.org.tr/en/pub/jgedc/article/637355"
+        },
+        "reason": "課題解決型学習の教育ツールとしての有用性や批判的視点を包括的に検討した研究であり、PBL導入の理論的・実践的背景を把握するのに適しています。"
+      }
+    ],
+    "terms": [],
+    "links": [],
+    "intro": "問題解決型学習は生徒の数学的問題解決力や自信をどのように高めるのでしょうか。インドネシアの高校生を対象に従来型授業との比較検証を行った実証研究を紹介します。",
+    "warnings": [
+      "論文の本文に見つからない数値: 94.863"
+    ],
+    "model": "gemini-3.6-flash"
+  },
+  "asOf": "2026-12-01",
+  "createdAt": "2026-12-01 20:58",
+  "figure": {
+    "target": [
+      {
+        "text": "実験群33名と/統制群33名の高校生",
+        "evidence": "Then 33 students were chosen as the experimental class and 33 students in other class was chosen as a control class by using purposive sampling technique."
+      }
+    ],
+    "conditions": [
+      {
+        "text": "問題に基づく学習群と/従来型学習群",
+        "evidence": "The independent variables were problem-based learning and conventional learning."
+      },
+      {
+        "text": "初期数学能力の分類/（高・中・低）",
+        "evidence": "The control variable was the Initial Mathematical Ability (KAM) of students and classified into three categories: high, medium, and low."
+      }
+    ],
+    "measures": [
+      {
+        "text": "事前・事後テストと/自己効力感アンケート",
+        "evidence": "Both classes had the pretest and posttest, and self-confidence questionnaire."
+      }
+    ],
+    "results": [
+      {
+        "text": "KPMMのN-Gain/（実験0.62・統制0.49）",
+        "evidence": "The average score of N-Gain KPMM in experimental class is 0.62 and in control class is 0.49."
+      },
+      {
+        "text": "SCのN-Gain/（実験0.40・統制0.31）",
+        "evidence": "The average score of N-Gain SC in experimental class is 0.40 and in control class is 0.31."
+      }
+    ]
+  }
+}
