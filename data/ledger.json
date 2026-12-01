@@ -2449,6 +2449,26 @@
       "model": "gemma4:12b",
       "createdAt": "2026-11-30 19:57",
       "note": "(6) 次に読むべき論文はあるか？ が 336 字"
+    },
+    "W2612158961": {
+      "doi": "10.15390/eb.2017.6916",
+      "title": "A New Classification Proposal for Mathematical Literacy Problems",
+      "citedBy": 64,
+      "year": "2017",
+      "status": "skipped",
+      "note": "PDF を取得できない",
+      "checkedAt": "2026-12-01 20:57"
+    },
+    "W2883669174": {
+      "doi": "10.21831/jrpm.v5i1.13269",
+      "title": "The enhancement of mathematical problem solving ability and self-confidence of students through problem based learning",
+      "citedBy": 56,
+      "year": "2018",
+      "status": "ready",
+      "titleJa": "課題解決型学習を通じた生徒の数学的問題解決能力および自己肯定感の向上",
+      "model": "gemini-3.6-flash",
+      "createdAt": "2026-12-01 20:58",
+      "note": "論文の本文に見つからない数値: 94.863"
     }
   }
 }
