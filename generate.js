@@ -1,8 +1,12 @@
 /**
- * 記事を作って貯める（この Windows PC で動かす。タスク スケジューラーから run-generate.cmd 経由）
+ * 記事を作って貯める（この Windows PC で動かす。アプリ SEDAkiji、またはタスク スケジューラーから）
+ *
+ * 役割は2つに分けてある。(1) 作って貯める＝このファイル。要約は手元の Ollama・LM Studio → Gemini → Claude、図は LuaLaTeX（TikZ）。
+ * (2) 投稿する＝GitHub Actions の publish.yml（1日1本）。作る側は投稿の時刻に縛られない。
  *
  *   node generate.js            投稿待ちが config.backlogTarget 本に満たなければ、最大 config.maxPerRun 本作って push する
  *   node generate.js --force    投稿待ちの本数に関係なく1本作る
+ *   node generate.js --max=3    1回に作る上限（既定は config.maxPerRun）
  *   node generate.js --no-git   git pull / push をしない（試すとき）
  *   node generate.js --dry      記事を作ってログに出すだけ。台帳にも書かない
  *   node generate.js --id=W123  その論文だけを記事にする（--dry と組み合わせて試せる）
@@ -49,7 +53,9 @@ async function processPaper(ledger, paper) {
   const base = { doi: paper.doi, title: paper.title, citedBy: paper.citedBy, year: paper.year };
   const skip = (note) => {
     console.log('  飛ばしました: ' + note);
-    if (!DRY) ledger.papers[paper.id] = { ...base, status: store.STATUS.SKIPPED, note, checkedAt: nowStamp() };
+    // via: どこで飛ばしたか。GitHub Actions の IP は出版社に断られやすい。PDF が取れなかっただけの論文は、
+    // 後で手元の PC から取り直せるように印を残す（status を ready 以外にしておけば、投稿待ちには入らない）
+    if (!DRY) ledger.papers[paper.id] = { ...base, status: store.STATUS.SKIPPED, note, checkedAt: nowStamp(), via: process.env.GITHUB_ACTIONS === 'true' ? 'actions' : 'pc' };
     return 'skipped';
   };
 
@@ -126,9 +132,18 @@ function pushToGitHub(touched, figures) {
   const changed = git('diff', '--cached', '--name-only');
   if (!changed) return;
   git('commit', '-m', 'Add articles and figures ' + nowStamp());
-  // Actions が posted.json を push していることがあるので、取り込んでから送る
-  git('pull', '--rebase');
-  git('push');
+  // 投稿する側（publish.yml・announce.yml）が posted.json を push していることがある（触るファイルは別なので衝突はしない）。
+  // 取り込んでから送る。その間にまた push されて弾かれたら、取り込み直してやり直す
+  for (let attempt = 1; ; attempt++) {
+    try {
+      git('pull', '--rebase', '--autostash');   // 作業中の変更（スクリプトの編集など）があっても止まらないように
+      git('push');
+      break;
+    } catch (e) {
+      if (attempt >= 4) throw e;
+      console.warn('push に失敗（' + attempt + ' 回目）。取り込み直してやり直します: ' + String(e.stderr || e.message).split('\n')[0]);
+    }
+  }
   console.log('GitHub に送りました: ' + git('log', '-1', '--format=%h %s'));
 }
 
@@ -161,7 +176,8 @@ async function main() {
   }
   if (figuresMade.made || figuresMade.failed) console.log('図を補いました: 作った ' + figuresMade.made + ' 枚 / 作れなかった ' + figuresMade.failed + ' 枚');
 
-  const quota = FORCE ? 1 : Math.min(config.maxPerRun, config.backlogTarget - backlog);
+  const maxArg = Number((args.find((a) => /^--max=\d+$/.test(a)) || '').slice(6)) || config.maxPerRun;
+  const quota = FORCE ? 1 : Math.min(maxArg, config.backlogTarget - backlog);
   if (quota <= 0) {
     console.log('十分に貯まっているので、今回は作りません。');
     pushToGitHub(0, figuresMade.made);

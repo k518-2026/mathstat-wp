@@ -7,7 +7,7 @@ Google Apps Script 版（PaperIntro / MathStat）の後継です。2026年10月�
 
 | 役割 | 動く場所 | ファイル |
 |---|---|---|
-| 論文を探して記事を作り、貯める | 手元の Windows PC（タスク スケジューラー） | `generate.js` |
+| (1) 論文を探して記事を作り、貯める（1回に最大3本・貯まりが10本に満たない分だけ） | 手元の Windows PC（アプリ SEDAkiji。自動実行はタスク スケジューラー） | `generate.js` |
 | 貯めた記事を WordPress へメールで投稿する（毎朝 5:47 に1本） | GitHub Actions | `publish.js`、`.github/workflows/publish.yml` |
 | WordPress に出た記事を Bluesky で告知する | GitHub Actions | `announce.js`、`.github/workflows/announce.yml` |
 
@@ -59,7 +59,7 @@ WordPress に送る本文には、リンクも URL も入れません（書誌�
 2. `npm install`
 3. `.env.example` を `.env` という名前でコピーし、鍵を入れる（`.env` は GitHub に送られません）
 4. 試す: `node generate.js --dry --force`（記事を1本作ってログに出すだけ）
-5. タスク スケジューラーに `run-generate.cmd` を登録する。ログは `logs\generate-日付.log`
+5. 自動で動かすには、SEDAkiji の「毎日自動で実行する」を使う（`run-generate.cmd` をタスク スケジューラーに登録する従来の方法でもよい。両方は登録しない）。ログは `logs\generate-日付.log`
 
 ## GitHub の準備
 
@@ -82,6 +82,15 @@ Settings → Secrets and variables → Actions に次を登録します。
 | 数値が論文に無い記事が、警告だけで投稿待ちに入った | 論文に無い数値がある記事は、台帳の status を `review` にして投稿待ちに入れない。確かめて直したら `ready` にする。あわせて「p < .001」を「001」と誤読して警告していたのを直した |
 
 確かめていないこと: GitHub Actions 上での実際の動き（`sync-posted.js` は、ローカルに作った偽のリモートで衝突を再現して確かめた）。`review` の記事は人が見るまで貯まる。
+
+## 作る側と投稿する側の分け方（2026-12-06）
+
+- (1) **作って貯める**＝この PC の Windows アプリ **SEDAkiji**（`src\desktop\SEDAkiji`）。要約（言語モデル）と研究の流れ図（TikZ）を作り、GitHub へ送る。中身は `generate.js`
+- (2) **投稿する**＝GitHub Actions だけ。貯めた記事から1日1本を WordPress へ、続けて Bluesky へ（`publish.yml`、`announce.yml`）。言語モデルは使わない
+- 2つは `articles/`・`images/`・`data/ledger.json`（作る側が書く）と `data/posted.json`（投稿する側が書く）で受け渡す
+- いったん「記事づくりも Actions へ」と作ったが（`generate.yml`）、方針を変えて push 前に取りやめ、`_archive\mathstat-wp-generate-yml-2026-12-06` へ移した。理由: 手元の Ollama・LM Studio（無料）を使える、図の LuaLaTeX を Actions に入れずに済む、GitHub に API の鍵を置かずに済む
+- `check-toolchain.js` は、図を描く道具（LuaLaTeX・pdftoppm・pdftotext）が動くかの確認。アプリの「道具の確認」から呼ぶ
+- 台帳の `status` が `review` の記事（論文に無い数値などで人の確かめが要るもの）は、投稿待ちに入らない。アプリの一覧から「投稿待ちに戻す」「対象外にする」を選べる（中身は `set-status.js`）
 
 ## 手で動かす
 
