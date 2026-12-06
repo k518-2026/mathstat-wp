@@ -55,9 +55,16 @@ async function main() {
     if (DRY) { console.log('[--dry] ' + url + '\n' + text); continue; }
     try {
       rec.wpUrl = url;
-      rec.snsUrl = await bluesky.post(text, entry, url);
+      const existing = await bluesky.findExisting(url);
+      if (existing) {
+        rec.snsUrl = existing;
+        rec.note = nowStamp() + ' すでに告知済みだったので、記録だけ補った（二重投稿を防いだ）';
+        console.warn('すでに告知済みです。投稿せず記録だけ補います: ' + existing);
+      } else {
+        rec.snsUrl = await bluesky.post(text, entry, url);
+        console.log('Bluesky に告知しました: ' + rec.snsUrl + '（誘導先 ' + url + '）');
+      }
       rec.announcedAt = nowStamp();
-      console.log('Bluesky に告知しました: ' + rec.snsUrl + '（誘導先 ' + url + '）');
     } catch (e) {
       rec.note = nowStamp() + ' ' + e.message.slice(0, 300);
       console.error('告知に失敗: ' + e.message);

@@ -624,6 +624,58 @@ async function run() {
   check('既知の判定: DOI の大文字小文字を問わない',
         store.isKnown(ledger, { id: 'W9', doi: '10.1/a' }) && !store.isKnown(ledger, { id: 'W9', doi: '10.1/b' }));
 
+  // ---------- posted.json の混ぜ合わせ（2026-12-04・12-05 の衝突の再発防止） ----------
+  const theirs = { A: { wpSentAt: '2026-12-04 05:43', subject: 'a', snsUrl: 'https://bsky.app/profile/x/post/1', announcedAt: '2026-12-04 05:46' },
+                   B: { wpSentAt: '2026-12-05 11:40', subject: 'b' } };
+  const ours = { A: { wpSentAt: '2026-12-04 05:50', subject: 'a', snsUrl: '（告知なし: 3時間待っても RSS に出なかった）' },
+                 B: { wpSentAt: '2026-12-05 11:40', subject: 'b', snsUrl: 'https://bsky.app/profile/x/post/2', announcedAt: '2026-12-05 11:42' },
+                 C: { wpSentAt: '2026-12-06 10:00', subject: 'c' } };
+  const merged = store.mergePosted(theirs, ours);
+  check('混ぜ合わせ: どちらかにだけある記事を残す', Object.keys(merged).join() === 'A,B,C');
+  check('混ぜ合わせ: 本物の告知 URL を「告知なし」の印で上書きしない', merged.A.snsUrl === 'https://bsky.app/profile/x/post/1' && merged.A.announcedAt === '2026-12-04 05:46');
+  check('混ぜ合わせ: 送った時刻は早いほうを残す', merged.A.wpSentAt === '2026-12-04 05:43');
+  check('混ぜ合わせ: 相手に無い告知の記録を足す', merged.B.snsUrl.endsWith('/post/2') && merged.B.announcedAt === '2026-12-05 11:42');
+  check('混ぜ合わせ: 空の値で上書きしない', store.mergePosted({ A: { subject: 'a' } }, { A: { subject: '' } }).A.subject === 'a');
+  check('混ぜ合わせ: 片方が空でも壊れない', Object.keys(store.mergePosted(undefined, { A: { subject: 'a' } })).join() === 'A' && Object.keys(store.mergePosted({ A: {} }, null)).join() === 'A');
+  check('今日の送り済み: 日本時間の日付で判定する',
+        store.sentToday(theirs, '2026-12-05') === 'B' && store.sentToday(theirs, '2026-12-06') === null && store.sentToday({}, '2026-12-06') === null);
+
+  // ---------- 論文が述べていないことの検査（2026-12-06 の過去記事の照合で見つけた誤りの再発防止） ----------
+  const BODY = 'Introduction. The present study had limitations in its scope. In future studies, a wider variety of language abilities should be explored. Conclusion.';
+  const attrArt = (impl, reasons) => ({
+    sections: { ...art.sections, implications: impl },
+    nextReads: (reasons || []).map((r) => ({ paper: { id: 'W9' }, reason: r })), warnings: []
+  });
+  const bad1 = writer.checkAttributions(attrArt('本研究は相関研究です。論文ではより広範な言語スキルや縦断的調査による検証の必要性が指摘されています。'), BODY);
+  check('論文が述べたことにした限界: 本文に無い「縦断」を見つける', bad1.length === 1 && bad1[0].why.includes('縦断'), JSON.stringify(bad1));
+  check('論文が述べた限界は通す（本文に「wider variety」がある）',
+        writer.checkAttributions(attrArt('論文ではより広範な言語スキルを調べる必要性が指摘されています。'), BODY).length === 0);
+  check('論文が「縦断」と書いていれば通す',
+        writer.checkAttributions(attrArt('論文では縦断的調査の必要性が指摘されています。'), BODY + ' A longitudinal design is needed.').length === 0);
+  check('筆者自身の見方（論文を主語にしない文）は対象にしない',
+        writer.checkAttributions(attrArt('縦断的な追跡が今後は望まれます。'), BODY).length === 0);
+  check('次に読む論文: 「本論文が示唆した〜」と、この論文の内容を主張する理由を見つける',
+        writer.checkAttributions(attrArt('', ['後続研究であり、本論文が示唆した動的ソフトウェアによる改善策を検討する上で有益です。', '関連する先行研究です。']), BODY).length === 1);
+  const fixArt = attrArt(('論文の結果は次のとおりです。' + 'あ'.repeat(120) + '。論文では縦断的調査による検証の必要性が指摘されています。'), ['本論文が示唆した改善策を学べます。']);
+  const fixProbs = writer.checkAttributions(fixArt, BODY);
+  const fixed = writer.repairAttributions(fixArt, fixProbs);
+  check('取り除く: 根拠の無い文を削り、理由は無難な文に替える',
+        fixed.fixed === 2 && fixed.unresolved === 0 && !fixArt.sections.implications.includes('縦断') && fixArt.sections.implications.includes('論文の結果') &&
+        !fixArt.nextReads[0].reason.includes('示唆'), JSON.stringify(fixed));
+  const shortArt = attrArt('論文では縦断的調査の必要性が指摘されています。');
+  const shortFixed = writer.repairAttributions(shortArt, writer.checkAttributions(shortArt, BODY));
+  check('取り除くと観点が短くなりすぎる文は、そのまま残して未解決に数える', shortFixed.unresolved === 1 && shortArt.sections.implications.includes('縦断'));
+  const pCheck = (txt, paper) => {
+    const a = { sections: Object.fromEntries(config.sections.map((x) => [x.key, ''])), nextReads: [] };
+    a.sections.validation = txt;
+    return writer.checkNumbers(a, paper);
+  };
+  check('数値の照合: 「p < .001」を「001」と誤読しない',
+        pCheck('有意でした（p < .001）。', 'The difference was significant, p < .001.').length === 0 &&
+        pCheck('有意でした（p < .001）。', 'The difference was significant, p = 0.001.').length === 0 &&
+        pCheck('有意でした（p < .002）。', 'The difference was significant, p < .001.').join() === '.002',
+        pCheck('有意でした（p < .002）。', 'The difference was significant, p < .001.').join());
+
   // ---------- .env ----------
   const tmp = path.join(os.tmpdir(), 'mathstat-env-' + process.pid);
   fs.writeFileSync(tmp, String.fromCharCode(0xFEFF) + 'TEST_KEY_A=abc\r\nTEST_KEY_B="q v"\r\n');

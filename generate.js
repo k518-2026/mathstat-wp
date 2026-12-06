@@ -94,11 +94,14 @@ async function processPaper(ledger, paper) {
     return 'ready';
   }
   store.saveArticle(paper.id, entry);
+  // 論文に無い数値などで人の確かめが要る記事は、投稿待ちに入れない（review）。確かめて直したら status を ready にする
+  const status = article.needsReview ? store.STATUS.REVIEW : store.STATUS.READY;
   ledger.papers[paper.id] = {
-    ...base, status: store.STATUS.READY, titleJa: article.titleJa, model: article.model,
+    ...base, status, titleJa: article.titleJa, model: article.model,
     createdAt: entry.createdAt, note: article.warnings.join(' / ')
   };
-  return 'ready';
+  if (status === store.STATUS.REVIEW) console.warn('  → 人の確かめが要るため、投稿待ちに入れませんでした（台帳の status = review）: ' + paper.id);
+  return status;
 }
 
 /** 恒久的な失敗を記録する（3回で error） */
