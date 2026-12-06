@@ -1,0 +1,111 @@
+{
+  "paper": {
+    "id": "W4315864529",
+    "doi": "10.3389/fpsyg.2022.1044580",
+    "title": "How does mathematical modeling competency affect the creativity of middle school students? The roles of curiosity and guided inquiry teaching",
+    "authors": [
+      "Tian Wang",
+      "Libin Zhang",
+      "Zhiyong Xie",
+      "Jian Liu"
+    ],
+    "authorCount": 4,
+    "venue": "Frontiers in Psychology",
+    "volume": "13",
+    "issue": "",
+    "pages": "1044580",
+    "year": "2023",
+    "citedBy": 59,
+    "url": "https://doi.org/10.3389/fpsyg.2022.1044580",
+    "license": "cc-by",
+    "pdfUrl": "https://www.frontiersin.org/articles/10.3389/fpsyg.2022.1044580/pdf"
+  },
+  "article": {
+    "relevant": true,
+    "relevanceReason": "算数・数学の学習を対象にした量的研究（Ollama gemma4:12b の判定）",
+    "titleJa": "数学的モデリング能力は中学生の創造性にどのように影響するか：好奇心と指導的探究学習の役割",
+    "sections": {
+      "what": "この研究は、中国の東部および西部、都市部および農村部の異なる地域から選ばれた中学1年生4,531人を対象とした大規模な調査です。研究の主な目的は、数学的モデリング能力が中学生の創造性にどのような影響を与えるか、そしてその過程において「好奇心」がどのような媒介的な役割を果たし、「指導的探究学習」という教師の指導法がどのようにその関係を調整するかを明らかにすることです。数学的モデリング能力は、現実の問題を理解し、数理モデルを構築・解決・解釈・検証する一連のサイクルを遂行する能力として捉えられています。",
+      "novelty": "数学的モデリングが創造性の発達に寄与するという先行研究は存在しますが、大規模な評価データに基づいて、数学的モデリング能力、好奇心、創造性の間の具体的な関係を検証した研究は限られていました。本研究の新規性は、単なる相関関係の確認にとどまらず、生徒の心理的特性である「好奇心」を媒介変数として、さらに教師の指導スタイルである「指導的探究学習」を調整変数として組み込んだ複雑なモデルを構築した点にあります。これにより、数学教育における創造性育成のメカニズムをより多角的に捉えようとしています。",
+      "method": "統計手法として、数学的モデリング能力、創造性、好奇心、指導的探究学習の4つの主要変数を測定するためのオンラインテストおよび質問票を用いました。分析では、まず共分散分析等を用いて性別や家庭の社会経済的状況を制御した上で、媒介効果を検証するためにブートストラップ法を用いたプロセス分析を行いました。さらに、好奇心が創造性に与える影響を指導的探究学習がどのように変化させるかを調べるため、交互作用を含む調整効果のモデルを構築しました。これにより、個人の能力や心理的要因だけでなく、教育環境の要因も統合的に分析しています。",
+      "validation": "分析の結果、数学的モデリング能力は創造性と有意な正の相関があることが示されました。ブートストラップ法による分析では、数学的モデリング能力は好奇心を介して創造性に有意な影響を与えることが示され、その媒介効果のサイズは0.108（95%信頼区間 [0.092, 0.126]）でした。また、指導的探究学習のレベルが高い場合、好奇心が創造性に与える正の影響がより強くなることが示されました。具体的には、指導的探究学習が高い条件での傾きは0.51であり、低い条件の0.44よりも大きな影響を示唆しています。",
+      "implications": "本研究は、数学的モデリング能力を養うことが生徒の好奇心を刺激し、それが創造性の向上につながる可能性を示唆しています。指導のあり方としては、教師が単に正解を教えるのではなく、指導的探究学習を通じて生徒に自由な探究の空間を提供することが、好奇心を創造性へと結びつける上で重要である可能性が示されています。一方で、本研究は横断的な調査であるため、因果関係を確定的に断定することはできず、今後は縦断的な調査や、メタ認知能力を含むより詳細な変数の検討が必要であると論文では述べられています。数学教育において、現実の問題へのアプローチを重視する指導が創造性育成の鍵となる可能性があります。",
+      "nextLead": "次には、数学的モデリング能力と創造性の関係をより長期的な視点で捉えるための、縦断的な分析やメタ認知能力との関連を調査した研究へ進むことが推奨されます。"
+    },
+    "nextReads": [
+      {
+        "paper": {
+          "id": "W4400868697",
+          "doi": "10.1007/s11409-024-09397-8",
+          "title": "Longitudinal and reciprocal links between metacognition, mathematical modeling competencies, and mathematics achievement in grades 7–8: A cross-lagged panel analysis",
+          "authors": [
+            "Guohao He",
+            "Hongyi Lin",
+            "Aoxue Su"
+          ],
+          "authorCount": 3,
+          "venue": "Metacognition and Learning",
+          "volume": "19",
+          "issue": "3",
+          "pages": "967–995",
+          "year": "2024",
+          "citedBy": 14,
+          "url": "https://doi.org/10.1007/s11409-024-09397-8"
+        },
+        "reason": "本論文と主題が近い研究として、題名から選びました。内容は原論文でご確認ください。"
+      }
+    ],
+    "terms": [],
+    "links": [],
+    "intro": "数学的モデリング能力は、生徒の好奇心を刺激し、創造性を育む鍵となるのでしょうか。大規模データから見えてきた、指導法と心理的要因の相互作用を探ります。",
+    "warnings": [
+      "論文に根拠が見つからない記述を取り除いた（1件）: 本論文で示唆された数学的モデリング能力と創造性の関係を、メタ認知能力との関連を含…（候補の理由が、この論文の内容を主張している）",
+      "(6) 次に読むべき論文はあるか？ が 115 字"
+    ],
+    "model": "gemma4:12b"
+  },
+  "asOf": "2026-12-06",
+  "createdAt": "2026-12-06 15:15",
+  "figure": {
+    "target": [
+      {
+        "text": "中国の/中学1年生 4,531名",
+        "evidence": "This study used convenience sampling to select 4,531 seventh-grade students from eastern and western, urban and rural areas in China."
+      },
+      {
+        "text": "分析対象/4,531名",
+        "evidence": "After removing incomplete data, we obtained 4,531 valid subjects, including 2,377 boys (52.5%) and 2,154 girls (47.5%)."
+      }
+    ],
+    "conditions": [
+      {
+        "text": "数学的モデリング能力 創造性/好奇心",
+        "evidence": "The online test of mathematical modeling competency was to measure students’ mathematical modeling competency, and the online questionnaire was to measure students’ performance on curiosity, creativity and guided inquiry teaching."
+      },
+      {
+        "text": "指導的探究/指導法",
+        "evidence": "The guided inquiry teaching questionnaire was developed by the RAEQ and contains a total of 5 items (see Appendix B)."
+      }
+    ],
+    "measures": [
+      {
+        "text": "オンラインテスト/調査 （40分制限）",
+        "evidence": "After starting the test, the students completed an online test of mathematical modeling competency (with a time limit of 40 min) and an online questionnaire (which had no time limit)."
+      },
+      {
+        "text": "5段階リッカート尺度 （4つの変数）",
+        "evidence": "The questionnaire uses a five-point Likert scale to calculate the average score of each item as the creativity score (1 = Strongly disagree, 5 = Strongly agree)."
+      }
+    ],
+    "results": [
+      {
+        "text": "好奇心による/媒介効果",
+        "evidence": "mathematical modeling competency significantly positively predicted curiosity (β = 0.19, p < 0.001)."
+      },
+      {
+        "text": "高レベル指導下/の傾き B = 0.51",
+        "evidence": "in the case of high levels of guided inquiry teaching (M + 1SD), the slope is B = 0.51, p < 0.001"
+      }
+    ]
+  }
+}

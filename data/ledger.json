@@ -2469,6 +2469,17 @@
       "model": "gemini-3.6-flash",
       "createdAt": "2026-12-01 20:58",
       "note": "論文の本文に見つからない数値: 94.863"
+    },
+    "W4315864529": {
+      "doi": "10.3389/fpsyg.2022.1044580",
+      "title": "How does mathematical modeling competency affect the creativity of middle school students? The roles of curiosity and guided inquiry teaching",
+      "citedBy": 59,
+      "year": "2023",
+      "status": "ready",
+      "titleJa": "数学的モデリング能力は中学生の創造性にどのように影響するか：好奇心と指導的探究学習の役割",
+      "model": "gemma4:12b",
+      "createdAt": "2026-12-06 15:15",
+      "note": "論文に根拠が見つからない記述を取り除いた（1件）: 本論文で示唆された数学的モデリング能力と創造性の関係を、メタ認知能力との関連を含…（候補の理由が、この論文の内容を主張している） / (6) 次に読むべき論文はあるか？ が 115 字"
     }
   }
 }
