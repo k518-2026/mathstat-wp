@@ -3,7 +3,7 @@
  *
  * GAS 版（PaperIntro/MathStat）の後継。2026-10-04 に役割を2つに分けた。
  *
- *   記事を作る … この Windows PC（generate.js）。手元の Ollama → LM Studio → 外部 API（Gemini → Claude）の順に使う
+ *   記事を作る … この Windows PC（generate.js）。手元の Ollama → 外部 API（Gemini → Claude）の順に使う（LM Studio は2026-12-06 から既定で使わない）
  *   投稿と告知 … GitHub Actions（publish.js / announce.js）。毎朝5時に WordPress へメール投稿し、
  *                RSS に出たのを確かめてから Bluesky で告知する
  *
@@ -77,7 +77,18 @@ module.exports = {
     models: (process.env.OLLAMA_MODELS || 'gemma4:12b,qwen3.5:9b').split(','),   // 環境変数で差し替えて比べられる
     fullTextNumCtx: 40960,         // 全文＋指示＋出力（本文 15万字の上限でも約4万トークン）
     composeNumCtx: 12288,          // 短い問い合わせ（用語の確認・字数の書き直し・テーマの判定）
-    timeoutMs: 15 * 60 * 1000
+    timeoutMs: 15 * 60 * 1000,
+    // 他のアプリも同じ Ollama を使う（2026-12-06 ユーザー指示）。使われている間は仕事を投げず、空くまで待つ（lib/ollama-busy.js）。
+    // 見分け方は /api/ps の expires_at から最後に使われた時刻を逆算するもの。完全ではない（限界は lib/ollama-busy.js の冒頭）
+    waitForIdle: process.env.OLLAMA_WAIT_IDLE !== '0',
+    idleMs: 120 * 1000,                  // 最後に使われてからこれだけ経っていれば、空いているとみなす
+    assumedKeepAliveMs: 5 * 60 * 1000,   // 他のアプリの keep_alive（Ollama の既定は5分）。違うときは環境変数で合わせる
+    keepAlive: '2m',                     // こちらの要求の keep_alive。短くして、終わったらすぐメモリを空ける
+    keepAliveMs: 2 * 60 * 1000,
+    pollMs: 20 * 1000,
+    maxWaitMs: 30 * 60 * 1000,           // これだけ待っても空かなければ、この実行は止める（外部 API へは回さない）
+    // 接続先（IP アドレス）が変わっても、同じネットワークの中で探し直す（lib/ollama-host.js）
+    discover: process.env.OLLAMA_DISCOVER !== '0'
   },
 
   // 2番目: LM Studio など OpenAI 互換の API（/v1/chat/completions）。接続先は .env の LMSTUDIO_HOST（GitHub には載せない）。
@@ -85,6 +96,8 @@ module.exports = {
   // models が空なら、サーバーが返すモデルを順に最大 autoMax 個使う。文脈の長さは読み込むときに決まり、
   // 論文の全文が入りきらなければ 400 になって次の候補へ回る
   lmstudio: {
+    // 2026-12-06: LM Studio のサーバーが無くなったので、既定では使わない。使うときは .env に LMSTUDIO_ENABLED=1
+    enabled: process.env.LMSTUDIO_ENABLED === '1',
     host: process.env.LMSTUDIO_HOST || '',
     // 2026-10-11 の実機での測定（論文の全文を渡し、図の項目を作らせた）:
     //   google/gemma-4-12b-qat       3回中2回で図の項目が作れた。1本 約3〜4分。7.2GB

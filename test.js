@@ -11,6 +11,10 @@ const path = require('path');
 // 手元の2台の接続先は .env に置く（GitHub に載せない）。テストは偽物のサーバーの架空の住所を使う
 process.env.OLLAMA_HOST = 'http://ollama.test:11434';
 process.env.LMSTUDIO_HOST = 'http://lmstudio.test:1234';
+process.env.LMSTUDIO_ENABLED = '1';          // 既定では使わない（2026-12-06）。順番のテストのために、ここでは有効にする
+process.env.OLLAMA_DISCOVER = '0';           // ネットワークの探索は、専用のテストで確かめる
+process.env.OLLAMA_WAIT_IDLE = '0';          // 他のアプリの待ちは、専用のテストで確かめる
+process.env.SEDAKIJI_STATE_DIR = path.join(os.tmpdir(), 'sedakiji-test-' + process.pid);   // 覚えた接続先を本物の場所に書かない
 const config = require('./config');
 const llm = require('./lib/llm');
 const writer = require('./lib/writer');
@@ -675,6 +679,111 @@ async function run() {
         pCheck('有意でした（p < .001）。', 'The difference was significant, p = 0.001.').length === 0 &&
         pCheck('有意でした（p < .002）。', 'The difference was significant, p < .001.').join() === '.002',
         pCheck('有意でした（p < .002）。', 'The difference was significant, p < .001.').join());
+
+  // ---------- Ollama の接続先の追跡と、ほかのアプリの利用中の待ち（2026-12-06 ユーザー指示）----------
+  const oh = require('./lib/ollama-host');
+  const busy = require('./lib/ollama-busy');
+  const fakeNet = (alive, seen) => async (url) => {
+    const h = new URL(url).host;
+    if (seen) seen.push(h);
+    if (!alive[h]) throw new Error('connect ECONNREFUSED');
+    return { ok: true, json: async () => ({ models: alive[h].map((n) => ({ name: n })) }) };
+  };
+  const noRev = async () => '';
+  try { fs.rmSync(process.env.SEDAKIJI_STATE_DIR, { recursive: true, force: true }); } catch { /* 無し */ }
+  const WANT = ['gemma4:12b', 'qwen3.5:9b'];
+
+  const ifs = { Ethernet: [{ address: '192.168.1.10', netmask: '255.255.255.0', family: 'IPv4', internal: false }, { address: '::1', netmask: 'ffff::', family: 'IPv6', internal: false }],
+                Loopback: [{ address: '127.0.0.1', netmask: '255.0.0.0', family: 'IPv4', internal: true }] };
+  const addrs = oh.subnetAddresses(ifs);
+  check('接続先の探索: /24 なら自分を除く 253 台。ループバックと IPv6 は含めない', addrs.length === 253 && !addrs.includes('192.168.1.10') && !addrs.includes('192.168.1.0') && !addrs.includes('192.168.1.255') && addrs.every((a) => a.startsWith('192.168.1.')), addrs.length);
+  const big = oh.subnetAddresses({ E: [{ address: '10.1.2.3', netmask: '255.255.0.0', family: 'IPv4', internal: false }] });
+  check('接続先の探索: /16 のような大きなネットワークは、自分の周りの /22（1,021 台）に絞る', big.length === 1021, big.length);
+
+  // 前回の接続先（10.0.0.5）が消え、同じネットワークの 10.0.0.9 に引っ越した
+  const seenA = [];
+  let found = await oh.resolve('http://10.0.0.5:11434', WANT, { fetchFn: fakeNet({ '10.0.0.9:11434': ['gemma4:12b', 'other'], '10.0.0.8:11434': ['unrelated'] }, seenA), addresses: ['10.0.0.8', '10.0.0.9'], reverse: noRev, probeMs: 50 });
+  check('接続先の探索: IP が変わっても、同じネットワークの中で（使いたいモデルが入っている）サーバーを見つける',
+        found && found.url === 'http://10.0.0.9:11434' && found.via === 'scan', JSON.stringify(found));
+  check('接続先の探索: 見つけた接続先を覚える（GitHub には載らない場所）', oh.loadState().url === 'http://10.0.0.9:11434' && !oh.stateFile().startsWith(__dirname));
+  const seenB = [];
+  found = await oh.resolve('http://10.0.0.5:11434', WANT, { fetchFn: fakeNet({ '10.0.0.9:11434': ['gemma4:12b'] }, seenB), addresses: ['10.0.0.8', '10.0.0.9'], reverse: noRev, probeMs: 50 });
+  check('接続先の探索: 次からは、覚えた接続先を最初に確かめ、探し回らない', found && found.via === 'saved' && seenB.length === 1 && seenB[0] === '10.0.0.9:11434', JSON.stringify([found && found.via, seenB]));
+  found = await oh.resolve('http://10.0.0.9:11434', WANT, { fetchFn: fakeNet({ '10.0.0.7:11434': ['gemma4:12b'] }), addresses: ['10.0.0.7'], reverse: noRev, probeMs: 50 });
+  check('接続先の探索: 覚えた先も消えれば、また探して新しい接続先に更新する', found && found.url === 'http://10.0.0.7:11434' && oh.loadState().url === 'http://10.0.0.7:11434' && found.previous === 'http://10.0.0.9:11434', JSON.stringify(found));
+  found = await oh.resolve('http://10.0.0.7:11434', WANT, { fetchFn: fakeNet({ '10.0.0.3:11434': ['no-wanted-model'] }), addresses: ['10.0.0.3'], reverse: noRev, probeMs: 50 });
+  check('接続先の探索: 使いたいモデルが入っていないサーバーは、探して見つけても採らない（見つからなければ null）', found === null, JSON.stringify(found));
+  found = await oh.resolve('http://10.0.0.7:11434', WANT, { fetchFn: fakeNet({ '10.0.0.3:11434': ['gemma4:12b'] }), addresses: ['10.0.0.3'], reverse: noRev, probeMs: 50, noScan: true });
+  check('接続先の探索: noScan のときはネットワークの中を探さない', found === null);
+
+  // 利用中の見分け（/api/ps の expires_at から、最後に使われた時刻を逆算する）
+  const NOW = Date.parse('2026-12-06T12:00:00Z');
+  const cfgB = { keepAliveMs: 120000, assumedKeepAliveMs: 300000, idleMs: 120000, toleranceMs: 15000, pollMs: 20000, maxWaitMs: 60000 };
+  const ps = (name, plusMs) => ({ models: [{ name, expires_at: new Date(NOW + plusMs).toISOString() }] });
+  check('利用中: 他のアプリが30秒前に使ったモデル（expires_at が 4分30秒先）は、使用中', busy.judge(ps('gemma4:12b', 270000), NOW, {}, cfgB).busy === true);
+  check('利用中: 3分前に使ったきりのモデル（expires_at が 2分先）は、空いている', busy.judge(ps('gemma4:12b', 120000), NOW, {}, cfgB).busy === false);
+  check('利用中: 使用中なら、あと何ミリ秒で空くとみなせるかを返す（30秒前に使用 → 約90秒）', busy.judge(ps('x', 270000), NOW, {}, cfgB).idleInMs === 90000, busy.judge(ps('x', 270000), NOW, {}, cfgB).idleInMs);
+  check('利用中: 自分が30秒前に使い終えただけ（expires_at が自分の keep_alive どおり 90秒先）なら、空いている',
+        busy.judge(ps('gemma4:12b', 90000), NOW, { 'gemma4:12b': NOW - 30000 }, cfgB).busy === false);
+  check('利用中: 自分が使い終えたあとに expires_at が延びていれば、ほかのアプリが使った → 使用中',
+        busy.judge(ps('gemma4:12b', 280000), NOW, { 'gemma4:12b': NOW - 30000 }, cfgB).busy === true);
+  check('利用中: 別のモデルを他のアプリが使っているときも、使用中と見る', busy.judge({ models: [{ name: 'gemma4:12b', expires_at: new Date(NOW + 60000).toISOString() }, { name: 'other:7b', expires_at: new Date(NOW + 290000).toISOString() }] }, NOW, { 'gemma4:12b': NOW - 60000 }, cfgB).model === 'other:7b');
+  check('利用中: keep_alive が無期限のモデル、何も読み込まれていない状態は、空いているとみなす',
+        busy.judge(ps('a', 100 * 24 * 3600 * 1000), NOW, {}, cfgB).busy === false && busy.judge({ models: [] }, NOW, {}, cfgB).busy === false && busy.judge({}, NOW, {}, cfgB).busy === false);
+  let clock = NOW, polls = 0, slept = 0;
+  let r = await busy.waitUntilIdle(async () => { polls++; return { ps: polls <= 2 ? ps('m', 290000) : { models: [] }, serverNow: clock }; }, {}, cfgB,
+                                   { now: () => clock, sleep: async (ms) => { slept += ms; clock += ms; }, log: () => {} });
+  check('利用中: 使われている間は待ち、空いたら返る', r.busy === false && polls === 3 && slept > 0, JSON.stringify([r, polls, slept]));
+  clock = NOW;
+  r = await busy.waitUntilIdle(async () => ({ ps: ps('m', 290000), serverNow: clock }), {}, cfgB, { now: () => clock, sleep: async (ms) => { clock += ms; }, log: () => {} });
+  check('利用中: 最長の待ち時間を超えたら、あきらめて返す', r.busy === true && r.gaveUp === true && r.waitedMs >= cfgB.maxWaitMs, JSON.stringify(r));
+
+  // llm: 他のアプリが使い続けていたら、仕事を投げず、外部 API にも回さない
+  config.ollama.waitForIdle = true;
+  const savedWait = config.ollama.maxWaitMs, savedPoll = config.ollama.pollMs;
+  config.ollama.maxWaitMs = 0;
+  llm.reset();
+  setEnv({ GEMINI_API_KEY: 'G', ANTHROPIC_API_KEY: 'A' });
+  const sawPaths = [];
+  const calls9 = fakeFetch((url, opts) => {
+    const u = new URL(url);
+    sawPaths.push(u.host + u.pathname);
+    if (u.host === OLLAMA) {
+      if (u.pathname === '/api/tags') return OLLAMA_MODELS;
+      if (u.pathname === '/api/ps') return { body: { models: [{ name: 'gemma4:12b', expires_at: new Date(Date.now() + 290000).toISOString() }] } };
+      return { body: { message: { content: JSON.stringify({ ok: 1 }) }, done_reason: 'stop' } };
+    }
+    return geminiOk({ ok: 3 });
+  });
+  let busyErr = null;
+  try { await llm.generateJson([{ text: 'x' }], SCHEMA_OK); } catch (e) { busyErr = e; }
+  check('利用中: 他のアプリが Ollama を使い続けていれば、/api/chat を呼ばず、Gemini・Claude にも回さずに止める（transient）',
+        busyErr && busyErr.ollamaBusy === true && busyErr.transient === true && !sawPaths.includes(new URL(config.ollama.host).host + '/api/chat') && !sawPaths.some((p) => /googleapis/.test(p)), JSON.stringify([busyErr && busyErr.message, sawPaths]));
+  // 空いていれば、keep_alive を付けて投げ、使い終えた時刻を覚える
+  config.ollama.maxWaitMs = savedWait;
+  llm.reset();
+  const bodies = [];
+  fakeFetch((url, opts) => {
+    const u = new URL(url);
+    if (u.pathname === '/api/tags') return OLLAMA_MODELS;
+    if (u.pathname === '/api/ps') return { body: { models: [] } };
+    bodies.push(JSON.parse(opts.body));
+    return { body: { message: { content: JSON.stringify({ ok: 1 }) }, done_reason: 'stop' } };
+  });
+  out = await llm.generateJson([{ text: 'x' }], SCHEMA_OK);
+  check('利用中: 空いていれば投げる。keep_alive を付け（終わったらすぐ空ける）、自分が使い終えた時刻を覚える',
+        out.ok === 1 && bodies.length === 1 && bodies[0].keep_alive === config.ollama.keepAlive && typeof llm.state.ollamaOwn['gemma4:12b'] === 'number');
+  config.ollama.waitForIdle = false;
+  config.ollama.pollMs = savedPoll;
+
+  // LM Studio は既定では使わない（サーバーが無くなった）
+  config.lmstudio.enabled = false;
+  llm.reset();
+  setEnv({});
+  fakeFetch((url) => { const u = new URL(url); if (u.pathname === '/api/tags') return OLLAMA_MODELS; return { body: { message: { content: '{}' } } }; });
+  check('LM Studio: 有効にしない限り、候補に入れず、接続もしない', (await llm.candidates()).every((c) => !/LM Studio/.test(c.label)));
+  config.lmstudio.enabled = true;
+  check('設定: LM Studio は既定では無効（.env に LMSTUDIO_ENABLED=1 のときだけ使う）', (() => { const keep = process.env.LMSTUDIO_ENABLED; process.env.LMSTUDIO_ENABLED = ''; delete require.cache[require.resolve('./config')]; const c = require('./config'); process.env.LMSTUDIO_ENABLED = keep; delete require.cache[require.resolve('./config')]; return c.lmstudio.enabled === false; })());
 
   // ---------- .env ----------
   const tmp = path.join(os.tmpdir(), 'mathstat-env-' + process.pid);

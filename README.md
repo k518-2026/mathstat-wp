@@ -17,7 +17,7 @@ Google Apps Script 版（PaperIntro / MathStat）の後継です。2026年10月�
 2. 本文の PDF を取り、`pdftotext` で文字にする
 3. 言語モデルに6観点の記事を書かせる。論文の全文を1回で読ませる。使う順番は次のとおり（記事も図も短い問い合わせも同じ順）
    1. **Ollama**（接続先は `.env` の `OLLAMA_HOST`。モデルは `gemma4:12b`、次に `qwen3.5:9b`。無料・手元）
-   2. **LM Studio など OpenAI 互換の API**（接続先は `.env` の `LMSTUDIO_HOST`。モデルは `google/gemma-4-12b-qat`、次に `google/gemma-4-26b-a4b-qat`。入っていなければサーバーが返すモデルを順に最大2個）
+   2. （2026-12-06 から既定では使わない。サーバーが無くなった。`.env` に `LMSTUDIO_ENABLED=1` のときだけ）**LM Studio など OpenAI 互換の API**（接続先は `.env` の `LMSTUDIO_HOST`。モデルは `google/gemma-4-12b-qat`、次に `google/gemma-4-26b-a4b-qat`。入っていなければサーバーが返すモデルを順に最大2個）
    3. **外部 API**: Gemini（無料。`gemini-3.6-flash` → `gemini-3.8-flash` → `gemini-3.5-flash` → `gemini-3.7-flash` の順。混雑・上限なら次のモデルへ）→ Claude（従量課金。`claude-sonnet-5`、effort は medium）。手元の2台が起動していないときの第3候補
    手元の2台は、起動していなければ（届かなければ）その実行では飛ばして次へ回します。
 4. 手元のモデルが書いた記事は、数値が論文の本文にあるかをプログラムで照合し、無ければ使わず次の候補で書き直します。
@@ -107,3 +107,12 @@ Settings → Secrets and variables → Actions に次を登録します。
 ## ライセンス
 
 MIT（`LICENSE.txt`）
+
+## Ollama の使い方（2026-12-06 ユーザー指示）
+
+- 順番は Ollama → 外部 API（Gemini → Claude）。LM Studio は既定では使わない。
+- **ほかのアプリも同じ Ollama を使う**ので、使われている間は仕事を投げず、空くまで待つ（`lib/ollama-busy.js`）。最長 30 分待って空かなければ、その実行は止める（外部 API へは回さない。次の実行で取り直す）。
+  見分け方は `/api/ps` の `expires_at` から「最後に使われた時刻」を逆算するもので、完全ではない。他のアプリの 1 回の処理が 2 分を超えると、途中から「空いている」と見えることがある。他のアプリの keep_alive が 5 分でなければ `config.js` の `assumedKeepAliveMs` を合わせる。
+  こちらの要求は `keep_alive: 2m` で投げる（終わったらすぐメモリを空ける）。
+- **接続先（IP アドレス）が変わっても追いかける**（`lib/ollama-host.js`）。前回の接続先 → `.env` の `OLLAMA_HOST` → 名前の引き直し → この PC のネットワーク（最大 /22）を同じポートで探す、の順。探して見つけたものは、使うモデルが入っているときだけ採り、`%APPDATA%\SEDAkiji\ollama-host.json` に覚える（GitHub には載らない）。
+  別のネットワーク（ルーターの外）は探さない。`node ollama-check.js` か、アプリの「道具の確認」で確かめられる。`OLLAMA_DISCOVER=0` で探索を切る。
