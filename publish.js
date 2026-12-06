@@ -3,6 +3,7 @@
  *
  *   node publish.js          図のある、いちばん古い投稿待ちを1本送り、data/posted.json に記録する
  *   node publish.js --dry    送らずに、件名と本文をログに出す
+ *   node publish.js --force  今日（日本時間）すでに送っていても、もう1本送る（通常は1日1本で何もしない）
  *   node publish.js <論文ID>  その記事を送る（順番を飛ばしたいとき）
  *
  * 投稿待ちが無いときは終了コード 1 で終わる（PC が止まって記事が尽きたことに気づけるように）。
@@ -19,11 +20,21 @@ const { nowStamp } = require('./lib/text');
 
 const args = process.argv.slice(2);
 const DRY = args.includes('--dry');
+const FORCE = args.includes('--force');
 const pick = args.find((a) => !a.startsWith('--'));
 
 async function main() {
   const ledger = store.loadLedger();
   const posted = store.loadPosted();
+
+  // 1日1本（日本時間）。予備の時刻にも動くので、すでに送っていれば何もせず正常に終える。
+  // 手で動かすとき（Actions の force・論文IDの指定・--dry）は、この確認をしない
+  const today = nowStamp().slice(0, 10);
+  const already = store.sentToday(posted, today);
+  if (already && !FORCE && !pick && !DRY) {
+    console.log('今日（' + today + '）はすでに送っています: ' + already + '（' + posted[already].wpSentAt + '）。何もしません。');
+    return;
+  }
   const waiting = store.queue(ledger, posted);
   console.log('投稿待ち ' + waiting.length + ' 本');
 
