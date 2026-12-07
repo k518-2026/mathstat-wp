@@ -1,0 +1,143 @@
+{
+  "paper": {
+    "id": "W4392198643",
+    "doi": "10.18421/tem131-58",
+    "title": "How do Math Anxiety and Self-Confidence Affect Mathematical Problem Solving?",
+    "authors": [
+      "Reny Wahyuni",
+      "Dwi Juniati",
+      "Pradnyo Wijayanti"
+    ],
+    "authorCount": 3,
+    "venue": "TEM Journal",
+    "volume": "",
+    "issue": "",
+    "pages": "550–560",
+    "year": "2024",
+    "citedBy": 53,
+    "url": "https://doi.org/10.18421/tem131-58",
+    "license": "cc-by-nc-nd",
+    "pdfUrl": "https://www.temjournal.com/content/131/TEMJournalFebruary2024_550_560.pdf"
+  },
+  "article": {
+    "relevant": true,
+    "relevanceReason": "中学生106名を対象に、数学不安と自信が幾何の問題解決能力に与える影響を重回帰分析および質的調査により分析した実証研究であるため。",
+    "titleJa": "数学不安と自信は数学の問題解決にどのように影響するか？",
+    "sections": {
+      "what": "本研究は、中学生（13〜15歳）106名を対象に、感情的な側面である「数学不安」と「自己自信」が図形領域の問題解決能力にどのような影響を与えるかを調査した研究です。質問紙調査によるデータと、ポリアの段階に基づく問題解決テストを組み合わせて分析を行いました。さらに、定量的な分析結果を補完し、思考プロセスを深く探るため、特定の条件を満たす生徒への半構造化インタビューを交えた混合研究法（順次説明的デザイン）が用いられています。",
+      "novelty": "先行研究では、数学不安や自信といった感情的要因と数学成績全般や認知力との関連、あるいは教員候補者を対象とした研究が中心でした。それに対し本研究は、中学校段階の生徒に焦点を当て、幾何領域の具体的な問題解決プロセスとこれらの感情的要因を直接結びつけて分析した点に位置づけ上の特徴があります。定量的分析で全体的な影響率を示すだけでなく、質的分析によって不安や自信の高低が解法の各段階にどう表れるかを示しています。",
+      "method": "手法には、重回帰分析と質的インタビューを組み合わせた混合研究法が選ばれました。まず、独立変数として数学不安（15項目）と自己自信（34項目）、従属変数として図形問題解決テストの得点を設定し、複数変数が同時に与える影響を検討するため重回帰分析を実施しました。古典的仮定（正規性、等分散性、多重共線性がないことなど）を満たしていることを確認した上で分析が進められました。その後、高不安・低自信と低不安・高自信の代表的な生徒を選び、問題解決手順の違いを質的に分析しました。",
+      "validation": "検証の結果、重回帰分析において数学不安と自信は図形問題解決能力に統計的に有意な影響を示し（R = 0.476, p = 0.000）、決定係数は0.226であり分散の22.6%を説明することが確認されました。個別には、数学不安が負の影響（p = 0.000）、自信が正の影響（p = 0.036）を与えていました。質的分析では、低不安・高自信の生徒が問題を体系的に整理し解法手順を再確認できたのに対し、高不安・低自信の生徒は途中で行き詰まり、最後まで解答を完了できず見直しも不十分になる傾向が観察されました。",
+      "implications": "本研究結果は、中学校での図形指導において単に解法手順を教えるだけでなく、生徒の不安を軽減し自信を高めるような感情面への配慮が重要である可能性を示唆しています。ただし、本研究は回帰分析に基づくものであり、感情的要因が成績を直接改善させる因果関係までは断定できません。また、サンプル規模が106名と限定的であり、特定の問題形式に基づいているため、一般的な指導法への適用にはさらなる検証が必要であると考えられます。",
+      "nextLead": "数学不安が学習成果や認知機能に及ぼす影響について理解を深めるため、感情的要因とワーキングメモリなど認知リソースの関連を調べた研究や、感情と成績の相互関係を検証した縦断研究へと読み進めるとよいでしょう。"
+    },
+    "nextReads": [
+      {
+        "paper": {
+          "id": "W1997301264",
+          "doi": "10.5951/jresematheduc.21.1.0033",
+          "title": "The Nature, Effects, and Relief of Mathematics Anxiety",
+          "authors": [
+            "Ray Hembree"
+          ],
+          "authorCount": 1,
+          "venue": "Journal for Research in Mathematics Education",
+          "volume": "21",
+          "issue": "1",
+          "pages": "33–46",
+          "year": "1990",
+          "citedBy": 2970,
+          "url": "https://doi.org/10.5951/jresematheduc.21.1.0033"
+        },
+        "reason": "数学不安の性質や学習効果、軽減法に関する多数の研究を統合したメタ分析であり、感情的要因が数学学習に与える影響の全体像を把握するのに役立ちます。"
+      },
+      {
+        "paper": {
+          "id": "W2517016476",
+          "doi": "10.1111/cdev.12704",
+          "title": "Achievement Emotions and Academic Performance: Longitudinal Models of Reciprocal Effects",
+          "authors": [
+            "Reinhard H. Pekrun",
+            "Stephanie Lichtenfeld",
+            "Herbert W. Marsh",
+            "Kou Murayama"
+          ],
+          "authorCount": 5,
+          "venue": "Child Development",
+          "volume": "88",
+          "issue": "5",
+          "pages": "1653–1670",
+          "year": "2017",
+          "citedBy": 1519,
+          "url": "https://doi.org/10.1111/cdev.12704"
+        },
+        "reason": "達成感情と学業成績との相互的な影響を縦断データによって検証した研究であり、本研究の回帰分析結果を時間の経過を踏まえて捉え直す参考になります。"
+      },
+      {
+        "paper": {
+          "id": "W2048414631",
+          "doi": "10.3758/bf03194059",
+          "title": "Working memory, math performance, and math anxiety",
+          "authors": [
+            "Mark H. Ashcraft",
+            "Jeremy A. Krause"
+          ],
+          "authorCount": 2,
+          "venue": "Psychonomic Bulletin & Review",
+          "volume": "14",
+          "issue": "2",
+          "pages": "243–248",
+          "year": "2007",
+          "citedBy": 1365,
+          "url": "https://doi.org/10.3758/bf03194059"
+        },
+        "reason": "数学不安が問題解決時にワーキングメモリなどの認知資源にどう影響するかを扱っており、本研究で観察された思考プロセスの違いを認知面から考察するのに適しています。"
+      }
+    ],
+    "terms": [],
+    "links": [],
+    "intro": "数学の問題を解くとき、不安や自分への自信はどのように影響するのでしょうか。中学生106名のデータから、感情面が図形問題の解決に果たす役割を読み解きます。",
+    "warnings": [],
+    "model": "gemini-3.6-flash"
+  },
+  "asOf": "2026-12-07",
+  "createdAt": "2026-12-07 18:40",
+  "figure": {
+    "target": [
+      {
+        "text": "13歳から15歳の/生徒106名",
+        "evidence": "The random sampling approach was utilized in this study, and the sample comprised 106 students aged 13 to 15."
+      }
+    ],
+    "conditions": [
+      {
+        "text": "数学不安と自信",
+        "evidence": "This study aims to 1) determine the effect of math anxiety and selfconfidence on geometry problem-solving abilities"
+      },
+      {
+        "text": "図形問題の/解決能力",
+        "evidence": "This study aims to 1) determine the effect of math anxiety and selfconfidence on geometry problem-solving abilities"
+      }
+    ],
+    "measures": [
+      {
+        "text": "質問紙調査と/図形問題のテスト",
+        "evidence": "One hundred and six junior high school students filled out a math anxiety questionnaire, and self-confidence questionnaire, then answered a geometry problem-solving test."
+      },
+      {
+        "text": "定性的データを得る/半構造化面接",
+        "evidence": "semistructured interviews were used to obtain qualitative data to explain in further depth the problem solving of students"
+      }
+    ],
+    "results": [
+      {
+        "text": "重回帰分析結果/（R=0.476, p=0.000）",
+        "evidence": "The results demonstrate that math anxiety and self-confidence influenced geometry problem-solving (R = 0.476; p = 0.000) and contributed 22.6% based on the value of R-square."
+      },
+      {
+        "text": "決定係数による/説明率（22.6%）",
+        "evidence": "The results demonstrate that math anxiety and self-confidence influenced geometry problem-solving (R = 0.476; p = 0.000) and contributed 22.6% based on the value of R-square."
+      }
+    ]
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "paper": {
+    "id": "W4280598612",
+    "doi": "10.1371/journal.pone.0266363",
+    "title": "Assessing the attitude and problem-based learning in mathematics through PLS-SEM modeling",
+    "authors": [
+      "Samina Zamir",
+      "Yang Zhang",
+      "Hao Wen-wu",
+      "Uzma Sarwar"
+    ],
+    "authorCount": 4,
+    "venue": "PLoS ONE",
+    "volume": "17",
+    "issue": "5",
+    "pages": "e0266363",
+    "year": "2022",
+    "citedBy": 54,
+    "url": "https://doi.org/10.1371/journal.pone.0266363",
+    "license": "cc-by",
+    "pdfUrl": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0266363&type=printable"
+  },
+  "article": {
+    "relevant": true,
+    "relevanceReason": "パキスタンの公立中学校生徒600名と教師35名を対象に、数学に対する態度と問題解決型学習についてPLS-SEM等の統計手法を用いて分析した実証研究であるため。",
+    "titleJa": "PLS-SEMモデリングによる数学における態度と問題解決型学習の評価",
+    "sections": {
+      "what": "パキスタンのラワルピンディ地区にある農村部の公立中学校生徒600名と数学教師35名を対象に、数学に対する生徒の態度と問題解決型学習（PBL）における学習到達度との関係を検証した研究です。調査では質問紙を用いてデータを収集し、生徒の数学に対する態度（学習への自信、数学の価値、動機付け、楽しさ）および教師によるPBLの効果認識（学習到達度、長所、困難さ）が、問題解決型学習に対する生徒の態度に与える影響を分析することを目的としています。",
+      "novelty": "数学学習における態度は重要な要素として研究されてきましたが、本研究は特に都市部に比べて成績が低い傾向にある農村部の中学校を対象に設定した点に独自性があります。また、生徒の態度に関する変数だけでなく、教師側のPBL指導における評価や実感（指導上の長所や困難さなど）も含めて多面的に捉え、これらを偏最小二乗構造方程式モデリング（PLS-SEM）を用いて総合的にモデル化した点が先行研究に対する貢献として示されています。",
+      "method": "分析にはSPSS 23およびAmos 23を使用し、偏最小二乗構造方程式モデリング（PLS-SEM）を適用しています。データ分布の仮定を必要としない柔軟なモデル化が可能なため選ばれました。分析は生徒モデルと教師モデルの2段階で行われています。生徒モデルでは数学学習の自信、数学の価値、楽しさ、動機付けの4構成概念（46指標）を設定し、教師モデルでは問題解決学習と到達度、長所、困難さの3構成概念（22指標）を設定して、問題解決型学習に対する態度への影響を構造モデルで検証しました。",
+      "validation": "仮説検証の結果、生徒モデルにおいて学習への自信（標準化係数0.11）、数学の価値（0.12）、動機付け（0.09）は、問題解決型学習に対する態度に有意な正の影響を与えることが示され仮説が採択されました。一方で、楽しさは有意な影響を示さず仮説は棄却されました（p = 0.584）。また教師モデルでは、到達度（0.11）、長所（0.03）、困難さ（0.11）のすべての構成概念が、生徒の態度に対して有意な正の影響を及ぼすことが確認されました。",
+      "implications": "本研究の結果は、数学に対する自信や価値観、動機付けを高めるアプローチが問題解決型学習への前向きな態度を促進する可能性を示唆しています。一方で、単に楽しさを感じさせるだけでは十分な効果が得られない可能性も示されています。指導者はPBLの導入に伴う時間的制約や学習者の個人差といった困難さにも配慮しつつ、適切な教授法を取り入れることが求められます。",
+      "nextLead": "本研究の知見をふまえ、数学指導が生徒の態度や達成度に与える具体的な影響や、本研究で用いられた分析手法の教育分野における応用事例について関心を深めるための展開が考えられます。"
+    },
+    "nextReads": [
+      {
+        "paper": {
+          "id": "W4319264452",
+          "doi": "10.29333/ejmste/12938",
+          "title": "The effect of teaching conceptual knowledge on students’ achievement, anxiety about, and attitude toward mathematics",
+          "authors": [
+            "Yusuf Fakhraddin Hussein",
+            "Csaba Csíkos"
+          ],
+          "authorCount": 2,
+          "venue": "Eurasia Journal of Mathematics Science and Technology Education",
+          "volume": "19",
+          "issue": "2",
+          "pages": "em2226",
+          "year": "2023",
+          "citedBy": 108,
+          "url": "https://doi.org/10.29333/ejmste/12938"
+        },
+        "reason": "数学指導が到達度や態度、不安に及ぼす影響を実証的に検討しており、本論文のテーマである数学への態度や学力向上と直接関連する研究として有用です。"
+      },
+      {
+        "paper": {
+          "id": "W4411763561",
+          "doi": "10.1177/21582440251345950",
+          "title": "Analyzing the Implementation of PLS-SEM in Educational Technology Research: A Review of the Past 10 Years",
+          "authors": [
+            "Servet Demir",
+            "Muhammet Uşak"
+          ],
+          "authorCount": 2,
+          "venue": "SAGE Open",
+          "volume": "15",
+          "issue": "2",
+          "pages": "",
+          "year": "2025",
+          "citedBy": 134,
+          "url": "https://doi.org/10.1177/21582440251345950"
+        },
+        "reason": "教育分野における偏最小二乗構造方程式モデリング（PLS-SEM）の過去10年間の活用状況を総括しており、本論文で採用された分析手法の広がりを理解するのに適しています。"
+      }
+    ],
+    "terms": [
+      {
+        "term": "SPSS",
+        "wikiTitle": "SPSS"
+      },
+      {
+        "term": "Amos",
+        "wikiTitle": "Amos (ソフトウェア)"
+      }
+    ],
+    "links": [
+      {
+        "term": "SPSS",
+        "title": "SPSS",
+        "url": "https://ja.wikipedia.org/wiki/SPSS"
+      }
+    ],
+    "intro": "数学嫌いを克服する鍵はどこにあるのでしょうか。中学生600名と教師のデータから、問題解決型学習への態度や自信、動機付けが学習成果に与える影響をPLS-SEMで分析した研究を紹介します。",
+    "warnings": [
+      "論文に根拠が見つからない記述を取り除いた（1件）: ただし、本研究は特定地域の農村部公立校を対象とした調査であり、他地域への一般化に…（本文に見つからない語: 一般化）"
+    ],
+    "model": "gemini-3.6-flash"
+  },
+  "asOf": "2026-12-07",
+  "createdAt": "2026-12-07 18:38",
+  "figure": {
+    "target": [
+      {
+        "text": "パキスタンの/中学生600名",
+        "evidence": "The selected study group contained 600 students and 35 teachers from rural public secondary schools in District Rawalpindi, Pakistan."
+      },
+      {
+        "text": "パキスタンの/数学教師35名",
+        "evidence": "In these schools, 600 mathematics (female, male) students and 35 mathematics teachers applied problem-based learning methods in their classes."
+      }
+    ],
+    "conditions": [
+      {
+        "text": "数学学習への/自信の強さ",
+        "evidence": "H1: Confidence in Learning Mathematics Scale is positively influenced to Student’s Attitude Toward Problem-Based Learning."
+      },
+      {
+        "text": "問題解決学習と/生徒の達成度",
+        "evidence": "H5: Problem-solving learning and students’ achievements positively influence Student’s Attitude Toward Problem-Based Learning."
+      }
+    ],
+    "measures": [
+      {
+        "text": "生徒と教師への/質問紙調査",
+        "evidence": "The data collection was done using questionnaires from students and teachers and collected data analyzed by SPSS 23 and Amos 23."
+      }
+    ],
+    "results": [
+      {
+        "text": "PLS-SEMによる/生徒の否定的な態度",
+        "evidence": "The results of the PLS-SEM students’ model show a negative attitude towards mathematics."
+      },
+      {
+        "text": "楽しさ尺度の/影響を棄却",
+        "evidence": "But the Attitude Toward Enjoyment in Mathematics Scale (AE) was rejected, and it did not significantly affect the ATPBL."
+      },
+      {
+        "text": "教師モデルによる/生徒達成度への影響",
+        "evidence": "The teachers’ PLS-SEM model showed the Effects of using problem-based learning (PBL) on students’ achievements."
+      }
+    ]
+  }
+}

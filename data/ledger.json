@@ -2480,6 +2480,89 @@
       "model": "gemma4:12b",
       "createdAt": "2026-12-06 15:15",
       "note": "論文に根拠が見つからない記述を取り除いた（1件）: 本論文で示唆された数学的モデリング能力と創造性の関係を、メタ認知能力との関連を含…（候補の理由が、この論文の内容を主張している） / (6) 次に読むべき論文はあるか？ が 115 字"
+    },
+    "W2594167214": {
+      "doi": "10.30998/formatif.v3i3.126",
+      "title": "Pengaruh Kemampuan Numerik dan Cara Belajar terhadap Prestasi Belajar Matematika",
+      "citedBy": 111,
+      "year": "2015",
+      "status": "skipped",
+      "note": "タイトルが除外条件に一致",
+      "checkedAt": "2026-12-07 18:36",
+      "via": "pc"
+    },
+    "W2416372080": {
+      "doi": "10.12973/eurasia.2015.1410a",
+      "title": "Cognitive Backgrounds of Problem Solving: A Comparison of Open-ended vs. Closed Mathematics Problems",
+      "citedBy": 102,
+      "year": "2015",
+      "status": "ready",
+      "titleJa": "問題解決の認知的背景：オープンエンド型問題とクローズド型問題の比較",
+      "model": "gemini-3.6-flash",
+      "createdAt": "2026-12-07 18:36",
+      "note": "Wikipedia の確認に失敗したためリンクなし: Wikipedia APIエラー(429)"
+    },
+    "W3015652156": {
+      "doi": "10.26737/jpdi.v5i1.1666",
+      "title": "Kemampuan Siswa dalam Mengerjakan Soal HOTS (Higher Order Thinking Skills) pada Pembelajaran Matematika di Kelas V Sekolah Dasar",
+      "citedBy": 84,
+      "year": "2020",
+      "status": "skipped",
+      "note": "タイトルが除外条件に一致",
+      "checkedAt": "2026-12-07 18:37",
+      "via": "pc"
+    },
+    "W2573945296": {
+      "doi": "10.30998/formatif.v3i2.119",
+      "title": "Pengaruh Konsep Diri dan Berpikir Positif terhadap Prestasi Belajar Matematika Siswa",
+      "citedBy": 70,
+      "year": "2015",
+      "status": "skipped",
+      "note": "タイトルが除外条件に一致",
+      "checkedAt": "2026-12-07 18:37",
+      "via": "pc"
+    },
+    "W2794341646": {
+      "doi": "10.1007/s10857-018-9401-y",
+      "title": "The relationship between mathematical content knowledge and mathematical pedagogical content knowledge of prospective primary teachers",
+      "citedBy": 60,
+      "year": "2018",
+      "status": "skipped",
+      "note": "PDF を取得できない",
+      "checkedAt": "2026-12-07 18:37",
+      "via": "pc"
+    },
+    "W4280598612": {
+      "doi": "10.1371/journal.pone.0266363",
+      "title": "Assessing the attitude and problem-based learning in mathematics through PLS-SEM modeling",
+      "citedBy": 54,
+      "year": "2022",
+      "status": "ready",
+      "titleJa": "PLS-SEMモデリングによる数学における態度と問題解決型学習の評価",
+      "model": "gemini-3.6-flash",
+      "createdAt": "2026-12-07 18:38",
+      "note": "論文に根拠が見つからない記述を取り除いた（1件）: ただし、本研究は特定地域の農村部公立校を対象とした調査であり、他地域への一般化に…（本文に見つからない語: 一般化）"
+    },
+    "W2608992219": {
+      "doi": "10.30998/formatif.v2i1.85",
+      "title": "Metode Pembelajaran Inquiry dan Pengaruhnya terhadap Hasil Belajar Matematika ditinjau dari Kreativitas Belajar",
+      "citedBy": 54,
+      "year": "2015",
+      "status": "skipped",
+      "note": "タイトルが除外条件に一致",
+      "checkedAt": "2026-12-07 18:38",
+      "via": "pc"
+    },
+    "W4392198643": {
+      "doi": "10.18421/tem131-58",
+      "title": "How do Math Anxiety and Self-Confidence Affect Mathematical Problem Solving?",
+      "citedBy": 53,
+      "year": "2024",
+      "status": "ready",
+      "titleJa": "数学不安と自信は数学の問題解決にどのように影響するか？",
+      "model": "gemini-3.6-flash",
+      "createdAt": "2026-12-07 18:40",
+      "note": ""
     }
   }
 }
