@@ -1,0 +1,138 @@
+{
+  "paper": {
+    "id": "W2416372080",
+    "doi": "10.12973/eurasia.2015.1410a",
+    "title": "Cognitive Backgrounds of Problem Solving: A Comparison of Open-ended vs. Closed Mathematics Problems",
+    "authors": [
+      "Kadir Bahar",
+      "C. June Maker"
+    ],
+    "authorCount": 2,
+    "venue": "Eurasia Journal of Mathematics Science and Technology Education",
+    "volume": "11",
+    "issue": "6",
+    "pages": "",
+    "year": "2015",
+    "citedBy": 102,
+    "url": "https://doi.org/10.12973/eurasia.2015.1410a",
+    "license": "cc-by",
+    "pdfUrl": "https://www.ejmste.com/download/cognitive-backgrounds-of-problem-solving-a-comparison-of-open-ended-vs-closed-mathematics-problems-4451.pdf"
+  },
+  "article": {
+    "relevant": true,
+    "relevanceReason": "本研究は、小学校3年生を対象に認知能力が数学的問題解決能力に与える影響を重回帰分析により統計的に検討した実証研究であるため、条件を満たしています。",
+    "titleJa": "問題解決の認知的背景：オープンエンド型問題とクローズド型問題の比較",
+    "sections": {
+      "what": "アメリカ南西部の農村部・低所得地域にある小学校4校に通う3年生67名を対象に、認知能力が数学的問題解決能力に与える影響を調査した研究です。全般知能、創造性、作業記憶、数学的知識、読解力、言語能力、空間能力、数量能力といった認知能力が、クローズド型（解法や解が1つに決まる問題）およびオープンエンド型（複数の解法や解が存在する問題）という異なる問題構造において、それぞれどのような影響を持つかを明らかにすることを目的としています。",
+      "novelty": "これまでの研究では、作業記憶や知能など個別の認知能力と問題解決能力との関係が主に調べられてきました。これに対し本研究は、知能、創造性、記憶、各種領域の能力を含む包括的な認知能力のセットを扱い、問題解決に対する影響を統合的に捉えた点に特徴があります。さらに、同じ数学的コンテンツであっても、問題の構造がクローズド型かオープンエンド型かによって影響を与える認知能力が異なるという視点から、問題タイプごとに直接比較を行った点も先行研究の不足を補う重要な位置づけとなります。",
+      "method": "定量的な相関研究デザインを採用し、重回帰分析を用いて各種認知能力が数学的問題解決能力をどの程度予測できるかを検証しています。独立変数には、レーベン漸進性マトリックスによる全般知能、描画による創造性検査、標準化テストによる数学的知識・読解力・作業記憶・言語能力・空間能力・数量能力の合計8指標を設定しました。従属変数としてDISCOVER評価に基づくクローズド型問題解決得点とオープンエンド型問題解決得点の2つを設定し、一括投入型の重回帰モデルを構築して分析を行いました。",
+      "validation": "67名の児童のデータを用いて分析を行った結果、設定した認知能力全体により、クローズド型問題解決能力の分散の48.2%（R2 = 0.482、p = .02）が説明されました。クローズド型では数学的知識（β = 0.38、t = 4.12、p < .01）と全般知能（β = 0.34、t = 3.08、p < .05）のみが有意な予測変数でした。一方、オープンエンド型問題解決能力では全体の分散の32.3%（R2 = 0.323、p = .044）が説明され、全般的な創造性（β = 0.23、t = 2.45、p < .05）と言語能力（β = 0.23、t = 2.21、p < .05）のみが有意な寄与を示しました。",
+      "implications": "本研究の結果は、問題の構造によって必要とされる認知能力が異なることを示唆しています。クローズド型問題の成績向上には数学的知識や知能が関連する一方、オープンエンド型問題には創造性や言語能力の関与が示唆されています。ただし、本研究は相関研究であり因果関係を断定することはできません。また、論文内では限界として、低所得地域のディネの児童67名という限定的なサンプルである点や、創造性データの収集時期が数か月遅れた点が挙げられており、他の集団への一般化には慎重さが必要です。",
+      "nextLead": "問題解決能力や創造性と数学学習の関係、あるいは認知的要因の影響について理解を深めるために、関連する先行研究や後続の幾何問題での検討などを読み進めると効果的です。"
+    },
+    "nextReads": [
+      {
+        "paper": {
+          "id": "W3205144764",
+          "doi": "10.1007/s11858-021-01315-5",
+          "title": "The relation between creativity and students’ performance on different types of geometrical problems in elementary education",
+          "authors": [
+            "Eveline M. Schoevers",
+            "Evelyn H. Kroesbergen",
+            "Mirjam Moerbeek",
+            "Paul P. M. Leseman"
+          ],
+          "authorCount": 4,
+          "venue": "ZDM",
+          "volume": "54",
+          "issue": "1",
+          "pages": "133–147",
+          "year": "2021",
+          "citedBy": 69,
+          "url": "https://doi.org/10.1007/s11858-021-01315-5"
+        },
+        "reason": "この論文を引用した後続研究で、小学校の幾何問題においてオープン型・クローズ型などの問題タイプと創造性の関係を分析しており、本研究の知見を幾何分野でより具体的に深めるのに適しています。"
+      },
+      {
+        "paper": {
+          "id": "W1965873661",
+          "doi": "10.1037/0022-0663.96.3.471",
+          "title": "The Relationship Between Working Memory and Mathematical Problem Solving in Children at Risk and Not at Risk for Serious Math Difficulties",
+          "authors": [
+            "H. Lee Swanson",
+            "Margaret E. Beebe-Frankenberger"
+          ],
+          "authorCount": 2,
+          "venue": "Journal of Educational Psychology",
+          "volume": "96",
+          "issue": "3",
+          "pages": "471–491",
+          "year": "2004",
+          "citedBy": 833,
+          "url": "https://doi.org/10.1037/0022-0663.96.3.471"
+        },
+        "reason": "この論文が引用している先行研究で、児童の作業記憶と数学的問題解決能力との関係を調査しており、本研究で扱われた認知的要因の役割を深く検討する際に参考になります。"
+      }
+    ],
+    "terms": [
+      {
+        "term": "相関研究",
+        "wikiTitle": "相関"
+      },
+      {
+        "term": "重回帰分析",
+        "wikiTitle": "重回帰分析"
+      },
+      {
+        "term": "レーベン漸進性マトリックス",
+        "wikiTitle": "レイヴン漸進的マトリックス"
+      },
+      {
+        "term": "作業記憶",
+        "wikiTitle": "ワーキングメモリ"
+      }
+    ],
+    "links": [],
+    "intro": "数学の問題解決において、オープンエンド型問題とクローズド型問題では必要とされる認知能力が異なるのでしょうか。小3児童のデータ分析から見えてきた影響の違いを紹介します。",
+    "warnings": [
+      "Wikipedia の確認に失敗したためリンクなし: Wikipedia APIエラー(429)"
+    ],
+    "model": "gemini-3.6-flash"
+  },
+  "asOf": "2026-12-07",
+  "createdAt": "2026-12-07 18:36",
+  "figure": {
+    "target": [
+      {
+        "text": "アメリカの小学3年生67名",
+        "evidence": "The participants included 67 students in grade 3."
+      }
+    ],
+    "conditions": [
+      {
+        "text": "認知能力8変数と/問題解決パフォーマンス",
+        "evidence": "To employ regression analyses, intelligence, creativity, memory, knowledge, reading ability, verbal ability, spatial ability, and quantitative ability constituted independent variables."
+      }
+    ],
+    "measures": [
+      {
+        "text": "標準化テストによる/集団実施での測定",
+        "evidence": "test administrations and scoring were done in a group format as instructed on the test manuals by trained researchers and graduate assistants."
+      }
+    ],
+    "results": [
+      {
+        "text": "閉じた問題の回帰分析/（分散説明率48.2%）",
+        "evidence": "The cognitive abilities in the model explained 48.2% of the variance in MPSP in closed problems."
+      },
+      {
+        "text": "算数知識と一般知能が/閉じた問題を予測",
+        "evidence": "Mathematical knowledge and general intelligence were found to be the only variables that contributed significant variance to closed problem solving performance."
+      },
+      {
+        "text": "オープン問題の回帰分析/（分散説明率32.3%）",
+        "evidence": "after entry of cognitive variables into Model 1, the cognitive abilities explained 32.3% of the variance in MPSP in open-ended problems"
+      }
+    ]
+  }
+}
