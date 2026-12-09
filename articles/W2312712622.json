@@ -1,0 +1,194 @@
+{
+  "paper": {
+    "id": "W2312712622",
+    "doi": "10.1590/0004-282x20150212",
+    "title": "The prevalence of developmental dyscalculia in Brazilian public school system",
+    "authors": [
+      "José Alexandre Bastos",
+      "Angela Maria Cecato",
+      "Marielza Regina Ismael Martins",
+      "Kelly R.R. Grecca"
+    ],
+    "authorCount": 5,
+    "venue": "Arquivos de Neuro-Psiquiatria",
+    "volume": "74",
+    "issue": "3",
+    "pages": "201–206",
+    "year": "2016",
+    "citedBy": 53,
+    "url": "https://doi.org/10.1590/0004-282x20150212",
+    "license": "cc-by",
+    "pdfUrl": "https://www.scielo.br/pdf/anp/v74n3/0004-282X-anp-74-03-0201.pdf"
+  },
+  "article": {
+    "relevant": true,
+    "relevanceReason": "ブラジルの公立小学校の児童を対象に、算数プロトコルと知能・読み書き検査を用いて発達性計算障がいの出現率や関連要因を多重ロジスティック回帰分析等で統計的に分析しているため。",
+    "titleJa": "ブラジルの公立学校システムにおける発達性計算障がいの出現率",
+    "sections": {
+      "what": "ブラジルのサン・ジョゼ・ド・リオ・プレトにある公立小学校28校において、初等教育第1段階（5年生）を終了した児童2,893人を対象に、発達性計算障がいの出現率と関連要因を明らかにする目的で行われた横断研究です。児童に対して算数プロトコルを用いた計算や問題解決のテストを実施し、不振を示した児童から転居や同意なし、知能障がい、読み書きの困難を持つ児童を除外および分類評価することで、知能が正常で読み書きが可能な発達性計算障がい児童の割合や社会経済的背景との関連を分析しました。",
+      "novelty": "国際学習到達度調査などの国際比較ではブラジルの児童の算数能力の低さが指摘されていましたが、ブラジル国内における発達性計算障がいの出現率に関する疫学調査はこれまで行われていませんでした。本研究は、標準化された診断基準の整備や適切な介入戦略の策定に向け、大規模な公立学校の児童データを集めて疫学的調査を行った点に新規性があります。また、単に算数の不振を測定するだけでなく、知能検査や読み書きの評価を組み合わせて純粋な発達性計算障がいと他の学習困難を区別した点も重要です。",
+      "method": "研究では50問100点満点の算数プロトコルを用い、58点未満を基準以下の成績と判定しました。基準以下の503人に児童用ウェクスラー知能検査の簡略版と読解テストを行い、知能障がいや読み書き障がいを除外・分析しました。統計手法には、変数間の比較にカイ二乗検定やフィッシャーの正確確率検定を用い、オッズ比を算出しました。さらに、性別、学校所在地の社会経済的レベル、両親の教育水準が出現率に与える影響を同時に検証するため、変数減少法による多重ロジスティック回帰分析モデルを構築して影響力を評価しました。",
+      "validation": "評価対象2,893人のうち、算数テストで58点未満だった687人から転居等による除外を経て、知能検査と読み書き評価を実施しました。その結果、知能が正常で読み書きができ、発達性計算障がいの基準を満たした児童は226人（7.8%）でした。多重ロジスティック回帰モデルの決定係数R2は45.6%で、全体的中率は97%を示しました。関連要因の中で最も影響力が大きかったのは母親の教育水準（オッズ比8.764）で、次いで性別（男児、オッズ比7.213）、学校所在地の社会環境（オッズ比6.871）の順でした。",
+      "implications": "本研究は、ブラジルの公立学校における発達性計算障がいの出現率が7.8%であり、世界平均と比べてやや高い水準にあることを示しています。あわせて、この障がいには社会的脆弱性の高い地域や家庭環境、および性別が強く関連している可能性が示唆されます。そのため、学校の教育現場では、単なる算数の不振と神経生物学的な計算障がいを的確に区別し、早期の適切な介入や教育上の配慮を行う必要性があると示しています。",
+      "nextLead": "発達性計算障がいの疫学的特徴や性差、低達成児童への音楽トレーニングなどの具体的支援介入に関心がある場合は、以下の関連文献を読むことで理解を深めることができます。"
+    },
+    "nextReads": [
+      {
+        "paper": {
+          "id": "W2031429929",
+          "doi": "10.1111/j.1469-8749.1996.tb15029.x",
+          "title": "DEVELOPMENTAL DYSCALCULIA: PREVALENCE AND DEMOGRAPHIC FEATURES",
+          "authors": [
+            "Varda Gross‐Tsur",
+            "Orly Manor",
+            "Ruth S. Shalev"
+          ],
+          "authorCount": 3,
+          "venue": "Developmental Medicine & Child Neurology",
+          "volume": "38",
+          "issue": "1",
+          "pages": "25–33",
+          "year": "1996",
+          "citedBy": 603,
+          "url": "https://doi.org/10.1111/j.1469-8749.1996.tb15029.x"
+        },
+        "reason": "発達性計算障がいの出現率や人口統計学的特徴を調査した先行研究であり、本論文が先行研究の比較対象として引用しているため理解に役立ちます。"
+      },
+      {
+        "paper": {
+          "id": "W2012275588",
+          "doi": "10.1111/j.1469-7610.1994.tb01162.x",
+          "title": "The Prevalence of Specific Arithmetic Difficulties and Specific Reading Difficulties in 9‐ to 10‐year‐old Boys and Girls",
+          "authors": [
+            "Clive Lewis",
+            "Graham J. Hitch",
+            "Peter Walker"
+          ],
+          "authorCount": 3,
+          "venue": "Journal of Child Psychology and Psychiatry",
+          "volume": "35",
+          "issue": "2",
+          "pages": "283–292",
+          "year": "1994",
+          "citedBy": 514,
+          "url": "https://doi.org/10.1111/j.1469-7610.1994.tb01162.x"
+        },
+        "reason": "9〜10歳児における算数困難と読書困難の出現率や性差を調査した研究であり、本論文の出現率や性差、読み書きの併存障害に関する知見と比較する価値があります。"
+      },
+      {
+        "paper": {
+          "id": "W2999895174",
+          "doi": "10.3389/fpsyg.2019.02888",
+          "title": "Persistent Effects of Musical Training on Mathematical Skills of Children With Developmental Dyscalculia",
+          "authors": [
+            "Fabiana Silva Ribeiro",
+            "Flavia Heloisa Santos"
+          ],
+          "authorCount": 2,
+          "venue": "Frontiers in Psychology",
+          "volume": "10",
+          "issue": "",
+          "pages": "2888",
+          "year": "2020",
+          "citedBy": 41,
+          "url": "https://doi.org/10.3389/fpsyg.2019.02888"
+        },
+        "reason": "発達性計算障がいを持つ児童の数学的スキルに対する音楽トレーニングの持続的効果を検証した後続研究であり、具体的な支援介入法を知る上で有用です。"
+      }
+    ],
+    "terms": [
+      {
+        "term": "発達性計算障がい",
+        "wikiTitle": "ディスカルキュリア"
+      },
+      {
+        "term": "カイ二乗検定",
+        "wikiTitle": "カイ二乗検定"
+      },
+      {
+        "term": "多重ロジスティック回帰分析",
+        "wikiTitle": "ロジスティック回帰"
+      },
+      {
+        "term": "オッズ比",
+        "wikiTitle": "オッズ比"
+      },
+      {
+        "term": "決定係数",
+        "wikiTitle": "決定係数"
+      }
+    ],
+    "links": [
+      {
+        "term": "発達性計算障がい",
+        "title": "算数障害",
+        "url": "https://ja.wikipedia.org/wiki/%E7%AE%97%E6%95%B0%E9%9A%9C%E5%AE%B3"
+      },
+      {
+        "term": "カイ二乗検定",
+        "title": "カイ二乗検定",
+        "url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%82%A4%E4%BA%8C%E4%B9%97%E6%A4%9C%E5%AE%9A"
+      },
+      {
+        "term": "多重ロジスティック回帰分析",
+        "title": "ロジスティック回帰",
+        "url": "https://ja.wikipedia.org/wiki/%E3%83%AD%E3%82%B8%E3%82%B9%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF%E5%9B%9E%E5%B8%B0"
+      },
+      {
+        "term": "オッズ比",
+        "title": "オッズ比",
+        "url": "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%83%E3%82%BA%E6%AF%94"
+      },
+      {
+        "term": "決定係数",
+        "title": "決定係数",
+        "url": "https://ja.wikipedia.org/wiki/%E6%B1%BA%E5%AE%9A%E4%BF%82%E6%95%B0"
+      }
+    ],
+    "intro": "ブラジルの公立小学校の児童約2900人を対象にした調査で発達性計算障がいの出現率が7.8%と判明。母親の教育水準や性別などの要因との関連を多変量解析で探ります。",
+    "warnings": [
+      "論文に根拠が見つからない記述を取り除いた（1件）: ただし、本研究は私立学校を含まない便宜的標本であり、国内に標準化された金本位テス…（本文に見つからない語: サンプルサイズ）"
+    ],
+    "model": "gemini-3.6-flash"
+  },
+  "asOf": "2026-12-09",
+  "createdAt": "2026-12-09 10:49",
+  "figure": {
+    "target": [
+      {
+        "text": "ブラジルの公立小学校/5年生 2,893名",
+        "evidence": "The present study assessed 2,893 children of a total of 3,093 who had completed the first stage of elementary education (5th grade)"
+      },
+      {
+        "text": "診断基準を満たした/児童 226名",
+        "evidence": "226 (7.8%) children, who could read, write, and had normal intellectual level, met the criteria of developmental dyscalculia (DD)"
+      }
+    ],
+    "conditions": [
+      {
+        "text": "予測変数：性別・学校の/社会レベル・親の教育",
+        "evidence": "confirm the influence of sex, social level of the schools, and parents’ education level on dyscalculia"
+      }
+    ],
+    "measures": [
+      {
+        "text": "第1段階：算数プロトコル/による評価",
+        "evidence": "A mathematics protocol was used (Bastos, 2003; adapted from Grafman and Boller’s modified protocol)5"
+      },
+      {
+        "text": "第2段階：知能検査WISC-R/と読解評価",
+        "evidence": "Wechsler Intelligence Scale for Children-Revised (WISC-R)7 (cubes and vocabulary) was used to assess the presumed intellectual level."
+      }
+    ],
+    "results": [
+      {
+        "text": "発達性ディスカルキュリア/の割合は7.8%",
+        "evidence": "226 (7.8%) children, who could read, write, and had normal intellectual level, met the criteria of developmental dyscalculia (DD)"
+      },
+      {
+        "text": "最重要説明変数：母親の/教育水準（OR 8.764）",
+        "evidence": "The mothers’ education level was the variable that best explains dyscalculia (OR = 8.764), followed by sex (OR = 7.213)"
+      }
+    ]
+  }
+}
