@@ -1,0 +1,171 @@
+{
+  "paper": {
+    "id": "W4206391120",
+    "doi": "10.29408/jel.v8i1.4323",
+    "title": "Student’s mathematical connection ability through GeoGebra assisted project-based learning model",
+    "authors": [
+      "Ari Septian"
+    ],
+    "authorCount": 1,
+    "venue": "Jurnal Elemen",
+    "volume": "8",
+    "issue": "1",
+    "pages": "89–98",
+    "year": "2022",
+    "citedBy": 56,
+    "url": "https://doi.org/10.29408/jel.v8i1.4323",
+    "license": "cc-by-sa",
+    "pdfUrl": "https://e-journal.hamzanwadi.ac.id/index.php/jel/article/download/4323/pdf"
+  },
+  "article": {
+    "relevant": true,
+    "relevanceReason": "インドネシアの大学1年生を対象に、GeoGebraを活用したプロジェクトベース学習が微積分学における数学的接続能力に与える影響を準実験デザインと統計分析を用いて検証した研究であるため。",
+    "titleJa": "GeoGebraを活用したプロジェクトベース学習モデルによる学生の数学的接続能力",
+    "sections": {
+      "what": "本研究は、大学初年次の微積分学（積分学）授業において、動的数学ソフトウェアであるGeoGebraを活用したプロジェクトベース学習モデルが、学生の数学的接続能力（既習概念や他の文脈と関連付ける能力）の向上に寄与するかを調査した実証研究です。対象はインドネシアの西ジャワ州にある大学の数学教育プログラムの1年生（クラス1Aおよび1Bの計45名）で、目的意識をもった標本抽出（目的的サンプリング）によって選定されました。",
+      "novelty": "これまでの研究でもプロジェクトベース学習モデルやGeoGebraの単独または併用による能力向上が報告されていましたが、大学の積分学授業においてGeoGebraを活用したプロジェクトベース学習モデルを適応し、学生の認知スタイル（場独立型・場依存型）との交互作用までを含めて数学的接続能力の向上を検証した研究は限られていました。先行研究の知見の空隙を埋める点に本研究の独自性があります。",
+      "method": "研究デザインには非同等グループ前件後件テストを伴う準実験研究が用いられました。実験群1にはGeoGebraを活用したプロジェクトベース学習、実験群2にはGeoGebraなしの通常のプロジェクトベース学習が適用されました。測定には数学的接続能力テスト（事前・事後）と、認知スタイルを特定するグループ埋め込み図形テストが使用されました。データの分析には、2群の向上度の比較に独立サンプルのt検定が、指導モデルと認知スタイルの交互作用の分析には二元配置分散分析が用いられました。",
+      "validation": "向上指数の平均値は実験群1（GeoGebra併用群）が0.63、実験群2（GeoGebraなし群）が0.25であり、独立サンプルのt検定の結果（t = 5.650, df = 43, p = 0.000）からGeoGebraを併用した群の向上が統計的に有意に大きいことが示されました。一方、二元配置分散分析（F = 2.654, p = 0.111）では、学習モデルと認知スタイルとの間に統計的に有意な交互作用効果は見られませんでした。",
+      "implications": "この結果は、GeoGebraを組み込んだプロジェクトベース学習が、学習者の認知スタイルに関わらず積分学における概念接続力の向上に有効である可能性を示唆しています。研究の限界として、時間や設備の制約、また微分積分や代数・図形の前提知識の影響を詳細に測定していない点が挙げられています。実際の授業導入においては、ICT環境の整備と入念なプロジェクト計画が必要であると推測されます。",
+      "nextLead": "数学的接続能力や表現能力をさらに向上させる指導モデルや、GeoGebraなどのテクノロジーを他の数学分野や初等・中等教育へ応用した研究を探求することが効果的です。"
+    },
+    "nextReads": [
+      {
+        "paper": {
+          "id": "W2965259479",
+          "doi": "10.35194/jp.v8i1.438",
+          "title": "KEMAMPUAN KONEKSI MATEMATIK DAN MOTIVASI BELAJAR SISWA DENGAN MENGUNAKAN MODEL PROBLEM-BASED LEARNING (PBL) BERBANTUAN GEOGEBRA DI SMP",
+          "authors": [
+            "Ari Septian",
+            "Elsa Komala"
+          ],
+          "authorCount": 2,
+          "venue": "PRISMA",
+          "volume": "8",
+          "issue": "1",
+          "pages": "1–13",
+          "year": "2019",
+          "citedBy": 125,
+          "url": "https://doi.org/10.35194/jp.v8i1.438"
+        },
+        "reason": "GeoGebraを併用した問題解決型学習が数学的接続能力に与える影響を中学生を対象に検討しており、対象学年や学習モデルの違いを比較・考察する上で有益です。"
+      },
+      {
+        "paper": {
+          "id": "W4210682059",
+          "doi": "10.3390/math10030398",
+          "title": "Synthesis of Modeling, Visualization, and Programming in GeoGebra as an Effective Approach for Teaching and Learning STEM Topics",
+          "authors": [
+            "Rushan Ziatdinov",
+            "James R. Valles Jr."
+          ],
+          "authorCount": 2,
+          "venue": "Mathematics",
+          "volume": "10",
+          "issue": "3",
+          "pages": "398",
+          "year": "2022",
+          "citedBy": 324,
+          "url": "https://doi.org/10.3390/math10030398"
+        },
+        "reason": "STEM教育におけるGeoGebraを活用したモデリングや可視化の有効性を総合的に論じており、本研究の知見をより広い教育文脈へ応用する際の参考になります。"
+      },
+      {
+        "paper": {
+          "id": "W4281685914",
+          "doi": "10.35194/jp.v11i1.2074",
+          "title": "Asosiasi Kemandirian Belajar dengan Kemampuan Representasi dan Koneksi Matematis pada Kalkulus Integral",
+          "authors": [
+            "Ari Septian",
+            "Muhamad Soeleman"
+          ],
+          "authorCount": 2,
+          "venue": "PRISMA",
+          "volume": "11",
+          "issue": "1",
+          "pages": "71–81",
+          "year": "2022",
+          "citedBy": 20,
+          "url": "https://doi.org/10.35194/jp.v11i1.2074"
+        },
+        "reason": "積分学における学習の自律性と数学的表現・接続能力の関連を分析した後続研究であり、本研究で言及された自己主導型学習や前提能力の視点を深く理解するのに役立ちます。"
+      }
+    ],
+    "terms": [
+      {
+        "term": "GeoGebra",
+        "wikiTitle": "GeoGebra"
+      },
+      {
+        "term": "準実験",
+        "wikiTitle": "準実験デザイン"
+      },
+      {
+        "term": "分散分析",
+        "wikiTitle": "分散分析"
+      }
+    ],
+    "links": [
+      {
+        "term": "GeoGebra",
+        "title": "GeoGebra",
+        "url": "https://ja.wikipedia.org/wiki/GeoGebra"
+      },
+      {
+        "term": "分散分析",
+        "title": "分散分析",
+        "url": "https://ja.wikipedia.org/wiki/%E5%88%86%E6%95%A3%E5%88%86%E6%9E%90"
+      }
+    ],
+    "intro": "微積分学の学習においてGeoGebraを組み合わせたプロジェクトベース学習は学生の数学的接続能力をどの程度高めるのでしょうか。指導法と認知スタイルの影響を検証した研究を紹介します。",
+    "warnings": [
+      "論文の本文に見つからない数値: 45"
+    ],
+    "model": "gemini-3.6-flash",
+    "needsReview": true
+  },
+  "asOf": "2026-12-09",
+  "createdAt": "2026-12-09 10:48",
+  "figure": {
+    "target": [
+      {
+        "text": "インドネシアの/数学教育専攻の学生",
+        "evidence": "The population is students of the Mathematics Education Study Program at the University in West Java, Indonesia."
+      },
+      {
+        "text": "実験クラス1Aおよび/実験クラス1Bのサンプル学生",
+        "evidence": "Two classes, namely experimental class 1 (Level 1A) and experimental class 2 (Level 1B), are used as samples."
+      }
+    ],
+    "conditions": [
+      {
+        "text": "GeoGebra併用PBLモデル/と通常のPBLモデル",
+        "evidence": "the GeoGebra-assisted project-based learning model was better than students who obtained the project-based learning model."
+      },
+      {
+        "text": "認知スタイル/（場の独立型・場の依存型）",
+        "evidence": "cognitive style (field-independent and field-dependent) on improving students' mathematical connection ability."
+      }
+    ],
+    "measures": [
+      {
+        "text": "数学的接続能力の/事前・事後テスト",
+        "evidence": "Data collection techniques by conducting pretest and posttest mathematical connection ability and Group Embedded Figure Test (GEFT)."
+      },
+      {
+        "text": "認知スタイルの/GEFT検査",
+        "evidence": "The instrument in this study consisted of a mathematical connection ability test and the GEFT."
+      }
+    ],
+    "results": [
+      {
+        "text": "実験群1（平均0.63）と/実験群2（0.25）の平均差",
+        "evidence": "experimental group 1 and experimental group 2 have different averages, namely 0.63 and 0.25."
+      },
+      {
+        "text": "学習モデルと認知スタイルの/交互作用効果なし",
+        "evidence": "there is no interaction effect of learning models and cognitive styles on Improvement students' mathematical connection abilities."
+      }
+    ]
+  }
+}

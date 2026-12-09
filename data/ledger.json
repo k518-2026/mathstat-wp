@@ -2563,6 +2563,120 @@
       "model": "gemini-3.6-flash",
       "createdAt": "2026-12-07 18:40",
       "note": ""
+    },
+    "W2618814150": {
+      "doi": "10.30998/formatif.v3i2.117",
+      "title": "Pengaruh Metode Pembelajaran Problem Solving terhadap Hasil Belajar Matematika Ditinjau dari Kemandirian Belajar",
+      "citedBy": 234,
+      "year": "2015",
+      "status": "skipped",
+      "note": "タイトルが除外条件に一致",
+      "checkedAt": "2026-12-08 10:00",
+      "via": "pc"
+    },
+    "W4206391120": {
+      "doi": "10.29408/jel.v8i1.4323",
+      "title": "Student’s mathematical connection ability through GeoGebra assisted project-based learning model",
+      "citedBy": 56,
+      "year": "2022",
+      "status": "review",
+      "titleJa": "GeoGebraを活用したプロジェクトベース学習モデルによる学生の数学的接続能力",
+      "model": "gemini-3.6-flash",
+      "createdAt": "2026-12-09 10:48",
+      "note": "論文の本文に見つからない数値: 45"
+    },
+    "W4389349194": {
+      "doi": "10.22342/jme.v15i1.pp253-276",
+      "title": "Mathematics learning orientation: Mathematical creative thinking ability or creative disposition?",
+      "citedBy": 53,
+      "year": "2023",
+      "status": "skipped",
+      "note": "PDF を取得できない",
+      "checkedAt": "2026-12-09 10:49",
+      "via": "pc"
+    },
+    "W2312712622": {
+      "doi": "10.1590/0004-282x20150212",
+      "title": "The prevalence of developmental dyscalculia in Brazilian public school system",
+      "citedBy": 53,
+      "year": "2016",
+      "status": "ready",
+      "titleJa": "ブラジルの公立学校システムにおける発達性計算障がいの出現率",
+      "model": "gemini-3.6-flash",
+      "createdAt": "2026-12-09 10:49",
+      "note": "論文に根拠が見つからない記述を取り除いた（1件）: ただし、本研究は私立学校を含まない便宜的標本であり、国内に標準化された金本位テス…（本文に見つからない語: サンプルサイズ）"
+    },
+    "W2466214499": {
+      "doi": "10.5897/err2015.2230",
+      "title": "Sixth graders and non-routine problems: Which strategies are decisive for success?",
+      "citedBy": 53,
+      "year": "2015",
+      "status": "ready",
+      "titleJa": "小学6年生と非定型問題：どの戦略が成功を左右するのか？",
+      "model": "gemini-3.6-flash",
+      "createdAt": "2026-12-09 10:50",
+      "note": ""
+    },
+    "W4394951772": {
+      "doi": "10.1080/02619768.2024.2340689",
+      "title": "Exploring teacher educators’ challenges in the context of digital transformation and their self-reported TPACK: a mixed methods study",
+      "citedBy": 52,
+      "year": "2024",
+      "status": "skipped",
+      "note": "PDF を取得できない",
+      "checkedAt": "2026-12-09 10:50",
+      "via": "pc"
+    },
+    "W4321484655": {
+      "doi": "10.1016/j.ecresq.2023.02.004",
+      "title": "The role of executive function in shaping the longitudinal stability of math achievement during early elementary grades",
+      "citedBy": 52,
+      "year": "2023",
+      "status": "skipped",
+      "note": "PDF を取得できない",
+      "checkedAt": "2026-12-09 10:50",
+      "via": "pc"
+    },
+    "W2609138953": {
+      "doi": "10.30998/formatif.v3i1.110",
+      "title": "Pengaruh Adversity Quotient (AQ) dan Motivasi Berprestasi terhadap Prestasi Belajar Matematika",
+      "citedBy": 52,
+      "year": "2015",
+      "status": "skipped",
+      "note": "タイトルが除外条件に一致",
+      "checkedAt": "2026-12-09 10:50",
+      "via": "pc"
+    },
+    "W1593561673": {
+      "doi": "10.1111/j.2044-8279.2011.02034.x",
+      "title": "Cognitive correlates of mathematical achievement in children with cerebral palsy and typically developing children",
+      "citedBy": 52,
+      "year": "2011",
+      "status": "skipped",
+      "note": "PDF を取得できない",
+      "checkedAt": "2026-12-09 10:50",
+      "via": "pc"
+    },
+    "W2105628163": {
+      "doi": "10.1177/0022219411400749",
+      "title": "Cognitive Processing and Mathematical Achievement: A Study With Schoolchildren Between Fourth and Sixth Grade of Primary Education",
+      "citedBy": 52,
+      "year": "2011",
+      "status": "skipped",
+      "note": "PDF を取得できない",
+      "checkedAt": "2026-12-09 10:51",
+      "via": "pc"
+    },
+    "W4316661045": {
+      "doi": "10.29333/ejmste/12845",
+      "title": "Technological pedagogical content knowledge self-efficacy of pre-service science and mathematics teachers: A comparative study between two Zambian universities",
+      "citedBy": 51,
+      "year": "2023",
+      "status": "ready",
+      "titleJa": "ザンビアの2つの大学における理科学科および数学学科の教員候補生が持つ技術ペダゴジカル内容知識（TPACK）自己効力感の比較研究",
+      "model": "gemini-3.6-flash",
+      "createdAt": "2026-12-09 10:51",
+      "note": ""
     }
   }
 }

@@ -1,0 +1,126 @@
+{
+  "paper": {
+    "id": "W2466214499",
+    "doi": "10.5897/err2015.2230",
+    "title": "Sixth graders and non-routine problems: Which strategies are decisive for success?",
+    "authors": [
+      "Yeliz Yazgan"
+    ],
+    "authorCount": 1,
+    "venue": "Educational Research and Reviews",
+    "volume": "10",
+    "issue": "13",
+    "pages": "1807–1816",
+    "year": "2015",
+    "citedBy": 53,
+    "url": "https://doi.org/10.5897/err2015.2230",
+    "license": "cc-by",
+    "pdfUrl": "https://academicjournals.org/journal/ERR/article-full-text-pdf/7C56CAE53997.pdf"
+  },
+  "article": {
+    "relevant": true,
+    "relevanceReason": "トルコの小学6年生123名を対象に、非定型問題の解決成功率と解法戦略の関係を重回帰分析および判別分析によって定量的かつ統計的に分析した実証研究であるため。",
+    "titleJa": "小学6年生と非定型問題：どの戦略が成功を左右するのか？",
+    "sections": {
+      "what": "トルコの公立中学校に通う小学6年生（12〜13歳）123名を対象に、非定型問題の解決成功率と各種解法戦略の関係を調査した研究です。12問の非定型問題からなるテストを実施し、問題解決の成功度とともに、「図を描く」「規則性を見つける」「結果から逆算する」「問題を単純化する」「体系的なリスト作成」「仮説検証（当てはめ）」という6つの非定型問題解決戦略の使用状況を評価しました。特別指導を受けていない児童がどのような戦略を用い、成功に寄与しているかを明らかにすることを目的としています。",
+      "novelty": "先行研究では、非定型問題に対する児童生徒の意識や指導介入の効果、あるいは数学的に有望な児童の特徴に関する質的・記述的分析が多く行われていました。しかし、特定の学年レベル（小学6年生）において、各解法戦略が問題解決の成功をどの程度説明するのか、また高得点群と低得点群を判別する上でどの戦略が決定的な役割を果たすのかを多変量解析によって解明した点は先行研究にない着眼点です。各戦略の相対的な重要度と判別力を具体的に示した点に本研究の位置づけがあります。",
+      "method": "12個の非定型問題を2つの平行セットに分けてテストを実施し、各問題の解答を0〜10点で採点して全体成功スコア（0〜120点）を算出しました。また、各戦略の使用状況を「適切かつ効果的（2点）」「不完全（1点）」「未使用（0点）」でコード化しました。戦略の得点を独立変数、成功スコアを従属変数とする重回帰分析を行って全体の説明力や標準化回帰係数を求めました。さらに、成功スコアの上位27％と下位27％（各37名）のグループを分け、両群を区別する上で有効な戦略を特定するために判別分析を適用しました。",
+      "validation": "重回帰分析の結果、6つの戦略は問題解決成功度の分散の65％を説明することが示されました（R=0.80、R2=0.65、p<.05）。標準化回帰係数に基づく影響度の順位は「図を描く」「規則性を見つける」「仮説検証」「体系的なリスト作成」「問題を単純化する」「結果から逆算する」の順であり、全戦略が統計的に有意な寄与を示しました。また、上位群と下位群を区別する判別分析では、「規則性を見つける」「図を描く」「問題を単純化する」「仮説検証」「結果から逆算する」の順で有意な判別力が確認され、正答率86.5％で分類が達成されました。",
+      "implications": "本研究の結果は、非定型問題を解く指導において「図を描く」や「規則性を見つける」といった戦略の活用を高めることが、問題解決の成功や高達成群の特徴と深く関連している可能性を示唆しています。ただし、本研究は相関関係および群間判別の傾向を示した実証データであり、特定戦略の直接指導が学力を向上させるという因果関係を証明した介入研究ではありません。また、児童の思考プロセスを記述のみで捉える点には限界があり、臨床インタビューや行動観察を組み合わせたさらなる検証が必要であると著者らは述べています。",
+      "nextLead": "児童生徒が非定型問題に取り組む際の問題解決行動や、戦略の使用状況・柔軟性をより深く理解するためには、以下の関連論文を読むことをお勧めします。"
+    },
+    "nextReads": [
+      {
+        "paper": {
+          "id": "W2072653467",
+          "doi": "10.1016/j.jmathb.2008.04.003",
+          "title": "“I’m not very good at solving problems”: An exploration of students’ problem solving behaviours",
+          "authors": [
+            "Tracey Muir",
+            "Kim Beswick",
+            "John Williamson"
+          ],
+          "authorCount": 3,
+          "venue": "The Journal of Mathematical Behavior",
+          "volume": "27",
+          "issue": "3",
+          "pages": "228–241",
+          "year": "2008",
+          "citedBy": 168,
+          "url": "https://doi.org/10.1016/j.jmathb.2008.04.003"
+        },
+        "reason": "本論文の背景でも直接言及されており、小学6年生が非定型問題を解く際に見せる解法行動やアプローチ（ナイーブ、ルーチン、洗練）を質的に詳しく探求しているため、理解を深めるのに役立ちます。"
+      },
+      {
+        "paper": {
+          "id": "W1989827855",
+          "doi": "10.1007/s11858-009-0184-6",
+          "title": "Exploring strategy use and strategy flexibility in non-routine problem solving by primary school high achievers in mathematics",
+          "authors": [
+            "Iliada Elia",
+            "Marja van den Heuvel‐Panhuizen",
+            "Angeliki Kolovou"
+          ],
+          "authorCount": 3,
+          "venue": "ZDM",
+          "volume": "41",
+          "issue": "5",
+          "pages": "605–618",
+          "year": "2009",
+          "citedBy": 291,
+          "url": "https://doi.org/10.1007/s11858-009-0184-6"
+        },
+        "reason": "小学校の高達成児が非定型問題でどのような戦略を使用し、どれほど柔軟に戦略を切り替えているかを調べており、本論文の量的分析結果を行動面から補完する知見が得られます。"
+      }
+    ],
+    "terms": [],
+    "links": [],
+    "intro": "小学6年生が非定型な算数問題を解く際、どの解法戦略が成功を左右し、高得点者と低得点者を分けるのでしょうか。重回帰分析と判別分析からその効果を紐解きます。",
+    "warnings": [],
+    "model": "gemini-3.6-flash"
+  },
+  "asOf": "2026-12-09",
+  "createdAt": "2026-12-09 10:50",
+  "figure": {
+    "target": [
+      {
+        "text": "トルコの/6年生123名",
+        "evidence": "Twelve non-routine problems were given to 123 pupils."
+      },
+      {
+        "text": "12〜13歳の生徒",
+        "evidence": "sixth graders in Turkey are 12-13 years old as it is in most countries."
+      }
+    ],
+    "conditions": [
+      {
+        "text": "6つの/問題解決戦略",
+        "evidence": "Strategies used in this study as independent variables, explain almost 65% of problem solving success."
+      },
+      {
+        "text": "非定型問題の/解決成功度",
+        "evidence": "This study investigated the role of each strategy in explaining sixth graders’ (12-13 years old students’) non-routine problem solving success"
+      }
+    ],
+    "measures": [
+      {
+        "text": "12問の/非定型問題テスト",
+        "evidence": "a paper and pencil test comprising 12 non-routine open-ended problems (Problem Solving Test-PST) was constructed by the author."
+      },
+      {
+        "text": "戦略使用に基づく/再採点",
+        "evidence": "All scripts of pupils in these segments were then re-scored with regard to strategy use."
+      }
+    ],
+    "results": [
+      {
+        "text": "重回帰分析/（説明率65%）",
+        "evidence": "Multiple regression analysis showed that strategies explain 65% of the problem solving success."
+      },
+      {
+        "text": "判別分析の/分類精度86.5%",
+        "evidence": "With the help of the discriminant function, a classification with an accuracy rate of 86.5% was achieved."
+      }
+    ]
+  }
+}

@@ -1,0 +1,176 @@
+{
+  "paper": {
+    "id": "W4316661045",
+    "doi": "10.29333/ejmste/12845",
+    "title": "Technological pedagogical content knowledge self-efficacy of pre-service science and mathematics teachers: A comparative study between two Zambian universities",
+    "authors": [
+      "Anthony Bwalya",
+      "Marcellin Rutegwa"
+    ],
+    "authorCount": 2,
+    "venue": "Eurasia Journal of Mathematics Science and Technology Education",
+    "volume": "19",
+    "issue": "2",
+    "pages": "em2222",
+    "year": "2023",
+    "citedBy": 51,
+    "url": "https://doi.org/10.29333/ejmste/12845",
+    "license": "cc-by",
+    "pdfUrl": "https://www.ejmste.com/download/technological-pedagogical-content-knowledge-self-efficacy-of-pre-service-science-and-mathematics-12845.pdf"
+  },
+  "article": {
+    "relevant": true,
+    "relevanceReason": "ザンビアの大学における中等教育の理科および数学の教員候補生202名を対象に、TPACK自己効力感を調査し、t検定や分散分析を用いて統計的に比較・分析した量的実証研究であるため。",
+    "titleJa": "ザンビアの2つの大学における理科学科および数学学科の教員候補生が持つ技術ペダゴジカル内容知識（TPACK）自己効力感の比較研究",
+    "sections": {
+      "what": "ザンビアの2つの国立大学において、理科（生物、化学、物理）および数学の中等教育教員養成課程に所属する3年生と4年生の教員候補生202名を対象に行われた調査研究です。研究の目的は、指導におけるICT活用能力の自己評価である技術ペダゴジカル内容知識（TPACK）の自己効力感のレベルを評価し、大学間での違いを比較することです。あわせて、性別や学年、専門分野といった属性がTPACKの各要素にどのような影響を与えるかを統計的に明らかにしています。",
+      "novelty": "ザンビアの中等理数科教員候補生を対象としてTPACK自己効力感を詳細に調査した研究は、これまでほとんど行われていませんでした。本研究は、教員養成の初期段階において、将来の理数科教員がICT授業の実践に対してどの程度の自信を持っているかを把握し、大学間のカリキュラムの違いや個人属性（性別・学年・専門）がどのように関連しているかを包括的に分析した点で重要性を持っています。",
+      "method": "横断的サーベイ研究デザインを採用し、先行研究の質問紙をザンビアの文脈に合わせて調整した5段階のリカート尺度を用いてデータを収集しました。回答の傾向を調べるため平均値と標準偏差を算出し、正規性を確認した上で、2大学間の比較や性別・学年の違いの検証には独立サンプルのt検定を用いました。さらに、生物・化学・物理・数学という専攻分野による差異を検証するために一元配置分散分析を行い、有意差が見られた項目には事後検証を実施しました。",
+      "validation": "検証の結果、教員候補生全体のTPACK自己効力感は中程度（全体平均はKaba大学で3.63、Moyo大学で3.65）であることが示され、大学間での統計的な有意差は見られませんでした（t(200)=2.10, p=.83）。領域別ではペダゴジカル知識が最も高く、技術的知識が最も低い評価でした。また、男性は女性より技術的知識やTPACK全体の自己効力感が有意に高く（全体t(200)=2.11, p=.036）、3年生は4年生よりも高い値を示しました。専攻別では技術ペダゴジカル知識において数学専攻が生物専攻より有意に高いスコアを示しました。",
+      "implications": "本研究の結果は、教員養成課程において指導法に関する知識の育成が進んでいる一方で、技術面やそれを指導法・教材内容と統合する学びが不十分である可能性を示唆しています。ただし、本研究は自己記入式の質問紙調査に基づいているため、実際の授業におけるICT活用の実践力を直接測定したものではない点や、調査対象が2つの大学に限られている点に限界があります。論文ではカリキュラムの見直しによるICT統合科目の導入が提言されています。",
+      "nextLead": "教員教育におけるICT活用のフレームワークや、数学教員を対象としたTPACKの理論・実証研究、現地の教員教育環境をさらに深く理解するために、以下の論文を読むことが有効です。"
+    },
+    "nextReads": [
+      {
+        "paper": {
+          "id": "W1499368215",
+          "doi": "10.1080/15391523.2009.10782544",
+          "title": "Technological Pedagogical Content Knowledge (TPACK): The Development and Validation of an Assessment Instrument for Preservice Teachers",
+          "authors": [
+            "Denise Ann Schmidt",
+            "Evrim Baran",
+            "Ann D. Thompson",
+            "Punya Mishra"
+          ],
+          "authorCount": 6,
+          "venue": "Journal of Research on Technology in Education",
+          "volume": "42",
+          "issue": "2",
+          "pages": "123–149",
+          "year": "2009",
+          "citedBy": 3376,
+          "url": "https://doi.org/10.1080/15391523.2009.10782544"
+        },
+        "reason": "本研究で用いられたTPACK自己効力感質問紙の基となった評価尺度の開発と検証を行っており、測定ツールの構造を理解するのに役立ちます。"
+      },
+      {
+        "paper": {
+          "id": "W4401477750",
+          "doi": "10.1016/j.actpsy.2024.104432",
+          "title": "The relationship between technological pedagogical content knowledge and belief among preservice mathematics teachers",
+          "authors": [
+            "Riyan Hidayat",
+            "Zamzami Zainuddin",
+            "Nurul Hijja Mazlan"
+          ],
+          "authorCount": 3,
+          "venue": "Acta Psychologica",
+          "volume": "249",
+          "issue": "",
+          "pages": "104432",
+          "year": "2024",
+          "citedBy": 56,
+          "url": "https://doi.org/10.1016/j.actpsy.2024.104432"
+        },
+        "reason": "数学の教員候補生を対象としてTPACKと指導に関する信念の関連を分析した後続研究であり、本研究の知見を数学教育の文脈で深めることができます。"
+      },
+      {
+        "paper": {
+          "id": "W4402247638",
+          "doi": "10.1007/s10857-024-09657-z",
+          "title": "Profiling mathematics teacher educators' readiness for digital technology integration: evidence from Zambia",
+          "authors": [
+            "Angel Mukuka",
+            "Jogymol Kalariparampil Alex"
+          ],
+          "authorCount": 2,
+          "venue": "Journal of Mathematics Teacher Education",
+          "volume": "28",
+          "issue": "2",
+          "pages": "315–339",
+          "year": "2024",
+          "citedBy": 34,
+          "url": "https://doi.org/10.1007/s10857-024-09657-z"
+        },
+        "reason": "ザンビアの数学教員教育者を対象にデジタル技術の統合準備性を調査した研究であり、教員候補生の背景にある養成環境を理解するうえで参考になります。"
+      }
+    ],
+    "terms": [
+      {
+        "term": "技術ペダゴジカル内容知識",
+        "wikiTitle": "TPACK"
+      },
+      {
+        "term": "独立サンプルのt検定",
+        "wikiTitle": "スチューデントのt検定"
+      },
+      {
+        "term": "一元配置分散分析",
+        "wikiTitle": "分散分析"
+      }
+    ],
+    "links": [
+      {
+        "term": "独立サンプルのt検定",
+        "title": "T検定",
+        "url": "https://ja.wikipedia.org/wiki/T%E6%A4%9C%E5%AE%9A"
+      },
+      {
+        "term": "一元配置分散分析",
+        "title": "分散分析",
+        "url": "https://ja.wikipedia.org/wiki/%E5%88%86%E6%95%A3%E5%88%86%E6%9E%90"
+      }
+    ],
+    "intro": "ICTを活用した数学・理科の指導に教員候補生はどれくらい自信を持っているでしょうか。ザンビアの大学でTPACK自己効力感を調査・分析した研究を紹介します。",
+    "warnings": [],
+    "model": "gemini-3.6-flash"
+  },
+  "asOf": "2026-12-09",
+  "createdAt": "2026-12-09 10:51",
+  "figure": {
+    "target": [
+      {
+        "text": "ザンビアの教員養成系/学生202名",
+        "evidence": "The sample comprised 202 pre-service teachers selected purposively from two teacher-training public universities in Zambia."
+      },
+      {
+        "text": "理科・数学の/教育学部学生",
+        "evidence": "This study is a comparative examination of the technological pedagogical content knowledge (TPACK) self-efficacy of 202 pre-service science and mathematics teachers enrolled at two Zambian universities."
+      }
+    ],
+    "conditions": [
+      {
+        "text": "大学・性別・学年・/専攻分野",
+        "evidence": "Do the students’ TPACK self-efficacies differ based on gender, year of study, subject specialization, and university of study?"
+      },
+      {
+        "text": "TPACK領域・/自己効力感",
+        "evidence": "The study assessed pre-service teachers’ self-perception of their technological knowledge (TK), pedagogical knowledge (PK) as well as their specialized content knowledge (CK)."
+      }
+    ],
+    "measures": [
+      {
+        "text": "オンラインでの/質問紙調査実施",
+        "evidence": "The questionnaire was administered online using Google Forms."
+      },
+      {
+        "text": "5段階の/リカート尺度による測定",
+        "evidence": "The survey was composed of a Likert scale with five possible responses: strongly agree (5), agree (4), neither strongly agree nor disagree (3), disagree (2), and strongly disagree (1)"
+      }
+    ],
+    "results": [
+      {
+        "text": "t検定：大学間差なし/（p=.83）",
+        "evidence": "the results indicate that students’ self-efficacy at the two universities was not statistically different (t[200]=2.11, p=.83);"
+      },
+      {
+        "text": "t検定：男性3.70点・/女性3.51点",
+        "evidence": "The results in Table 4 show a significant difference in the total TPACK for males (M=3.70, SD=.59) and females (M=3.51, SD=.68) in favor of males (t[200]=2.11, p=.036)."
+      },
+      {
+        "text": "一元配置分散分析：/TPKの専攻差 (p=.006)",
+        "evidence": "The perceived TPK of pre-service biology, chemistry, mathematics and physics pre-service teachers were significantly different (F[3, 199]=3.62, p=.006)."
+      }
+    ]
+  }
+}
