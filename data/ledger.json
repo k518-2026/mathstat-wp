@@ -2677,6 +2677,37 @@
       "model": "gemini-3.6-flash",
       "createdAt": "2026-12-09 10:51",
       "note": ""
+    },
+    "W4411206679": {
+      "doi": "10.1038/s41586-025-09126-4",
+      "title": "Rapid emergence of a maths gender gap in first grade",
+      "citedBy": 87,
+      "year": "2025",
+      "status": "ready",
+      "titleJa": "小学1年生における算数のジェンダー差の急速な出現",
+      "model": "gemini-3.6-flash",
+      "createdAt": "2026-12-10 21:31",
+      "note": "論文に根拠が見つからない記述を取り除いた（1件）: 教員の算数に対する不安が女子児童の算数成績に及ぼす影響を検討した研究であり、本研…（候補の理由が、この論文の内容を主張している）"
+    },
+    "W2726748072": {
+      "doi": "10.24815/jdm.v4i1.6902",
+      "title": "Meningkatkan Kemampuan Representasi Matematis melalui Penerapan Model Problem Based Learning",
+      "citedBy": 74,
+      "year": "2017",
+      "status": "skipped",
+      "note": "PDF を取得できない",
+      "checkedAt": "2026-12-10 21:33",
+      "via": "pc"
+    },
+    "W4293225788": {
+      "doi": "10.1080/15391523.2022.2030268",
+      "title": "Two is better than one—Examining biology-specific TPACK and its T-dimensions from two angles",
+      "citedBy": 66,
+      "year": "2022",
+      "status": "skipped",
+      "note": "PDF を取得できない",
+      "checkedAt": "2026-12-10 21:33",
+      "via": "pc"
     }
   }
 }
