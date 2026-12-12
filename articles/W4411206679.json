@@ -114,5 +114,39 @@
     "model": "gemini-3.6-flash"
   },
   "asOf": "2026-12-10",
-  "createdAt": "2026-12-10 21:31"
+  "createdAt": "2026-12-10 21:31",
+  "figure": {
+    "target": [
+      {
+        "text": "フランスの小学1・2年生/2,653,082名",
+        "evidence": "we report the results of a 4-year longitudinal assessment of language and mathematical performance of all French first and second graders (2,653,082 children)."
+      },
+      {
+        "text": "4年間の縦断的データ",
+        "evidence": "We analysed four consecutive cohorts of 5-to-7-year-old first graders from 2018 to 2022."
+      }
+    ],
+    "conditions": [
+      {
+        "text": "言語と数学の能力",
+        "evidence": "The maths tests included digit identification, counting, number comparison, number line knowledge, problem-solving, calculation and geometry, whereas the language tests covered letter knowledge, letter–sound correspondences, phonological awareness, reading aloud, vocabulary, oral comprehension and reading comprehension"
+      }
+    ],
+    "measures": [
+      {
+        "text": "正規化およびガウス化",
+        "evidence": "we then transformed this mean into a z score through Gaussianization (variables were centred with a mean of 0 and a s.d. of 1)."
+      }
+    ],
+    "results": [
+      {
+        "text": "数学の性差/4ヶ月で有意",
+        "evidence": "After 4 months of schooling, a small but already highly significant gap was found favouring boys (Cohen’s dT2 = 0.0468)"
+      },
+      {
+        "text": "1年後/効果量0.20",
+        "evidence": "and reached an effect size of about 0.20 after 1 year."
+      }
+    ]
+  }
 }

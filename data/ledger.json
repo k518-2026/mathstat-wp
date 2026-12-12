@@ -2708,6 +2708,140 @@
       "note": "PDF を取得できない",
       "checkedAt": "2026-12-10 21:33",
       "via": "pc"
+    },
+    "W2934278248": {
+      "doi": "10.29333/iejme/5746",
+      "title": "Geogebra as a Scaffolding Tool for Exploring Analytic Geometry Structure and Developing Mathematical Thinking of Diverse Achievers",
+      "citedBy": 52,
+      "year": "2019",
+      "status": "ready",
+      "titleJa": "多様な習熟度の生徒の解析幾何学構造の探索および数学的思考の育成における足場かけツールとしてのGeoGebra",
+      "model": "gemma4:12b",
+      "createdAt": "2026-12-11 19:30",
+      "note": "論文に根拠が見つからない記述を取り除いた（1件）: GeoGebraを用いた具体的なレッスン設計に関する研究であり、本論文で示された…（候補の理由が、この論文の内容を主張している）"
+    },
+    "W210732618": {
+      "doi": "10.7717/peerj.939",
+      "title": "Longitudinal relations among inattention, working memory, and academic achievement: testing mediation and the moderating role of gender",
+      "citedBy": 52,
+      "year": "2015",
+      "status": "skipped",
+      "note": "PDF を取得できない",
+      "checkedAt": "2026-12-11 19:31",
+      "via": "pc"
+    },
+    "W4410701209": {
+      "doi": "10.1007/s11858-025-01704-0",
+      "title": "Research on classroom practice and students’ errors in mathematics education: a scoping review of recent developments for 2018-2023",
+      "citedBy": 51,
+      "year": "2025",
+      "status": "skipped",
+      "note": "テーマ外: 量的な統計分析ではない・質的研究のみ（Ollama gemma4:12b の判定）",
+      "checkedAt": "2026-12-11 19:32",
+      "via": "pc"
+    },
+    "W2117303000": {
+      "doi": "10.30191/ets.201501_18(1).0014",
+      "title": "Exploring the Profiles and Interplays of Pre-Service and In-Service Teachers' Technological Pedagogical Content Knowledge (TPACK) in China",
+      "citedBy": 170,
+      "year": "2015",
+      "status": "skipped",
+      "note": "テーマ外: 算数・数学の学習が対象ではない（Ollama gemma4:12b-it-qat の判定）",
+      "checkedAt": "2026-12-13 02:31",
+      "via": "pc"
+    },
+    "W2150156472": {
+      "doi": "10.1037/a0036793",
+      "title": "Does calculation or word-problem instruction provide a stronger route to prealgebraic knowledge?",
+      "citedBy": 124,
+      "year": "2014",
+      "status": "skipped",
+      "note": "PDF を取得できない",
+      "checkedAt": "2026-12-13 02:31",
+      "via": "pc"
+    },
+    "W2099311854": {
+      "doi": "10.3102/0162373714536608",
+      "title": "Which Instructional Practices Most Help First-Grade Students With and Without Mathematics Difficulties?",
+      "citedBy": 107,
+      "year": "2015",
+      "status": "skipped",
+      "note": "PDF を取得できない",
+      "checkedAt": "2026-12-13 02:31",
+      "via": "pc"
+    },
+    "W2008165171": {
+      "doi": "10.1016/j.lindif.2011.05.002",
+      "title": "The cognitive predictors of computational skill with whole versus rational numbers: An exploratory study",
+      "citedBy": 100,
+      "year": "2011",
+      "status": "skipped",
+      "note": "PDF を取得できない",
+      "checkedAt": "2026-12-13 02:31",
+      "via": "pc"
+    },
+    "W2161446459": {
+      "doi": "10.1111/j.2044-8279.2011.02043.x",
+      "title": "Longitudinal study of low and high achievers in early mathematics",
+      "citedBy": 91,
+      "year": "2011",
+      "status": "ready",
+      "titleJa": "初期算数における低達成児と高達成児の縦断的研究",
+      "model": "gemma4:12b-it-qat",
+      "createdAt": "2026-12-13 02:33",
+      "note": ""
+    },
+    "W2793342130": {
+      "doi": "10.18844/wjet.v10i1.3351",
+      "title": "The relationship between technological pedagogical content knowledge (TPACK) self-efficacy belief levels and the usage of Web 2.0 applications of pre-service science teachers",
+      "citedBy": 69,
+      "year": "2018",
+      "status": "skipped",
+      "note": "テーマ外: 算数・数学の学習が対象ではない（Ollama gemma4:12b-it-qat の判定）",
+      "checkedAt": "2026-12-13 02:38",
+      "via": "pc"
+    },
+    "W3167417496": {
+      "doi": "10.1080/10986065.2021.1919817",
+      "title": "Can students with different language backgrounds profit equally from a language-responsive instructional approach for percentages? Differential effectiveness in a field trial",
+      "citedBy": 59,
+      "year": "2021",
+      "status": "skipped",
+      "note": "PDF を取得できない",
+      "checkedAt": "2026-12-13 02:38",
+      "via": "pc"
+    },
+    "W1978065396": {
+      "doi": "10.1016/j.jecp.2013.09.006",
+      "title": "Longitudinal mediators of achievement in mathematics and reading in typical and atypical development",
+      "citedBy": 58,
+      "year": "2013",
+      "status": "skipped",
+      "note": "PDF を取得できない",
+      "checkedAt": "2026-12-13 02:38",
+      "via": "pc"
+    },
+    "W4409346720": {
+      "doi": "10.1007/s44217-025-00475-w",
+      "title": "The impact of constructivist methods on students' mathematical problem-solving",
+      "citedBy": 51,
+      "year": "2025",
+      "status": "ready",
+      "titleJa": "構成主義的手法が学生の数学的問題解決に与える影響",
+      "model": "gemma4:12b-it-qat",
+      "createdAt": "2026-12-13 02:39",
+      "note": ""
+    },
+    "W4220889225": {
+      "doi": "10.1007/s10763-022-10259-5",
+      "title": "Primary Preservice Teachers’ Mathematics Teaching Efficacy Beliefs: the Role Played by Mathematics Attainment, Educational Level, Preparedness to Teach, and Gender",
+      "citedBy": 51,
+      "year": "2022",
+      "status": "ready",
+      "titleJa": "初任教員候補者の数学指導における自己効力感：数学の学力、教育課程、指導への準備状況、および性別の役割",
+      "model": "gemma4:12b-it-qat",
+      "createdAt": "2026-12-13 02:42",
+      "note": ""
     }
   }
 }

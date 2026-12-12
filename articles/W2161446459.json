@@ -1,0 +1,125 @@
+{
+  "paper": {
+    "id": "W2161446459",
+    "doi": "10.1111/j.2044-8279.2011.02043.x",
+    "title": "Longitudinal study of low and high achievers in early mathematics",
+    "authors": [
+      "José Ignacio Navarro Guzmán",
+      "Manuel Aguilar Villagrán",
+      "Esperanza Marchena Consejero",
+      "Gonzalo Ruiz"
+    ],
+    "authorCount": 6,
+    "venue": "British Journal of Educational Psychology",
+    "volume": "82",
+    "issue": "1",
+    "pages": "28–41",
+    "year": "2011",
+    "citedBy": 91,
+    "url": "https://doi.org/10.1111/j.2044-8279.2011.02043.x",
+    "license": "other-oa",
+    "pdfUrl": "https://rodin.uca.es/bitstream/10498/16779/1/br%20journal%202012.pdf"
+  },
+  "article": {
+    "relevant": true,
+    "relevanceReason": "算数・数学の学習を対象にした量的研究（Ollama gemma4:12b-it-qat の判定）",
+    "titleJa": "初期算数における低達成児と高達成児の縦断的研究",
+    "sections": {
+      "what": "この研究は、5歳から7歳の子供を対象に、初期の算数能力がその後の学習過程でどのように推移するかを調査した2年間の縦断的研究です。スペインの3つの小学校（幼稚園を含む）に在籍する127人の児童を対象に、幼稚園の3年次、同年度の終わり、そして小学1年次の計3回、初期算数テスト（ENT）を用いて評価を行いました。研究の主な目的は、子供たちの算数能力の推移を監視し、特に算数学習障害のリスクがある低達成児と高達成児の特性を明らかにすることです。",
+      "novelty": "先行研究では、算数学習障害の予測因子や認知変数の影響、あるいは特定の社会人口統計学的変数の影響が個別に検討されてきました。本研究の新規性は、これらを統合し、幼稚園から小学1年次という重要な移行期間における算数能力の安定性を縦断的に追跡した点にあります。特に、家庭環境などの社会人口統計学的要因が、低達成児と高達成児の間にどのような差異をもたらすのかを多角的に分析しようとした点に重要性があります。",
+      "method": "統計的な分析にあたっては、まず初期のテスト結果に基づいて児童を「高達成（HA）」「中達成（MA）」「低達成（LA）」の3グループに分類しました。年齢を共変量とした分散分析（ANCOVA）を用いて、3回の測定におけるグループ間の有意な差を検証しています。また、社会人口統計学的変数（家庭の形態、親の教育・職業、子供の数、出生順位、家庭内のコンピュータ台数、テレビ視聴時間、教師の訪問頻度など）と達成度の関係を調べるため、順序尺度を含む変数を考慮して非パラメトリック検定を用いています。",
+      "validation": "分析の結果、すべてのグループで年齢や就学期間に伴うスコアの向上が確認されました。高達成児の約60％が2回目の測定でも高スコアを維持し、さらに95％が3回目の測定でも高スコアを維持するという高い一貫性を示しました。一方で、初期に低達成児と分類された児童のうち、約28％が小学1年次終了時まで低スコアのままでした。社会人口統計学的要因については、家庭内のコンピュータ台数のみが、高達成児と低達成児の間で統計的に有意な差（p < .023）を示す結果となりました。",
+      "implications": "本研究は、初期の算数能力が比較的安定していることを示唆しており、特に標準的なカリキュラムだけでは十分なスキル習得に至らない低達成児の存在を浮き彫りにしています。早期のスクリーニングによって学習障害のリスクを特定し、個別の指導プログラムを導入することの重要性が示唆されています。ただし、本研究では特定の社会人口統計学的プロファイルを特定するには至っておらず、より大規模なサンプルや、家庭での学習支援の質といった詳細な変数の調査が今後の課題として残されています。",
+      "nextLead": "本研究では、家庭環境や認知能力が初期の算数能力に与える影響を検討しました。次に、より具体的な認知機能（ワーキングメモリなど）や、数概念の獲得プロセスがどのように学習障害の予測に寄与するかを詳しく知るために、関連する先行研究を読み進めることが有効です。"
+    },
+    "nextReads": [
+      {
+        "paper": {
+          "id": "W2171824296",
+          "doi": "10.1016/j.jecp.2009.01.004",
+          "title": "Working memory and individual differences in mathematics achievement: A longitudinal study from first grade to second grade",
+          "authors": [
+            "Bert De Smedt",
+            "Rianne Janssen",
+            "Kelly Bouwens",
+            "Lieven Verschaffel"
+          ],
+          "authorCount": 6,
+          "venue": "Journal of Experimental Child Psychology",
+          "volume": "103",
+          "issue": "2",
+          "pages": "186–201",
+          "year": "2009",
+          "citedBy": 546,
+          "url": "https://doi.org/10.1016/j.jecp.2009.01.004"
+        },
+        "reason": "本論文が引用している研究であり、ワーキングメモリと算数能力の関連を縦断的に調査しているため、認知的な側面からの補足として有用です。"
+      },
+      {
+        "paper": {
+          "id": "W2160767082",
+          "doi": "10.1111/j.1540-5826.2005.00129.x",
+          "title": "Kindergarten Predictors of Math Learning Disability",
+          "authors": [
+            "Michèle M. M. Mazzocco",
+            "Richard E. Thompson"
+          ],
+          "authorCount": 2,
+          "venue": "Learning Disabilities Research and Practice",
+          "volume": "20",
+          "issue": "3",
+          "pages": "142–155",
+          "year": "2005",
+          "citedBy": 446,
+          "url": "https://doi.org/10.1111/j.1540-5826.2005.00129.x"
+        },
+        "reason": "本論文で言及されている幼稚園段階での算数学習障害の予測因子に関する研究であり、早期介入の文脈を深めるために適しています。"
+      }
+    ],
+    "terms": [],
+    "links": [],
+    "intro": "幼稚園から小学1年次にかけて、子供の算数能力はどう変化するのでしょうか。初期の低達成児が抱える課題と、家庭環境の影響を縦断的に調査した研究を紹介します。",
+    "warnings": [],
+    "model": "gemma4:12b-it-qat"
+  },
+  "asOf": "2026-12-13",
+  "createdAt": "2026-12-13 02:33",
+  "figure": {
+    "target": [
+      {
+        "text": "スペインの幼稚園/小学校の児童",
+        "evidence": "A selected sample of 127 students (64 female; 63 male) participated."
+      },
+      {
+        "text": "5～7歳の児童",
+        "evidence": "the students were approximately 5 years old (M = 5.2; SD = 0.28; range = 4.5–5.8)."
+      }
+    ],
+    "conditions": [
+      {
+        "text": "8つの社会人口統計学的変数",
+        "evidence": "eight socio-demographic characteristics were also evaluated: family model, education of the parent(s), job of the parent(s), number of family members, birth order, number of computers at home, frequency of teacher visits, and hours watching television."
+      }
+    ],
+    "measures": [
+      {
+        "text": "ENTを用いた3段階の評価",
+        "evidence": "Three parallel assessments (Measurements 1, 2, and 3) were carried out at the time points described above."
+      },
+      {
+        "text": "保護者へのアンケート調査",
+        "evidence": "the parents of all the participants were asked to complete a questionnaire to obtain the socio-demographic data."
+      }
+    ],
+    "results": [
+      {
+        "text": "低達成者の28%が低水準を維持",
+        "evidence": "Seven participants (28%) who were LA in kindergarten continued to exhibit the same low performance in ENT Measurement 3"
+      },
+      {
+        "text": "家庭のコンピュータ台数のみ有意",
+        "evidence": "The only statistically significant difference in the demographic variables between HA and LA students was with respect to ‘number of computers available at home’ (U = 127; p < .023)"
+      }
+    ]
+  }
+}

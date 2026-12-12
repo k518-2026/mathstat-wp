@@ -1,0 +1,125 @@
+{
+  "paper": {
+    "id": "W4220889225",
+    "doi": "10.1007/s10763-022-10259-5",
+    "title": "Primary Preservice Teachers’ Mathematics Teaching Efficacy Beliefs: the Role Played by Mathematics Attainment, Educational Level, Preparedness to Teach, and Gender",
+    "authors": [
+      "Aisling Twohill",
+      "Siún Nic Mhuirí",
+      "Lorraine Harbison",
+      "Anastasios Karakolidis"
+    ],
+    "authorCount": 4,
+    "venue": "International Journal of Science and Mathematics Education",
+    "volume": "21",
+    "issue": "2",
+    "pages": "601–622",
+    "year": "2022",
+    "citedBy": 51,
+    "url": "https://doi.org/10.1007/s10763-022-10259-5",
+    "license": "cc-by",
+    "pdfUrl": "https://link.springer.com/content/pdf/10.1007/s10763-022-10259-5.pdf"
+  },
+  "article": {
+    "relevant": true,
+    "relevanceReason": "算数・数学の学習を対象にした量的研究（Ollama gemma4:12b-it-qat の判定）",
+    "titleJa": "初任教員候補者の数学指導における自己効力感：数学の学力、教育課程、指導への準備状況、および性別の役割",
+    "sections": {
+      "what": "この研究は、アイルランドの大学で初任の小学校教員養成課程を受けている学生を対象に、数学指導における自己効力感の構造を調査したものです。調査対象は、学部課程と大学院課程の学生計186名で、それぞれ数学教育の講義を1つ、小学校での実習を1回経験した段階で実施されました。研究の目的は、学生が「自分には数学を教える能力がある」と信じる個人的な効力感と、「数学の指導によって子供の学習を促進できる」と信じる結果への期待感の二つの側面を、数学の学力、教育課程のレベル、指導への準備状況、および性別の4つの要因から分析することです。",
+      "novelty": "教師の自己効力感に関する先行研究では、個人の能力に対する信念と、指導の結果に対する期待が混同されることが指摘されてきました。本研究の重要な点は、自己効力感を「個人的な能力（教師と指導の関係）」と「結果への期待（教師と学習の関係）」という二つの異なる構成概念として明確に定義し、それらが個別の要因によってどのように異なって影響を受けるかを多変量解析によって明らかにしようとした点にあります。特に、初任教員がまだ実務経験が少ない段階において、どのような要因がこれらの信念を形成するのかを特定することを目指しています。",
+      "method": "本研究では、自己効力感を測定するために「数学指導自己効力感尺度（MTEBI）」を用い、個人的な数学指導の効力感（PMTE）と数学指導の結果への期待感（MTOE）の2つの指標を算出しました。また、大学の講義を通じて得られた「指導への準備状況（PT）」を独自に測定しました。統計手法としては、まず各要因と各効力感指標との相関を調べる二変量解析を行い、次に他の変数を制御した状態で各要因が効力感に与える影響を特定するために、重回帰分析を採用しました。これにより、単一の要因だけでなく、複数の要因が複雑に絡み合う中でどの要素が重要な予測因子となるかを検討しています。",
+      "validation": "分析の結果、二変量解析では数学の学力、指導への準備状況、結果への期待感のすべてが個人的な効力感（PMTE）と有意な相関を示しました。しかし、重回帰分析において他の変数を制御すると、指導への準備状況（PT）と数学の学力のみがPMTEの有意な予測因子として残りました。一方で、結果への期待感（MTOE）については、重回帰分析において性別のみが有意な予測因子として残りました。特に、女性の学生は男性よりも高い結果への期待感を示す傾向があることが示されました。また、指導への準備状況は、PMTEの最も強い予測因子であることが示唆されています。",
+      "implications": "本研究は、教員養成課程において、学生が指導の準備状況を実感できるような具体的なカリキュラム（指導案の構成、適切な問いの作成、活動の選定など）を提供することが、指導への自信を高めるために重要であることを示唆しています。また、数学の学力が低い学生に対しては、自己効力感が低下する可能性があるため、個別の支援が必要であることも示されています。一方で、本研究の限界として、サンプルサイズが比較的小さく、特に大学院生の数が少ないことや、因果関係を断定できない相関研究である点が挙げられます。今後の課題として、より大規模な調査や縦断的な追跡調査が求められます。",
+      "nextLead": "教師の自己効力感の形成における先行要因をより深く理解するためには、教員養成における「習得経験」や「代理経験」がどのように自己効力感に結びつくのかを理論的に掘り下げる必要があります。特に、新任教員と経験豊富な教員の間で、これらの信念がどのように変化するかを比較する視点へと進むことが有効です。"
+    },
+    "nextReads": [
+      {
+        "paper": {
+          "id": "W2014933116",
+          "doi": "10.1016/j.tate.2006.05.003",
+          "title": "The differential antecedents of self-efficacy beliefs of novice and experienced teachers",
+          "authors": [
+            "Megan Tschannen‐Moran",
+            "Anita Woolfolk Hoy"
+          ],
+          "authorCount": 2,
+          "venue": "Teaching and Teacher Education",
+          "volume": "23",
+          "issue": "6",
+          "pages": "944–956",
+          "year": "2006",
+          "citedBy": 3185,
+          "url": "https://doi.org/10.1016/j.tate.2006.05.003"
+        },
+        "reason": "本研究で扱った初任教員の自己効力感の先行要因について、経験豊富な教員との比較を通じて、自己効力感の変容プロセスをより深く理解するための基礎的な知見が得られます。"
+      },
+      {
+        "paper": {
+          "id": "W2088537721",
+          "doi": "10.1007/s10648-010-9141-8",
+          "title": "Teacher Efficacy Research 1998–2009: Signs of Progress or Unfulfilled Promise?",
+          "authors": [
+            "Robert M. Klassen",
+            "Virginia M. C. Tze",
+            "Shea Matthew Betts",
+            "Kelly A. Gordon"
+          ],
+          "authorCount": 4,
+          "venue": "Educational Psychology Review",
+          "volume": "23",
+          "issue": "1",
+          "pages": "21–43",
+          "year": "2010",
+          "citedBy": 1349,
+          "url": "https://doi.org/10.1007/s10648-010-9141-8"
+        },
+        "reason": "教師の自己効力感に関する過去の進展と課題を俯瞰するレビュー論文であり、本研究の背景にある理論的枠組みや、研究分野全体の動向を把握するのに役立ちます。"
+      }
+    ],
+    "terms": [],
+    "links": [],
+    "intro": "数学を教える自信は、教師の学力や性別、あるいは養成課程での準備状況のどこから生まれるのでしょうか。最新の研究から、指導への準備状況が自信を支える鍵となる可能性を探ります。",
+    "warnings": [],
+    "model": "gemma4:12b-it-qat"
+  },
+  "asOf": "2026-12-13",
+  "createdAt": "2026-12-13 02:42",
+  "figure": {
+    "target": [
+      {
+        "text": "アイルランドの/初任教員養成生",
+        "evidence": "A total of 186 students responded to a questionnaire"
+      },
+      {
+        "text": "大学/学部および大学院生",
+        "evidence": "The participants in this study had each completed 1 year of their initial teacher education programme, whether undergraduate or postgraduate."
+      }
+    ],
+    "conditions": [
+      {
+        "text": "予測変数",
+        "evidence": "the extent to which differences in efficacy are explained by students’ mathematics attainment level prior to entry into teacher education; the educational level of the students (whether postgraduate or undergraduate); students’ sense of preparedness to teach mathematics on school placement; and students’ gender."
+      },
+      {
+        "text": "個人用/数学指導効力感(PMTE)",
+        "evidence": "personal mathematics teaching efficacy (PMTE)"
+      },
+      {
+        "text": "数学指導/成果期待感(MTOE)",
+        "evidence": "mathematics teaching outcome expectancy (MTOE)"
+      }
+    ],
+    "measures": [
+      {
+        "text": "指導への準備状況",
+        "evidence": "we designed four questions relating to key content of the modules, rather than a general sense of preparedness, for example “I knew where to find good quality lesson and activity ideas that I could use in classrooms.”"
+      }
+    ],
+    "results": [
+      {
+        "text": "重回帰分析/MTOE",
+        "evidence": "The only statistically significant predictor of students’ MTOE on the models was gender, with females tending to have significantly higher levels of outcome expectancy than their male peers."
+      }
+    ]
+  }
+}
