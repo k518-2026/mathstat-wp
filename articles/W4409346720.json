@@ -1,0 +1,134 @@
+{
+  "paper": {
+    "id": "W4409346720",
+    "doi": "10.1007/s44217-025-00475-w",
+    "title": "The impact of constructivist methods on students' mathematical problem-solving",
+    "authors": [
+      "Blerina Çibukçiu"
+    ],
+    "authorCount": 1,
+    "venue": "Discover Education",
+    "volume": "4",
+    "issue": "1",
+    "pages": "83",
+    "year": "2025",
+    "citedBy": 51,
+    "url": "https://doi.org/10.1007/s44217-025-00475-w",
+    "license": "cc-by-nc-nd",
+    "pdfUrl": "https://link.springer.com/content/pdf/10.1007/s44217-025-00475-w.pdf"
+  },
+  "article": {
+    "relevant": true,
+    "relevanceReason": "算数・数学の学習を対象にした量的研究（Ollama gemma4:12b-it-qat の判定）",
+    "titleJa": "構成主義的手法が学生の数学的問題解決に与える影響",
+    "sections": {
+      "what": "この研究は、現代の教育研究において重要な課題である、数学の問題解決における学生のパフォーマンスに対する構成主義的手法の影響を調査したものです。具体的には、従来の暗記や丸暗記を重視する指導法の限界に着目し、構成主義的なアプローチが小学3年生の数学の問題解決能力にどのような影響を与えるかを分析することを目的としています。研究では、143名の小学3年生を対象に、構成主義的手法を用いる実験群と、標準的な教材を用いて従来の手法を継続する統制群に分けて調査を行いました。",
+      "novelty": "本研究は、従来の知識伝達型指導法が学生の深い理解を妨げ、実生活への応用を困難にしているという問題意識に基づいています。先行研究では、構成主義が数学学習の重要な基盤であることや、深い理解と持続的な学習を促進することが示されてきましたが、本研究では具体的な指導ガイドや5Eモデル、CRAモデルなどの具体的な構成主義的枠組みを統合して導入しています。特に、児童が主体的に知識を構築するプロセスを重視する指導が、具体的な問題解決能力の向上に寄与するかを検証している点が重要です。",
+      "method": "研究手法として、準実験デザインを用いた量的研究を採用しました。実験群には、研究者や専門家によって開発された構成主義的手法の指導ガイドが提供され、教師は事前のトレーニングを受けて指導を行いました。統計分析には、実験前後のスコアの差を比較するために対応のあるt検定を用いました。また、データの正規性を確認するためにコルモゴロフ・スミルノフ検定を、分散の等質性を確認するためにルビーンの検定を実施しています。評価指標には、ブルームの分類学に基づく記憶、理解、応用、分析、評価、創造の各レベルを含む問題が含まれました。",
+      "validation": "分析の結果、構成主義的手法を用いた実験群において、事前テストと事後テストの平均スコアの間に統計的に有意な差があることが示されました。事前テストの平均スコアは39.77であったのに対し、事後テストでは59.46へと上昇し、平均差は-19.69でした。この差は、p値が0.001未満（p < 0.001）であり、統計的に有意な改善であることを示しています。また、95%信頼区間は[-20.384: -18.988]となっており、構成主義的手法の使用が数学的問題解決能力の向上に正の影響を与えたことを示唆しています。一方で、統制群では顕著な変化は見られませんでした。",
+      "implications": "この研究の結果は、構成主義的手法を数学の指導に取り入れることが、学生の問題解決能力を向上させるための効果的な戦略になる可能性を示唆しています。特に、児童が主体的に知識を構築し、対話やグループ活動を通じて実生活の文脈に関連付けるアプローチが有効であると考えられます。ただし、本研究には実施期間の短さ、対象学生数の限定、および量的手法のみを用いたことによる質的な分析の欠如といった限界があります。今後は、教師の経験や学生の属性などの外部要因を考慮した、より多角的な分析が求められます。",
+      "nextLead": "構成主義的なアプローチが具体的な問題解決能力に与える効果を、本研究では定量的に明らかにしました。次に、この理論的背景をより深く理解するために、構成主義の視点から数学教育の枠組みを再構築しようとする理論的な議論や、他の具体的な学習モデルとの関連性を探る研究へと進むことが推奨されます。"
+    },
+    "nextReads": [
+      {
+        "paper": {
+          "id": "W2094563572",
+          "doi": "10.5951/jresematheduc.26.2.0114",
+          "title": "Reconstructing Mathematics Pedagogy from a Constructivist Perspective",
+          "authors": [
+            "Martin A. Simon"
+          ],
+          "authorCount": 1,
+          "venue": "Journal for Research in Mathematics Education",
+          "volume": "26",
+          "issue": "2",
+          "pages": "114–145",
+          "year": "1995",
+          "citedBy": 2282,
+          "url": "https://doi.org/10.5951/jresematheduc.26.2.0114"
+        },
+        "reason": "構成主義の視点から数学教育のペダゴジーを再構築する理論的枠組みを提供しており、本研究の背景にある教育哲学をより深く理解するのに役立ちます。"
+      },
+      {
+        "paper": {
+          "id": "W1964259363",
+          "doi": "10.1207/s15326985ep2302_2",
+          "title": "The Tension Between Theories of Learning and Instruction in Mathematics Education",
+          "authors": [
+            "Paul Cobb"
+          ],
+          "authorCount": 1,
+          "venue": "Educational Psychologist",
+          "volume": "23",
+          "issue": "2",
+          "pages": "87–103",
+          "year": "1988",
+          "citedBy": 388,
+          "url": "https://doi.org/10.1207/s15326985ep2302_2"
+        },
+        "reason": "学習理論と数学教育における指導の間の緊張関係を論じており、構成主義的な理論を実際の教室での指導に落とし込む際の課題を考察する上で価値があります。"
+      }
+    ],
+    "terms": [],
+    "links": [],
+    "intro": "構成主義的な指導法は、子供たちの数学的な問題解決能力を本当に高めるのでしょうか。小学3年生を対象とした実証研究の成果を紹介します。",
+    "warnings": [],
+    "model": "gemma4:12b-it-qat"
+  },
+  "asOf": "2026-12-13",
+  "createdAt": "2026-12-13 02:39",
+  "figure": {
+    "target": [
+      {
+        "text": "コソボの小学3年生/143名",
+        "evidence": "The sample consists of 143 third-graders"
+      },
+      {
+        "text": "実験群/70名",
+        "evidence": "70 students were included in the experimental group"
+      },
+      {
+        "text": "統制群/73名",
+        "evidence": "73 were engaged in the control classes"
+      }
+    ],
+    "conditions": [
+      {
+        "text": "構成主義的指導/実験群",
+        "evidence": "the experimental group which used constructivist methods for solving mathematical problems"
+      },
+      {
+        "text": "伝統的な指導/統制群",
+        "evidence": "the controlled group which continued using traditional methods through standard teaching materials and relevant textbooks"
+      }
+    ],
+    "measures": [
+      {
+        "text": "事前テストと事後テスト",
+        "evidence": "All students were tested on mathematical-problem solving twice, once before the intervention and once after the intervention."
+      },
+      {
+        "text": "ブルームの教育目標分類に基づく問題",
+        "evidence": "The test was compiled based on the levels of knowledge (remembering, understanding, applying, analyzing, evaluating and creating) (Table 3) according to Bloom’s Taxonomy [31]"
+      },
+      {
+        "text": "1ヶ月間の介入",
+        "evidence": "only based on traditional methods and relevant textbooks for a period of one month."
+      }
+    ],
+    "results": [
+      {
+        "text": "Paired Samples T-test",
+        "evidence": "Statistical analysis was performed using SPSS (version 27) and included Paired Samples T-test analysis."
+      },
+      {
+        "text": "事前テスト/平均39.77点",
+        "evidence": "The average score in the pre-test was M = 39.77"
+      },
+      {
+        "text": "事後テスト/平均59.46点",
+        "evidence": "while in the post-test it was M = 59.46"
+      }
+    ]
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "paper": {
+    "id": "W2934278248",
+    "doi": "10.29333/iejme/5746",
+    "title": "Geogebra as a Scaffolding Tool for Exploring Analytic Geometry Structure and Developing Mathematical Thinking of Diverse Achievers",
+    "authors": [
+      "Muhammad Khalil",
+      "Umair Khalil",
+      "Zahoor ul Haq"
+    ],
+    "authorCount": 3,
+    "venue": "International Electronic Journal of Mathematics Education",
+    "volume": "14",
+    "issue": "2",
+    "pages": "",
+    "year": "2019",
+    "citedBy": 52,
+    "url": "https://doi.org/10.29333/iejme/5746",
+    "license": "cc-by",
+    "pdfUrl": "https://www.iejme.com/download/geogebra-as-a-scaffolding-tool-for-exploring-analytic-geometry-structure-and-developing-mathematical-5746.pdf"
+  },
+  "article": {
+    "relevant": true,
+    "relevanceReason": "算数・数学の学習を対象にした量的研究（Ollama gemma4:12b の判定）",
+    "titleJa": "多様な習熟度の生徒の解析幾何学構造の探索および数学的思考の育成における足場かけツールとしてのGeoGebra",
+    "sections": {
+      "what": "この研究は、解析幾何学の学習において、動的幾何学ソフトウェアであるGeoGebraが生徒の数学的思考にどのような影響を与えるかを調査した実験的研究です。対象はパキスタンの男子高校の12年生40名で、過去の成績に基づき、高い習熟度の生徒と低い習熟度の生徒に分類されました。研究の目的は、GeoGebraを用いた指導が、異なる習熟度の生徒の数学的思考の行動に与える潜在的な効果を明らかにすることにあります。",
+      "novelty": "本研究は、解析幾何学における代数と幾何学の二重の性質に焦点を当てています。解析幾何学の構造を「代数的幾何学的思考モデル」として定義し、一般化、分析、論理的思考、抽象的思考、問題解決、表現という6つの側面から数学的思考を捉える枠組みを用いています。GeoGebraを単なるツールとしてではなく、代数と幾何学を統合する足場かけツールとして位置づけ、多様な習熟度の生徒に対する効果を検証している点が特徴です。",
+      "method": "研究では、実験群と対照群の2つのグループを作成し、それぞれに高い習熟度の生徒と低い習熟度の生徒を含めました。実験群にはGeoGebraを用いた指導を行い、対照群には従来の指導を行いました。統計手法としては、グループ間の数学的思考の平均スコアを比較するために二元配置分散分析（ANOVA）を用い、特定のグループ間の有意差を特定するために事後検定を実施しました。また、数学的思考を測定するために、6つの側面を統合した基準テストを開発しました。",
+      "validation": "分析の結果、GeoGebraを用いた指導は、実験群のすべての生徒において数学的思考の平均スコアを有意に向上させることが示されました。分散分析の結果、F値は34.82、p値は0.000であり、グループ間で有意な差があることが示されました。事後検定では、実験群の高い習熟度の生徒と対照群の高い習熟度の生徒の比較において、p値が0.031となり、有意な差が認められました。また、低い習熟度の生徒の比較においても、p値はほぼ0となり、有意な差が示されました。",
+      "implications": "この研究は、GeoGebraが解析幾何学の抽象的な概念を具体化し、代数と幾何学の統合的な理解を促進する効果的な足場かけツールになり得ることを示唆しています。特に、高い習熟度の生徒だけでなく、低い習熟度の生徒にとっても数学的思考を向上させる可能性があることが示されました。一方で、この研究は特定の学年と特定のソフトウェアに焦点を当てたものであり、他の数学分野や異なる教育環境における普遍的な効果については、さらなる調査が必要であると考えられます。",
+      "nextLead": "GeoGebraを用いた指導の効果をより深く理解するために、次は具体的な授業設計や、他の数学的概念への応用、あるいは生徒の思考プロセスの質的な変化に焦点を当てた研究へと進むことが有益です。"
+    },
+    "nextReads": [
+      {
+        "paper": {
+          "id": "W2139616323",
+          "doi": "10.11120/msor.2009.09020027",
+          "title": "Differentiation in three easy, GeoGebra-style, lessons",
+          "authors": [
+            "Chris J.L. Little"
+          ],
+          "authorCount": 1,
+          "venue": "MSOR Connections",
+          "volume": "9",
+          "issue": "2",
+          "pages": "27–30",
+          "year": "2009",
+          "citedBy": 13,
+          "url": "https://doi.org/10.11120/msor.2009.09020027"
+        },
+        "reason": "本論文と主題が近い研究として、題名から選びました。内容は原論文でご確認ください。"
+      },
+      {
+        "paper": {
+          "id": "W4322762831",
+          "doi": "10.1080/2331186x.2023.2177050",
+          "title": "The Effect of GeoGebra on University Students’ Understanding of Polar Coordinates",
+          "authors": [
+            "Raphael Owusu",
+            "Ebenezer Bonyah",
+            "Yarhands Dissou Arthur"
+          ],
+          "authorCount": 3,
+          "venue": "Cogent Education",
+          "volume": "10",
+          "issue": "1",
+          "pages": "2177050",
+          "year": "2023",
+          "citedBy": 56,
+          "url": "https://doi.org/10.1080/2331186x.2023.2177050"
+        },
+        "reason": "GeoGebraが大学レベルの数学概念の理解に与える影響を調査した後の研究であり、本論文の知見がより高度な数学教育にどう繋がるかを確認する価値があります。"
+      },
+      {
+        "paper": {
+          "id": "W4292184672",
+          "doi": "10.28991/hij-2022-03-03-04",
+          "title": "Constructing Calculus Concepts through Worksheet Based Problem-Based Learning Assisted by GeoGebra Software",
+          "authors": [
+            "Yerizon Yerizon",
+            "I Made Arnawa",
+            "Nisa Fitriani",
+            "Nor’ain Mohd Tajudin"
+          ],
+          "authorCount": 4,
+          "venue": "HighTech and Innovation Journal",
+          "volume": "3",
+          "issue": "3",
+          "pages": "282–296",
+          "year": "2022",
+          "citedBy": 39,
+          "url": "https://doi.org/10.28991/hij-2022-03-03-04"
+        },
+        "reason": "GeoGebraを用いた問題解決型学習と微積分の概念構築に関する後の研究であり、解析幾何学から発展した数学分野での技術活用事例として参考になります。"
+      }
+    ],
+    "terms": [
+      {
+        "term": "GeoGebra",
+        "wikiTitle": "GeoGebra"
+      }
+    ],
+    "links": [
+      {
+        "term": "GeoGebra",
+        "title": "GeoGebra",
+        "url": "https://ja.wikipedia.org/wiki/GeoGebra"
+      }
+    ],
+    "intro": "GeoGebraは解析幾何学の難所を突破する鍵となるか？多様な習熟度の生徒に対する数学的思考への影響を、分散分析を用いて検証した研究を紹介します。",
+    "warnings": [
+      "論文に根拠が見つからない記述を取り除いた（1件）: GeoGebraを用いた具体的なレッスン設計に関する研究であり、本論文で示された…（候補の理由が、この論文の内容を主張している）"
+    ],
+    "model": "gemma4:12b"
+  },
+  "asOf": "2026-12-11",
+  "createdAt": "2026-12-11 19:30",
+  "figure": {
+    "target": [
+      {
+        "text": "グレード12の/生徒40名",
+        "evidence": "A sample of forty students (n = 40) of grade-12 of F.G Inter College For Boys Mardan Cantt for this matched subjects design (experimental study) were selected"
+      }
+    ],
+    "conditions": [
+      {
+        "text": "GeoGebra活用の/指導群",
+        "evidence": "the experimental group was given a total of six/ 6 week Geogebra-aided treatment"
+      },
+      {
+        "text": "GeoGebraなしの/統制群",
+        "evidence": "the control group was taught by the same teacher without Geogebra-aided instructions."
+      }
+    ],
+    "measures": [
+      {
+        "text": "6週間の/指導実験実施",
+        "evidence": "Six week experiments of 22 lessons were prepared and uploaded on Geogebra tube"
+      },
+      {
+        "text": "数学的思考力の/事後テスト測定",
+        "evidence": "a well-design criterion test was developed for data collection."
+      }
+    ],
+    "results": [
+      {
+        "text": "分散分析による/群間有意差（F=34.82）",
+        "evidence": "In this case, the test value =34.82, and the p-value in the significance column is less than 0.05."
+      },
+      {
+        "text": "高達成者間の有意差/（p=.031）",
+        "evidence": "If we look at the column of significance values for Exp.H.A and Cont.H.A, the p-value is 0.031 which is less than 0.05."
+      }
+    ]
+  }
+}
