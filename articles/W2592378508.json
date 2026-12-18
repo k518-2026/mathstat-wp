@@ -1,0 +1,118 @@
+{
+  "paper": {
+    "id": "W2592378508",
+    "doi": "10.3389/fpsyg.2017.00238",
+    "title": "The Effects of Chess Instruction on Pupils' Cognitive and Academic Skills: State of the Art and Theoretical Challenges",
+    "authors": [
+      "Giovanni Sala",
+      "John P. Foley",
+      "Fernand R. Gobet"
+    ],
+    "authorCount": 3,
+    "venue": "Frontiers in Psychology",
+    "volume": "8",
+    "issue": "",
+    "pages": "238",
+    "year": "2017",
+    "citedBy": 78,
+    "url": "https://doi.org/10.3389/fpsyg.2017.00238",
+    "license": "cc-by",
+    "pdfUrl": "https://www.frontiersin.org/articles/10.3389/fpsyg.2017.00238/pdf"
+  },
+  "article": {
+    "relevant": true,
+    "relevanceReason": "算数・数学の学習を対象にした量的研究（Ollama gemma4:12b-it-qat の判定）",
+    "titleJa": "チェス指導が児童の認知能力および学力に与える影響：現状と理論的課題",
+    "sections": {
+      "what": "この論文は、チェス指導が小学校および中学校の児童の数学能力や認知能力を向上させるという「チェス効果」の仮説について、これまでの研究を概観し、理論的な課題を整理したものです。著者は、数学の習熟度が科学技術教育において重要視される現状を踏まえ、チェス指導が教育的介入として有効であるかという問いに対し、既存のメタ分析の結果と、ロンドンの教育研究所（IoE）による大規模な実証研究の結果を対比させて論じています。",
+      "novelty": "本論文の重要性は、チェス指導の有効性を単純に肯定するのではなく、先行研究における方法論的な欠陥、特に「プラセボ効果」を排除できていない点を鋭く指摘している点にあります。これまでの研究の多くが、チェスを学んだ群と何もしなかった群を比較する「受動的な対照群」を用いたため、学習意欲の向上といった他の要因を分離できていませんでした。本論文は、より厳密な実験設計の必要性を提唱することで、教育データの解釈における注意を促しています。",
+      "method": "論文では、まず24の研究と40の効果量を対象としたメタ分析の結果を提示しています。次に、ロンドンの教育研究所（IoE）による大規模な実証研究を分析しています。このIoE研究では、9歳から10歳の児童約1,965名を、1年間のチェス指導群と、同年齢の児童からなる受動的な対照群にランダムに割り当てました。事前の公的試験と、指導終了から1年後の公的試験のスコアを比較することで、チェス指導の長期的影響を測定する設計となっています。",
+      "validation": "メタ分析の結果では、チェス指導は児童の数学の達成度（平均効果量0.38）および全体的な認知能力（平均効果量0.34）を向上させる傾向があることが示されました。一方で、IoE研究では、1年間のチェス指導を受けた群と受動的な対照群との間で、数学を含むどの評価指標にも有意な差は見られませんでした。論文では、このIoE研究の結果が、指導期間が短期間であったことや、試験結果の分布に天井効果が存在する可能性によって、信頼性が損なわれている可能性を指摘しています。",
+      "implications": "チェス指導は短期的には数学の成績に正の影響を与える可能性がある一方で、長期的にはその効果が持続するかについては、さらなる検証が必要です。特に、チェス特有の効果なのか、あるいは活動に対する意欲の向上によるプラセボ効果なのかを区別するための「能動的な対照群」を用いた研究が不可欠です。また、チェスと数学の共通要素を組み込んだ指導法や、認知能力への影響を多角的に測定するモデルの構築が、今後の教育現場への応用において重要になると示唆されています。",
+      "nextLead": "チェス指導が数学能力に与える影響を論じる際、スキルの汎用性に関する理論的枠組みを理解することは不可欠です。特に、ある領域での学習が別の領域へどのように転移するかという「遠隔転移」の概念について、先行研究を詳しく確認することをお勧めします。"
+    },
+    "nextReads": [
+      {
+        "paper": {
+          "id": "W2094192576",
+          "doi": "10.1037/0033-2909.128.4.612",
+          "title": "When and where do we apply what we learn?: A taxonomy for far transfer",
+          "authors": [
+            "Susan M. Barnett",
+            "Stephen J. Ceci"
+          ],
+          "authorCount": 2,
+          "venue": "Psychological Bulletin",
+          "volume": "128",
+          "issue": "4",
+          "pages": "612–637",
+          "year": "2002",
+          "citedBy": 2847,
+          "url": "https://doi.org/10.1037/0033-2909.128.4.612"
+        },
+        "reason": "本論文で議論されている、チェスから数学へのスキルの転移を「遠隔転移」として位置づけている点に関連し、その概念的枠組みを深く理解するのに役立ちます。"
+      },
+      {
+        "paper": {
+          "id": "W2627938409",
+          "doi": "10.3758/s13420-017-0280-3",
+          "title": "Does chess instruction improve mathematical problem-solving ability? Two experimental studies with an active control group",
+          "authors": [
+            "Giovanni Sala",
+            "Fernand R. Gobet"
+          ],
+          "authorCount": 2,
+          "venue": "Learning & Behavior",
+          "volume": "45",
+          "issue": "4",
+          "pages": "414–421",
+          "year": "2017",
+          "citedBy": 82,
+          "url": "https://doi.org/10.3758/s13420-017-0280-3"
+        },
+        "reason": "本論文で強調されている「能動的な対照群」を用いた実験設計の具体例として、チェス指導と数学の問題解決能力の関係を調査した研究であるため、関連性が高いです。"
+      }
+    ],
+    "terms": [],
+    "links": [],
+    "intro": "チェス指導は本当に算数の能力を向上させるのでしょうか。メタ分析と大規模調査の対比から、教育データ分析における重要な落とし穴を紐解きます。",
+    "warnings": [],
+    "model": "gemma4:12b-it-qat"
+  },
+  "asOf": "2026-12-18",
+  "createdAt": "2026-12-18 19:35",
+  "figure": {
+    "target": [
+      {
+        "text": "24の研究/40の効果量",
+        "evidence": "The meta-analysis, including 24 studies and 40 eﬀect sizes,"
+      }
+    ],
+    "conditions": [
+      {
+        "text": "チェス指導の影響",
+        "evidence": "evaluated the eﬀectiveness of chess instruction (Sala and Gobet, 2016)."
+      }
+    ],
+    "measures": [
+      {
+        "text": "指導時間と効果の関連",
+        "evidence": "the size of the eﬀects is positively related to the amount of training, suggesting that 25–30 h, equivalent to a lesson per week during the school year, is probably the minimum threshold to obtain meaningful beneﬁts."
+      }
+    ],
+    "results": [
+      {
+        "text": "数学の向上/d¯ = 0.38",
+        "evidence": "chess does seem to enhance primary and middle school students’ achievement in mathematics (d¯ = 0.38)"
+      },
+      {
+        "text": "認知能力の向上/d¯ = 0.34",
+        "evidence": "and overall cognitive ability (d¯ = 0.34)."
+      },
+      {
+        "text": "リテラシーの微増/d¯ = 0.25",
+        "evidence": "The eﬀects on achievement in literacy appear to be modest (d¯ = 0.25)."
+      }
+    ]
+  }
+}

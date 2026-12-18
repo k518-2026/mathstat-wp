@@ -1,0 +1,158 @@
+{
+  "paper": {
+    "id": "W3132434794",
+    "doi": "10.3389/feduc.2021.575664",
+    "title": "Home Numeracy and Preschool Children’s Mathematical Development: Expanding Home Numeracy Models to Include Parental Attitudes and Emotions",
+    "authors": [
+      "Ann Dowker"
+    ],
+    "authorCount": 1,
+    "venue": "Frontiers in Education",
+    "volume": "6",
+    "issue": "",
+    "pages": "575664",
+    "year": "2021",
+    "citedBy": 51,
+    "url": "https://doi.org/10.3389/feduc.2021.575664",
+    "license": "cc-by",
+    "pdfUrl": "https://www.frontiersin.org/articles/10.3389/feduc.2021.575664/pdf"
+  },
+  "article": {
+    "relevant": true,
+    "relevanceReason": "算数・数学の学習を対象にした量的研究（Ollama gemma4:12b-it-qat の判定）",
+    "titleJa": "家庭の数能力と幼児期の子供の数学的発達：親の態度と感情を含む家庭の数能力モデルの拡張",
+    "sections": {
+      "what": "本論文は、幼児期の子供の数学的発達における「家庭の数能力（ホーム・ニューメラシー）」の役割を再検討するものです。著者は、従来のモデルを拡張し、単に家庭で提供される数に関する活動だけでなく、親の数学に対する態度や、特に「数学不安」といった感情的な反応も家庭の数能力環境の一部として含めるべきだと主張しています。研究の目的は、家庭環境の定義をより包括的なものへと広げることで、子供の数学的発達に対する予測要因をより正確に理解することにあります。",
+      "novelty": "先行研究では、家庭での数に関する活動が子供の数学能力と相関することが示されてきましたが、その関係が必ずしも普遍的ではないという課題がありました。本論文の新規性は、この不一致の要因の一つとして、親の数学に対する態度や感情が、実際の活動の提供内容や報告のされ方に影響を与える可能性を指摘した点にあります。特に、親の数学不安が子供との相互作用を通じて、早期の否定的な感情的関連を生み出す可能性を幼児期の研究において強調している点が重要です。",
+      "method": "本論文は、先行研究の広範なレビューと、Skwarchukら（2014）による家庭の数能力モデルの分析を基盤としています。Skwarchukらのモデルでは、親の学術的期待、自身の数に対する態度、および家庭での形式的・非形式的な活動の内容を独立変数として、子供の象徴的・非象徴的な算術能力を予測する階層的回帰分析を用いています。本論文では、これらの統計的知見を統合し、親の態度や感情がどのように変数の質や量に影響を与えるかという理論的枠組みを提示しています。",
+      "validation": "レビューされた複数の研究から、家庭での数に関する活動が子供の数学能力と関連することが示されています。例えば、ダイスや数字を使ったゲームなどの家族活動は、IQを制御した後でも子供の数学能力を予測したという報告があります。一方で、活動の提供と能力の成長に相関が見られない研究や、親の認知的な刺激が逆に否定的な相関を示す研究も紹介されています。また、形式的な活動は象徴的なスキルを、非形式的な活動は非象徴的なスキルを予測するというモデルの仮説を支持する証拠も提示されています。",
+      "implications": "本論文は、家庭での数学学習を考える際に、活動の内容だけでなく親の心理的な側面を考慮する必要があることを示唆しています。親の数学不安が子供への指導の質を低下させたり、否定的な感情を伝播させたりする可能性があるため、親の不安を軽減する支援が重要になるかもしれません。ただし、本論文は相関関係やモデルの拡張を論じたものであり、特定の介入が直接的な効果を持つことを断定するものではありません。今後の課題として、幼児期における不安の伝播や、形状・空間といった他の領域への影響を調査する必要性が挙げられています。",
+      "nextLead": "家庭の数能力と親の感情の関係をより深く理解するためには、親の数学不安が子供の学習に与える具体的な影響や、そのメカニズムを詳しく調査した研究へと進むことが有効です。特に、親の不安が子供の学習達成度にどのように結びつくのかを検証した研究が推奨されます。"
+    },
+    "nextReads": [
+      {
+        "paper": {
+          "id": "W4311908908",
+          "doi": "10.1016/j.cedpsych.2022.102140",
+          "title": "Effect of parents’ mathematics anxiety and home numeracy activities on young children’s math performance-anxiety relationship",
+          "authors": [
+            "Bárbara Guzmán",
+            "Cristina Rodríguez",
+            "Roberto A. Ferreira"
+          ],
+          "authorCount": 3,
+          "venue": "Contemporary Educational Psychology",
+          "volume": "72",
+          "issue": "",
+          "pages": "102140",
+          "year": "2022",
+          "citedBy": 41,
+          "url": "https://doi.org/10.1016/j.cedpsych.2022.102140"
+        },
+        "reason": "本論文と主題が近い研究として、題名から選びました。内容は原論文でご確認ください。"
+      },
+      {
+        "paper": {
+          "id": "W4309708685",
+          "doi": "10.3390/educsci12110812",
+          "title": "Is Parental Mathematics Anxiety Associated with Young Children’s Arithmetical Performance?",
+          "authors": [
+            "Elien Bellon",
+            "Elsje van Bergen",
+            "Ann Dowker"
+          ],
+          "authorCount": 3,
+          "venue": "Education Sciences",
+          "volume": "12",
+          "issue": "11",
+          "pages": "812",
+          "year": "2022",
+          "citedBy": 32,
+          "url": "https://doi.org/10.3390/educsci12110812"
+        },
+        "reason": "本論文で論じられた親の数学不安と幼児の算術能力の関係について、より新しい視点から実証的に検証している研究であるため、関連性が高いです。"
+      },
+      {
+        "paper": {
+          "id": "W4387227036",
+          "doi": "10.1016/j.jecp.2023.105779",
+          "title": "Longitudinal associations between parental mathematics anxiety and attitudes and young children’s mathematics attainment",
+          "authors": [
+            "Fiona R. Simmons",
+            "Elena Soto-Calvo",
+            "Anne-Marie Adams",
+            "Hannah N. Francis"
+          ],
+          "authorCount": 6,
+          "venue": "Journal of Experimental Child Psychology",
+          "volume": "238",
+          "issue": "",
+          "pages": "105779",
+          "year": "2023",
+          "citedBy": 21,
+          "url": "https://doi.org/10.1016/j.jecp.2023.105779"
+        },
+        "reason": "親の数学不安と態度が子供の数学的達成度に与える影響を、縦断的な視点から分析しているため、本論文の議論を時間的な変化とともに深めることができます。"
+      }
+    ],
+    "terms": [],
+    "links": [],
+    "intro": "家庭での数遊びは子供の能力を伸ばすMELO（魔法）でしょうか？親の「数学への不安」が、実は幼児期の数学学習に影を落としている可能性を最新の知見から探ります。",
+    "warnings": [
+      "論文に根拠が見つからない記述を取り除いた（1件）: 本論文が提唱した親の数学不安と子供の数学的発達の関係を、より具体的な変数を用いて…（候補の理由が、この論文の内容を主張している）"
+    ],
+    "model": "gemma4:12b-it-qat"
+  },
+  "asOf": "2026-12-18",
+  "createdAt": "2026-12-18 19:38",
+  "figure": {
+    "target": [
+      {
+        "text": "レビュー論文",
+        "evidence": "REVIEW published: 18 February 2021"
+      },
+      {
+        "text": "教育心理学の分野",
+        "evidence": "This article was submitted to Educational Psychology, a section of the journal Frontiers in Education"
+      }
+    ],
+    "conditions": [
+      {
+        "text": "家庭の数能力/（ホーム・ニューマシィ）",
+        "evidence": "home numeracy"
+      },
+      {
+        "text": "親の数学に対する態度/（感情含む）",
+        "evidence": "parental attitudes to mathematics (LeFevre et al., 2009; Skwarchuk et al., 2014) and, in particular, parental emotional reactions to mathematics, in particular mathematics anxiety."
+      },
+      {
+        "text": "就学前児の数学的発達",
+        "evidence": "preschool children’s mathematical development"
+      }
+    ],
+    "measures": [
+      {
+        "text": "定義の検討",
+        "evidence": "The article will start by discussing definitional issues with regard to both ‘home numeracy environment’ and ‘attitudes to mathematics’."
+      },
+      {
+        "text": "既存モデルの検討",
+        "evidence": "I will proceed to describe Skwarchuk et al.‘s home numeracy model;"
+      }
+    ],
+    "results": [
+      {
+        "text": "家庭の数能力と/（発達の相関）",
+        "evidence": "Most studies suggest that home numeracy is correlated with preschool children’s current mathematical performance, and also predicts their mathematical performance longitudinally."
+      },
+      {
+        "text": "先行研究の不一致",
+        "evidence": "However, this ﬁnding is not universal, and some studies do not suggest a close relationship between home numeracy and preschoolers’ mathematical development."
+      },
+      {
+        "text": "親の態度の重要性",
+        "evidence": "I will argue in favor of a broadly inclusive deﬁnition, whereby home numeracy environment includes not only activities but attitudes, and attitudes include not only cognitive evaluations but emotions."
+      }
+    ]
+  }
+}

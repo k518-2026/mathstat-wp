@@ -2842,6 +2842,200 @@
       "model": "gemma4:12b-it-qat",
       "createdAt": "2026-12-13 02:42",
       "note": ""
+    },
+    "W2100847219": {
+      "doi": "10.1037/a0019671",
+      "title": "What counts in the development of young children's number knowledge?",
+      "citedBy": 614,
+      "year": "2010",
+      "status": "skipped",
+      "note": "PDF を取得できない",
+      "checkedAt": "2026-12-15 10:00",
+      "via": "pc"
+    },
+    "W1982236271": {
+      "doi": "10.1016/j.jecp.2014.02.012",
+      "title": "Contributions of executive function and spatial skills to preschool mathematics achievement",
+      "citedBy": 393,
+      "year": "2014",
+      "status": "skipped",
+      "note": "PDF を取得できない",
+      "checkedAt": "2026-12-15 10:00",
+      "via": "pc"
+    },
+    "W2168388200": {
+      "doi": "10.1037/a0027475",
+      "title": "Contributions of domain-general cognitive resources and different forms of arithmetic development to pre-algebraic knowledge",
+      "citedBy": 110,
+      "year": "2012",
+      "status": "skipped",
+      "note": "PDF を取得できない",
+      "checkedAt": "2026-12-15 10:00",
+      "via": "pc"
+    },
+    "W2149233006": {
+      "doi": "10.1016/j.jecp.2012.03.003",
+      "title": "Independent contributions of the central executive, intelligence, and in-class attentive behavior to developmental change in the strategies used to solve addition problems",
+      "citedBy": 103,
+      "year": "2012",
+      "status": "skipped",
+      "note": "PDF を取得できない",
+      "checkedAt": "2026-12-15 10:00",
+      "via": "pc"
+    },
+    "W2051431028": {
+      "doi": "10.1007/s10763-014-9534-0",
+      "title": "THE RELATION BETWEEN STUDENTS’ MATH AND READING ABILITY AND THEIR MATHEMATICS, PHYSICS, AND CHEMISTRY EXAMINATION GRADES IN SECONDARY EDUCATION",
+      "citedBy": 89,
+      "year": "2014",
+      "status": "ready",
+      "titleJa": "中等教育における生徒の数学能力および読解能力と数学・物理・化学の試験成績との関連",
+      "model": "gemini-3.6-flash",
+      "createdAt": "2026-12-15 10:01",
+      "note": "意味が合わないリンクを外した: 多変量マルチレベルモデル→多変量解析, 交互作用→相互作用"
+    },
+    "W2039061039": {
+      "doi": "10.1177/0014402914563702",
+      "title": "Effects of a Multitier Support System on Calculation, Word Problem, and Prealgebraic Performance Among At-Risk Learners",
+      "citedBy": 70,
+      "year": "2015",
+      "status": "skipped",
+      "note": "PDF を取得できない",
+      "checkedAt": "2026-12-15 10:02",
+      "via": "pc"
+    },
+    "W2072624839": {
+      "doi": "10.1111/desc.12155",
+      "title": "Early predictors of middle school fraction knowledge",
+      "citedBy": 285,
+      "year": "2014",
+      "status": "skipped",
+      "note": "PDF を取得できない",
+      "checkedAt": "2026-12-16 21:24",
+      "via": "pc"
+    },
+    "W1998023688": {
+      "doi": "10.1086/651191",
+      "title": "The Effects of Schema-Broadening Instruction on Second Graders' Word-Problem Performance and Their Ability to Represent Word Problems with Algebraic Equations: A Randomized Control Study",
+      "citedBy": 118,
+      "year": "2010",
+      "status": "skipped",
+      "note": "PDF を取得できない",
+      "checkedAt": "2026-12-16 21:24",
+      "via": "pc"
+    },
+    "W2078490820": {
+      "doi": "10.1037/a0029018",
+      "title": "Building kindergartners' number sense: A randomized controlled study",
+      "citedBy": 241,
+      "year": "2012",
+      "status": "skipped",
+      "note": "PDF を取得できない",
+      "checkedAt": "2026-12-18 19:32",
+      "via": "pc"
+    },
+    "W1968701084": {
+      "doi": "10.1016/j.jecp.2011.08.012",
+      "title": "Patterns of strengths and weaknesses in children’s knowledge about fractions",
+      "citedBy": 82,
+      "year": "2011",
+      "status": "skipped",
+      "note": "PDF を取得できない",
+      "checkedAt": "2026-12-18 19:32",
+      "via": "pc"
+    },
+    "W2592378508": {
+      "doi": "10.3389/fpsyg.2017.00238",
+      "title": "The Effects of Chess Instruction on Pupils' Cognitive and Academic Skills: State of the Art and Theoretical Challenges",
+      "citedBy": 78,
+      "year": "2017",
+      "status": "ready",
+      "titleJa": "チェス指導が児童の認知能力および学力に与える影響：現状と理論的課題",
+      "model": "gemma4:12b-it-qat",
+      "createdAt": "2026-12-18 19:35",
+      "note": ""
+    },
+    "W2159052265": {
+      "doi": "10.1177/0022219414538520",
+      "title": "Cognitive Profiles of Mathematical Problem Solving Learning Disability for Different Definitions of Disability",
+      "citedBy": 75,
+      "year": "2014",
+      "status": "skipped",
+      "note": "PDF を取得できない",
+      "checkedAt": "2026-12-18 19:36",
+      "via": "pc"
+    },
+    "W2097394920": {
+      "doi": "10.1177/0022219414553849",
+      "title": "Who Is At Risk for Persistent Mathematics Difficulties in the United States?",
+      "citedBy": 64,
+      "year": "2014",
+      "status": "skipped",
+      "note": "PDF を取得できない",
+      "checkedAt": "2026-12-18 19:36",
+      "via": "pc"
+    },
+    "W2773578608": {
+      "doi": "10.1016/j.lindif.2017.11.018",
+      "title": "Does initial learning about the meaning of fractions present similar challenges for students with and without adequate whole-number skill?",
+      "citedBy": 62,
+      "year": "2017",
+      "status": "skipped",
+      "note": "PDF を取得できない",
+      "checkedAt": "2026-12-18 19:36",
+      "via": "pc"
+    },
+    "W1263718980": {
+      "doi": "10.1016/j.neuroimage.2015.08.046",
+      "title": "The relation between 1st grade grey matter volume and 2nd grade math competence",
+      "citedBy": 52,
+      "year": "2015",
+      "status": "skipped",
+      "note": "PDF を取得できない",
+      "checkedAt": "2026-12-18 19:36",
+      "via": "pc"
+    },
+    "W2127305095": {
+      "doi": "10.1177/0022219411407867",
+      "title": "Two-Stage Screening for Math Problem-Solving Difficulty Using Dynamic Assessment of Algebraic Learning",
+      "citedBy": 52,
+      "year": "2011",
+      "status": "skipped",
+      "note": "PDF を取得できない",
+      "checkedAt": "2026-12-18 19:36",
+      "via": "pc"
+    },
+    "W3132434794": {
+      "doi": "10.3389/feduc.2021.575664",
+      "title": "Home Numeracy and Preschool Children’s Mathematical Development: Expanding Home Numeracy Models to Include Parental Attitudes and Emotions",
+      "citedBy": 51,
+      "year": "2021",
+      "status": "ready",
+      "titleJa": "家庭の数能力と幼児期の子供の数学的発達：親の態度と感情を含む家庭の数能力モデルの拡張",
+      "model": "gemma4:12b-it-qat",
+      "createdAt": "2026-12-18 19:38",
+      "note": "論文に根拠が見つからない記述を取り除いた（1件）: 本論文が提唱した親の数学不安と子供の数学的発達の関係を、より具体的な変数を用いて…（候補の理由が、この論文の内容を主張している）"
+    },
+    "W3015233068": {
+      "doi": "10.5281/zenodo.3743922",
+      "title": "Pengaruh Pemahaman Konsep Asesmen HOTS terhadap Kemampuan Guru Matematika SMA/SMK Menyusun Soal HOTS",
+      "citedBy": 51,
+      "year": "2020",
+      "status": "skipped",
+      "note": "タイトルが除外条件に一致",
+      "checkedAt": "2026-12-18 19:39",
+      "via": "pc"
+    },
+    "W2904328844": {
+      "doi": "10.29333/ejmste/100640",
+      "title": "The Understanding of the Derivative Concept in Higher Education",
+      "citedBy": 51,
+      "year": "2018",
+      "status": "ready",
+      "titleJa": "高等教育における導関数の概念理解",
+      "model": "gemma4:12b-it-qat",
+      "createdAt": "2026-12-18 19:41",
+      "note": "論文に根拠が見つからない記述を取り除いた（1件）: 一方で、本研究は横断的な調査であるため、概念形成の動的な変化を捉えるには今後の課…（本文に見つからない語: 横断） / (6) 次に読むべき論文はあるか？ が 332 字"
     }
   }
 }

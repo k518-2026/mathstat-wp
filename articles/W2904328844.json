@@ -1,0 +1,146 @@
+{
+  "paper": {
+    "id": "W2904328844",
+    "doi": "10.29333/ejmste/100640",
+    "title": "The Understanding of the Derivative Concept in Higher Education",
+    "authors": [
+      "Claudio E. Fuentealba",
+      "Edelmira Rosa Badillo Jiménez",
+      "Gloria Sánchez-Matamoros",
+      "Andrea Cárcamo"
+    ],
+    "authorCount": 4,
+    "venue": "Eurasia Journal of Mathematics Science and Technology Education",
+    "volume": "15",
+    "issue": "2",
+    "pages": "em1662",
+    "year": "2018",
+    "citedBy": 51,
+    "url": "https://doi.org/10.29333/ejmste/100640",
+    "license": "cc-by",
+    "pdfUrl": "https://www.ejmste.com/download/the-understanding-of-the-derivative-concept-in-higher-education-5623.pdf"
+  },
+  "article": {
+    "relevant": true,
+    "relevanceReason": "算数・数学の学習を対象にした量的研究（Ollama gemma4:12b-it-qat の判定）",
+    "titleJa": "高等教育における導関数の概念理解",
+    "sections": {
+      "what": "この研究は、微分積分学の基礎となる導関数の概念について、大学の学生がどのような理解の段階にあるかを特定し、その特徴を明らかにすることを目的としています。調査対象は、微分積分学の指導を受けたバルセロナ近郊の公立大学の数学・物理学を専攻する学生103名です。学生が導関数の概念をどのように構築しているかを把握することで、学習における課題の解決に貢献することを目指しています。",
+      "novelty": "導関数の概念理解に関する研究は多く存在しますが、本研究は一般的に質的な手法でアプローチされるデータの定量的分析を行っている点が特徴です。先行研究で示されてきた導関数スキーマの発達に関する結論を裏付けつつ、拡張する内容を含んでいます。また、この研究で提案された手法的な設計は、他の数学的概念のスキーマを分析するためのモデルとして活用できる可能性があると述べています。",
+      "method": "分析にはAPOS理論（行動・過程・対象・スキーマ理論）の枠組みを用い、学生の回答プロトコルを27の変数に分解しました。まず、クラスター分析を用いて学生を導関数スキーマの発達レベルごとに分類しました。次に、各レベルにおける変数の出現頻度を分析し、さらに含意統計分析を用いて、各レベルにおいてどの変数が他の変数の成立に影響を与えるかという知識の構造をルールとして抽出しました。",
+      "validation": "クラスター分析の結果、学生は「導関数内（Intra）」「導関数間（Inter）」「導関数超越（Trans）」の3つの発達レベルに分類されました。頻度分析では、導関数超越レベルの学生は極大値や変曲点の特定において高い正答率を示した一方で、導関数内レベルの学生はそれらに大きな困難を抱えていることが示されました。また、含意分析により、導関数超越レベルでは1階と2階の導関数の関係の構築が重要な構造を規定していることが示唆されました。",
+      "implications": "本研究は、導関数の概念理解が段階的に発展していく過程を定量的に示したものです。その結果から、導関数の概念的な整合性が達成されるのは、特に導関数超越レベルにおいてのみである可能性が示唆されました。この知見は教育現場における指導方針に重要な示唆を与えています。指導においては、生徒に単に計算の手順やアルゴリズムを習得させるだけでなく、グラフを用いた視覚的な表現と、数式を用いた解析的な表現との間に存在する論理的な接続を意識させ、理解を促すことが重要である可能性を提示しています。",
+      "nextLead": "導関数の概念理解をより深く理解するためには、グラフ的な理解がどのように発達するかという視点や、具体的なグラフ作成のプロセスに焦点を当てた先行研究を辿ることで、概念構築のより詳細なメカニズムを把握できるでしょう。"
+    },
+    "nextReads": [
+      {
+        "paper": {
+          "id": "W2026904544",
+          "doi": "10.1016/s0732-3123(97)90015-8",
+          "title": "The development of students' graphical understanding of the derivative",
+          "authors": [
+            "Mark E. Asiala",
+            "Jim Cottrill",
+            "Ed Dubinsky",
+            "Keith Schwingendorf"
+          ],
+          "authorCount": 4,
+          "venue": "The Journal of Mathematical Behavior",
+          "volume": "16",
+          "issue": "4",
+          "pages": "399–431",
+          "year": "1997",
+          "citedBy": 370,
+          "url": "https://doi.org/10.1016/s0732-3123(97)90015-8"
+        },
+        "reason": "導関数のグラフ的な理解の発達に焦点を当てた先行研究であり、本論文で扱ったグラフ的表現と解析的表現の統合というテーマをより具体的に掘り下げるのに適しています。"
+      },
+      {
+        "paper": {
+          "id": "W2317299888",
+          "doi": "10.2307/749887",
+          "title": "A Calculus Graphing Schema",
+          "authors": [
+            "Bernadette Baker",
+            "Laurel A. Cooley",
+            "María Trigueros"
+          ],
+          "authorCount": 3,
+          "venue": "Journal for Research in Mathematics Education",
+          "volume": "31",
+          "issue": "5",
+          "pages": "557–578",
+          "year": "2000",
+          "citedBy": 228,
+          "url": "https://doi.org/10.2307/749887"
+        },
+        "reason": "導関数グラフスキーマに関する研究であり、本論文が基礎としていたスキーマの構造や、グラフを用いた概念構築の理論的背景を理解するのに役立ちます。"
+      },
+      {
+        "paper": {
+          "id": "W4383621540",
+          "doi": "10.1007/s10649-023-10246-9",
+          "title": "Combined use of the extended theory of connections and the onto-semiotic approach to analyze mathematical connections by relating the graphs of f and f’",
+          "authors": [
+            "Camilo Andrés Rodríguez-Nieto",
+            "Flor Monserrat Rodríguez-Vásquez",
+            "Vicenç Font"
+          ],
+          "authorCount": 3,
+          "venue": "Educational Studies in Mathematics",
+          "volume": "114",
+          "issue": "1",
+          "pages": "63–88",
+          "year": "2023",
+          "citedBy": 39,
+          "url": "https://doi.org/10.1007/s10649-023-10246-9"
+        },
+        "reason": "本論文を引用している後続研究であり、接続理論や存在論的アプローチを用いて導関数のグラフ的関係を分析しており、本研究の知見がどのように発展したかを確認できます。"
+      }
+    ],
+    "terms": [],
+    "links": [],
+    "intro": "大学数学の難所、導関数の概念理解はどう発達するのか。APOS理論と統計分析を用いて、学生の思考の構造を可視化した研究を紹介します。",
+    "warnings": [
+      "論文に根拠が見つからない記述を取り除いた（1件）: 一方で、本研究は横断的な調査であるため、概念形成の動的な変化を捉えるには今後の課…（本文に見つからない語: 横断）",
+      "(6) 次に読むべき論文はあるか？ が 332 字"
+    ],
+    "model": "gemma4:12b-it-qat"
+  },
+  "asOf": "2026-12-18",
+  "createdAt": "2026-12-18 19:41",
+  "figure": {
+    "target": [
+      {
+        "text": "大学の学生/103名",
+        "evidence": "The participants in this study were 103 college students"
+      }
+    ],
+    "conditions": [
+      {
+        "text": "導関数の概念/発達のレベル",
+        "evidence": "identify and characterize the levels of development of derivative schema"
+      },
+      {
+        "text": "27の変数",
+        "evidence": "this framework was operationalized through the establishment of 27 variables that allowed for the breakdown of the resolution protocols from the questionnaire into discrete elements."
+      }
+    ],
+    "measures": [
+      {
+        "text": "3つの課題を含む質問票",
+        "evidence": "a questionnaire to 103 university students with previous instruction in Differential Calculus was applied. The questionnaire was composed of three tasks."
+      },
+      {
+        "text": "解決プロトコルの離散化",
+        "evidence": "the resolutions protocols were discretized. For the discretize of these protocols, and to obtain a vector associated with each of them, 27 variables were defined"
+      }
+    ],
+    "results": [
+      {
+        "text": "階層的クラスター分析",
+        "evidence": "The identification of students assigned to each level of development of schema was carried out by a cluster analysis."
+      }
+    ]
+  }
+}
