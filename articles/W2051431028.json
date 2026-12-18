@@ -1,0 +1,149 @@
+{
+  "paper": {
+    "id": "W2051431028",
+    "doi": "10.1007/s10763-014-9534-0",
+    "title": "THE RELATION BETWEEN STUDENTS’ MATH AND READING ABILITY AND THEIR MATHEMATICS, PHYSICS, AND CHEMISTRY EXAMINATION GRADES IN SECONDARY EDUCATION",
+    "authors": [
+      "Hanke Korpershoek",
+      "Hans Kuyper",
+      "Greetje P.C. van der Werf"
+    ],
+    "authorCount": 3,
+    "venue": "International Journal of Science and Mathematics Education",
+    "volume": "13",
+    "issue": "5",
+    "pages": "1013–1037",
+    "year": "2014",
+    "citedBy": 89,
+    "url": "https://doi.org/10.1007/s10763-014-9534-0",
+    "license": "other-oa",
+    "pdfUrl": "https://pure.rug.nl/ws/files/88749188/The_relation_between_student_s_math_and_reading_ability_and_their.pdf"
+  },
+  "article": {
+    "relevant": true,
+    "relevanceReason": "オランダの中等教育生徒を対象に、生徒の数学能力および読解能力が数学・物理・化学の国家試験成績に与える影響を多変量マルチレベル分析によって実証的に調べた研究であるため。",
+    "titleJa": "中等教育における生徒の数学能力および読解能力と数学・物理・化学の試験成績との関連",
+    "sections": {
+      "what": "本研究は、オランダの中等教育を履修した生徒1,446名を対象に、7〜9年次で測定された数学能力および読解能力が、中等教育修了時（11または12年次）における高度な数学、物理、化学の国家試験成績とどのように関連しているかを調査した研究です。分析では数学能力の影響を統計的に統制した上で読解能力の固有の関連を調べるとともに、生徒の性別や民族背景（オランダ出身か非オランダ出身か）による交互作用の有無についても検証しています。",
+      "novelty": "従来の先行研究の多くは、小学校段階での読解力と算数成績の関連や、特定の学習障害・言語学習者を対象とした分析にとどまっていました。これに対して本研究は、中等教育段階の一般的な生徒の大型サンプルを対象とし、数学の成績だけでなく物理や化学といった他の理科系教科の最終試験成績に対する読解能力の関連性を、早期の数学能力を統計的に統制した上で包括的に検証した点に学術的な新規性と位置づけがあります。",
+      "method": "7〜9年次で実施された複数の計算・数学テストおよび言語・読解テストのスコアをそれぞれ統合し、信頼性の高い数学能力と読解能力の指標を作成しました。データが生徒および学校という階層構造を持つこと、また3教科の成績という複数の目的変数を同時に扱うことから、大学準備コース（トラックA）と上級一般中等教育コース（トラックB）のそれぞれについて、多変量マルチレベルモデルを構築して影響を評価しました。",
+      "validation": "分析の結果、大学準備コース（トラックA）では、数学能力に加えて読解能力も数学、物理、化学すべての国家試験成績と統計的に有意な正の関連を示しました。一方で、上級一般中等教育コース（トラックB）では読解能力の有意な影響は見られませんでした。また、読解能力と試験成績の関連性において、生徒の性別や民族背景による有意な調整効果（交互作用）は検出されませんでした。",
+      "implications": "本研究の結果は、大学準備課程において実社会の文脈を含む文章題を解く際、教科固有の概念理解だけでなく、記述された文脈を正確に読み解く言語的能力が重要であることを示唆しています。ただし、本研究は縦断的な相関データを分析したものであり、読解力向上を目的とした指導介入が理数系教科の成績を直接高めるという因果関係を証明したわけではありません。また、成績の分散の説明率が限定的である点も限界です。",
+      "nextLead": "理数系教科における文章題の解決に読解力がどのようなメカニズムで影響するのか、また具体的なテキスト要求や授業指導がどう関わるのかをさらに探求したい場合は、以下の文献を参照するのが有効です。"
+    },
+    "nextReads": [
+      {
+        "paper": {
+          "id": "W2171626238",
+          "doi": "10.1080/01443410701708228",
+          "title": "The association between mathematical word problems and reading comprehension",
+          "authors": [
+            "Piia Vilenius-Tuohimaa",
+            "Kaisa Aunola",
+            "Jari‐Erik Nurmi"
+          ],
+          "authorCount": 3,
+          "venue": "Educational Psychology",
+          "volume": "28",
+          "issue": "4",
+          "pages": "409–426",
+          "year": "2008",
+          "citedBy": 518,
+          "url": "https://doi.org/10.1080/01443410701708228"
+        },
+        "reason": "数学の文章題解答と読解力との関連性を直接扱った先行研究であり、本研究の背景にある文章題と読解スキルの関係性をより深く理解するのに役立ちます。"
+      },
+      {
+        "paper": {
+          "id": "W4293325627",
+          "doi": "10.1007/s10763-022-10306-1",
+          "title": "Challenging to Read, Easy to Comprehend? Effects of Linguistic Demands on Secondary Students’ Text Comprehension in Physics",
+          "authors": [
+            "Timo Hackemann",
+            "Lena Heine",
+            "Dietmar Höttecke"
+          ],
+          "authorCount": 3,
+          "venue": "International Journal of Science and Mathematics Education",
+          "volume": "20",
+          "issue": "S1",
+          "pages": "43–68",
+          "year": "2022",
+          "citedBy": 42,
+          "url": "https://doi.org/10.1007/s10763-022-10306-1"
+        },
+        "reason": "本研究で注目された中等教育物理における言語的要求や文章理解の影響について、具体的なテキスト読解の観点から後続検証を行っている論文です。"
+      }
+    ],
+    "terms": [
+      {
+        "term": "読解能力",
+        "wikiTitle": "読解"
+      },
+      {
+        "term": "多変量マルチレベルモデル",
+        "wikiTitle": "多変量解析"
+      },
+      {
+        "term": "交互作用",
+        "wikiTitle": "交互作用"
+      }
+    ],
+    "links": [
+      {
+        "term": "読解能力",
+        "title": "読解",
+        "url": "https://ja.wikipedia.org/wiki/%E8%AA%AD%E8%A7%A3"
+      }
+    ],
+    "intro": "文章題には高い読解力が必要とされますが、生徒の読解力は数学だけでなく物理や化学の試験成績にも影響するのでしょうか。オランダの中高生データを用いた統計分析結果を紹介します。",
+    "warnings": [
+      "意味が合わないリンクを外した: 多変量マルチレベルモデル→多変量解析, 交互作用→相互作用"
+    ],
+    "model": "gemini-3.6-flash"
+  },
+  "asOf": "2026-12-15",
+  "createdAt": "2026-12-15 10:01",
+  "figure": {
+    "target": [
+      {
+        "text": "分析対象のオランダ/生徒1,446名",
+        "evidence": "The study included 1,446 Dutch secondary school students who had taken their final examinations in these subjects."
+      },
+      {
+        "text": "全体サンプル/1,752名",
+        "evidence": "We selected the students who had taken their FSE in advanced mathematics, physics, and chemistry (overall sample, N = 1,752)."
+      }
+    ],
+    "conditions": [
+      {
+        "text": "数学能力と/読解能力",
+        "evidence": "the relation between students’ reading ability and their achievements in advanced mathematics, physics, and chemistry"
+      },
+      {
+        "text": "性別と/民族背景",
+        "evidence": "whether this relationship was moderated by gender and ethnic background (Dutch versus non-Dutch origin)."
+      }
+    ],
+    "measures": [
+      {
+        "text": "7〜9年次での/能力測定テスト",
+        "evidence": "Tests were administered in the first 3 years of secondary education (seventh to ninth grade) to assess students’ reading and math ability"
+      },
+      {
+        "text": "修了時の/試験成績の収集",
+        "evidence": "students’ exam scores in mathematics, physics, and chemistry were collected at the end of secondary education (11th or 12th grade)."
+      }
+    ],
+    "results": [
+      {
+        "text": "数学力と読解力の/成績への正の関連",
+        "evidence": "both math and reading ability (the latter only in the pre-university track) were positively related to the examination grades"
+      },
+      {
+        "text": "性別や民族による/調節効果なし",
+        "evidence": "This relation was neither moderated by students’ sex, nor by students’ ethnicity (Dutch versus non-Dutch origin)."
+      }
+    ]
+  }
+}
