@@ -1,0 +1,157 @@
+{
+  "paper": {
+    "id": "W4368240900",
+    "doi": "10.21831/jrpm.v9i1.46447",
+    "title": "Meta analysis study: Effectiveness of problem based learning on Indonesian students’ mathematical reasoning ability",
+    "authors": [
+      "Ihda Mutimmatul Fitriyah",
+      "Nur Hidayanto Pancoro Setyo Putro",
+      "Ezi Apino"
+    ],
+    "authorCount": 3,
+    "venue": "Jurnal Riset Pendidikan Matematika",
+    "volume": "9",
+    "issue": "1",
+    "pages": "36–45",
+    "year": "2022",
+    "citedBy": 51,
+    "url": "https://doi.org/10.21831/jrpm.v9i1.46447",
+    "license": "cc-by-sa",
+    "pdfUrl": "https://journal.uny.ac.id/index.php/jrpm/article/download/46447/18866"
+  },
+  "article": {
+    "relevant": true,
+    "relevanceReason": "インドネシアの児童・生徒・学生を対象に課題解決型学習（PBL）が数学的推論能力に与える効果を調べた一次研究を集め、メタ分析により効果量を定量的に統合・分析した実証研究であるため。",
+    "titleJa": "メタ分析研究：インドネシアの児童・生徒の数学的推論能力に対する課題解決型学習の有効性",
+    "sections": {
+      "what": "この研究は、課題解決型学習（PBL）がインドネシアの児童や生徒、学生の数学的推論能力にどのような影響を与えるかを明らかにすることを目的としたメタ分析です。2014年から2021年までに発表された国内および国際的な学術誌や査読付き会議録の中から選定基準を満たした8つの一次研究（合計10個の効果量、実験群と対照群を合わせた標本サイズは48人から97人）を分析対象としています。小学校から大学までの多様な教育段階を網羅し、従来の学習法と比較した効果の大きさを検証しています。",
+      "novelty": "インドネシアにおけるPBLの効果については、問題解決能力や数学的リテラシーを対象としたメタ分析が過去に行われていましたが、数学的推論能力に焦点を絞ったメタ分析は実施されていませんでした。数学的推論能力は現代の教育において極めて重要な要素であるにもかかわらず、個々の研究結果にはばらつきが存在していました。本研究は推論能力に対するPBLの総合的な効果量を算出するとともに、出版年や抽出方法といった背景要因が効果に及ぼす影響を包括的に明らかにした点で価値があります。",
+      "method": "収集された論文のデータをもとに、各研究の効果量としてヘッジズのgを算出しました。研究ごとの母集団や条件の違いを考慮して統合分析にはランダム効果モデルを採用しています。また、効果量のばらつき（異質性）をQ統計量とp値を用いて検知した上で、出版年、教育段階、サンプリング手法、サンプルサイズ、出版元の5つの要因をモデレーター変数として設定しました。これらの変数がPBLの効果の大きさにどのような違いをもたらすかを統計的に比較検証し、あわせて出版バイアスの有無も評価しています。",
+      "validation": "分析の結果、PBLは従来の学習法と比較して数学的推論能力に対して非常に強い正の効果を示すことが確認されました（統合効果量 g = 2.062, 95%信頼区間 [1.436, 2.689], p < 0.001）。異質性テストでは研究間に有意な分散の違いが認められました（Q = 67.474, p < 0.001）。モデレーター分析によると、出版年とサンプリング手法は効果の大きさに有意な影響を与えていたのに対し、教育段階、サンプルサイズ、出版元の違いによる有意な差は見られませんでした。",
+      "implications": "本研究の結果は、数学の授業において課題解決型学習を取り入れることが、児童や生徒の数学的推論能力を向上させる上で有望なアプローチであることを示唆しています。一方で、分析対象がインドネシア国内の研究および公開文献に限定されていることや、抽出された研究数が10個と少数である点は限界として挙げられます。指導現場における具体的な教材やオンライン学習などの環境要因が推論能力に与える影響については、今後の研究でさらなる検討が必要と考えられます。",
+      "nextLead": "PBLによる数学的推論能力の向上について理解を深めた後は、他の数学的能力に対するPBLの影響を比較した研究や、特定の学年・単元に絞って指導法の実践成果を具体的に追跡した一次研究へと読み進めると効果的です。"
+    },
+    "nextReads": [
+      {
+        "paper": {
+          "id": "W3120281709",
+          "doi": "10.24127/ajpm.v9i4.3049",
+          "title": "META ANALISIS: PENGARUH PROBLEM-BASED LEARNING TERHADAP KEMAMPUAN LITERASI MATEMATIS SISWA DI INDONESIA TUJUH TAHUN TERAKHIR",
+          "authors": [
+            "Muhammad Fachri B. Paloloang",
+            "Dadang Juandi",
+            "Maximus Tamur",
+            "Baharuddin Paloloang"
+          ],
+          "authorCount": 5,
+          "venue": "AKSIOMA: Jurnal Program Studi Pendidikan Matematika",
+          "volume": "9",
+          "issue": "4",
+          "pages": "851–864",
+          "year": "2020",
+          "citedBy": 135,
+          "url": "https://doi.org/10.24127/ajpm.v9i4.3049"
+        },
+        "reason": "インドネシアにおけるPBLの数学的リテラシー能力への効果を検証したメタ分析研究であり、本論文が先行研究として比較対象に挙げている文献として関連性が高いです。"
+      },
+      {
+        "paper": {
+          "id": "W2529822573",
+          "doi": "10.22342/jme.7.2.3542.117-128",
+          "title": "Cultivating Upper Secondary Students’ Mathematical Reasoning -Ability and Attitude towards Mathematics Through Problem-Based Learning",
+          "authors": [
+            "E. Elvis Napitupulu",
+            "Didi Suryadi",
+            "Yaya Sukjaya Kusumah"
+          ],
+          "authorCount": 3,
+          "venue": "Journal on Mathematics Education",
+          "volume": "7",
+          "issue": "2",
+          "pages": "117–128",
+          "year": "2016",
+          "citedBy": 112,
+          "url": "https://doi.org/10.22342/jme.7.2.3542.117-128"
+        },
+        "reason": "高校生の数学的推論能力と数学に対する態度をPBLによって育む実証研究であり、本論文の統合対象となった一次研究の文脈を深掘りするのに適しています。"
+      },
+      {
+        "paper": {
+          "id": "W4406587657",
+          "doi": "10.21009/jtp.v26i3.49887",
+          "title": "Exploring High School Students' Mathematical Reasoning in Geometry Using GeoGebra-Assisted Problem-Based Learning",
+          "authors": [
+            "Humam Nuralam",
+            "Al Jupri",
+            "Wenda Alifulloh"
+          ],
+          "authorCount": 3,
+          "venue": "JTP - Jurnal Teknologi Pendidikan",
+          "volume": "26",
+          "issue": "3",
+          "pages": "1132–1147",
+          "year": "2024",
+          "citedBy": 17,
+          "url": "https://doi.org/10.21009/jtp.v26i3.49887"
+        },
+        "reason": "本論文を引用した後続研究であり、PBLにデジタルツールを組み合わせて高校生の幾何領域における数学的推論能力を調べた事例として発展的な理解に役立ちます。"
+      }
+    ],
+    "terms": [],
+    "links": [],
+    "intro": "課題解決型学習（PBL）は生徒の数学的推論能力をどの程度高めるのでしょうか。インドネシアの小中高・大学を対象とした複数の研究データをメタ分析で統合し、その効果と影響要因を明らかにします。",
+    "warnings": [
+      "論文の本文に見つからない数値: 67.474"
+    ],
+    "model": "gemini-3.6-flash",
+    "needsReview": true
+  },
+  "asOf": "2026-12-21",
+  "createdAt": "2026-12-21 02:34",
+  "figure": {
+    "target": [
+      {
+        "text": "インドネシアの/2014〜2021年研究",
+        "evidence": "The data were obtained from relevant primary studies published in national and international journals or proceedings during 2014-2021."
+      }
+    ],
+    "conditions": [
+      {
+        "text": "問題解決型学習/（PBL）群",
+        "evidence": "The primary study used at least one PBL classroom as the experimental class and one traditional classroom as the control class"
+      },
+      {
+        "text": "伝統的な学習法による統制群",
+        "evidence": "The result showed that PBL has a strong effect on students’ mathematical reasoning ability (g--RE = 2.062, 95% CI [1.436, 2.689], p < 0.001) when compared to traditional learning."
+      },
+      {
+        "text": "出版年や標本抽出法などの調整変数",
+        "evidence": "disclose whether different dependent variables will positively affect the selected moderator variables (sample size, publication year, educational level, publication source/type, and sampling technique)."
+      }
+    ],
+    "measures": [
+      {
+        "text": "基準に基づく研究の選別",
+        "evidence": "Ten effect sizes from eight studies that fulfilled the inclusion criteria were analyzed using a systematic review and meta-analysis."
+      },
+      {
+        "text": "数学的推論能力の測定",
+        "evidence": "This meta-analysis study aimed to synthesize the most recent findings of the effect of Problem-Based Learning (PBL), specifically on students’ mathematical reasoning ability."
+      },
+      {
+        "text": "ヘッジズgによる効果量の算出",
+        "evidence": "JASP 0.15.0.0 software was used to measure the formula of Hedges g to determine the effect size."
+      }
+    ],
+    "results": [
+      {
+        "text": "出版年の有意な影響/（Qb=5.460）",
+        "evidence": "The results of the analysis of moderator variables revealed that publication year (Qb = 5.460, p < 0.05) and sampling technique (Qb = 9.032, p < 0.05) had significant effect on the effectiveness of PBL on students’ mathematical reasoning ability"
+      },
+      {
+        "text": "抽出法の有意な影響/（Qb=9.032）",
+        "evidence": "sampling technique (Qb = 9.032, p < 0.05) had significant effect on the effectiveness of PBL on students’ mathematical reasoning ability"
+      }
+    ]
+  }
+}

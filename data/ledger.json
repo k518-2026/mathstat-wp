@@ -3036,6 +3036,99 @@
       "model": "gemma4:12b-it-qat",
       "createdAt": "2026-12-18 19:41",
       "note": "論文に根拠が見つからない記述を取り除いた（1件）: 一方で、本研究は横断的な調査であるため、概念形成の動的な変化を捉えるには今後の課…（本文に見つからない語: 横断） / (6) 次に読むべき論文はあるか？ が 332 字"
+    },
+    "W2581704329": {
+      "doi": "10.1016/j.jecp.2016.12.005",
+      "title": "Fluid reasoning predicts future mathematical performance among children and adolescents",
+      "citedBy": 144,
+      "year": "2017",
+      "status": "skipped",
+      "note": "PDF を取得できない",
+      "checkedAt": "2026-12-19 21:12",
+      "via": "pc"
+    },
+    "W2073673049": {
+      "doi": "10.1037/a0020662",
+      "title": "Do different types of school mathematics development depend on different constellations of numerical versus general cognitive abilities?",
+      "citedBy": 322,
+      "year": "2010",
+      "status": "skipped",
+      "note": "PDF を取得できない",
+      "checkedAt": "2026-12-21 02:30",
+      "via": "pc"
+    },
+    "W1964613468": {
+      "doi": "10.1037/a0019824",
+      "title": "Sources of group and individual differences in emerging fraction skills",
+      "citedBy": 270,
+      "year": "2010",
+      "status": "skipped",
+      "note": "PDF を取得できない",
+      "checkedAt": "2026-12-21 02:30",
+      "via": "pc"
+    },
+    "W2011513179": {
+      "doi": "10.1037/a0023865",
+      "title": "Early mathematics achievement trajectories: English-language learner and native English-speaker estimates, using the Early Childhood Longitudinal Survey",
+      "citedBy": 57,
+      "year": "2011",
+      "status": "skipped",
+      "note": "PDF を取得できない",
+      "checkedAt": "2026-12-21 02:30",
+      "via": "pc"
+    },
+    "W3093484328": {
+      "doi": "10.1073/pnas.2002883117",
+      "title": "Longitudinally adaptive assessment and instruction increase numerical skills of preschool children",
+      "citedBy": 52,
+      "year": "2020",
+      "status": "skipped",
+      "note": "PDF を取得できない",
+      "checkedAt": "2026-12-21 02:30",
+      "via": "pc"
+    },
+    "W2741915037": {
+      "doi": "10.12973/eurasia.2017.00965a",
+      "title": "Mathematics through the 5E Instructional Model and Mathematical Modelling: The Geometrical Objects",
+      "citedBy": 52,
+      "year": "2017",
+      "status": "ready",
+      "titleJa": "5E指導モデルと数学的モデリングを通じた数学：幾何学的物体",
+      "model": "gemini-3.6-flash",
+      "createdAt": "2026-12-21 02:32",
+      "note": "意味が合わないリンクを外した: 5E指導モデル→インストラクショナルデザイン, 2元配置反復測定分散分析→分散分析"
+    },
+    "W4368240900": {
+      "doi": "10.21831/jrpm.v9i1.46447",
+      "title": "Meta analysis study: Effectiveness of problem based learning on Indonesian students’ mathematical reasoning ability",
+      "citedBy": 51,
+      "year": "2022",
+      "status": "review",
+      "titleJa": "メタ分析研究：インドネシアの児童・生徒の数学的推論能力に対する課題解決型学習の有効性",
+      "model": "gemini-3.6-flash",
+      "createdAt": "2026-12-21 02:34",
+      "note": "論文の本文に見つからない数値: 67.474"
+    },
+    "W2613720287": {
+      "doi": "10.32890/mjli2016.13.1.1",
+      "title": "Validation of a Technological Pedagogical Content Knowledge Instrument in a Malaysian Secondary School Context",
+      "citedBy": 51,
+      "year": "2016",
+      "status": "skipped",
+      "note": "PDF を取得できない",
+      "checkedAt": "2026-12-21 02:36",
+      "via": "pc"
+    },
+    "W1973137365": {
+      "doi": "10.5539/ass.v8n16p30",
+      "title": "The Effect of a Thinking Strategy Approach through Visual Representation on Achievement and Conceptual Understanding in Solving Mathematical Word Problems",
+      "citedBy": 51,
+      "year": "2012",
+      "status": "ready",
+      "titleJa": "視覚的表現を通じた思考戦略アプローチが数学の文章題解決における学力と概念的理解に与える影響",
+      "model": "gemini-3.6-flash",
+      "createdAt": "2026-12-21 02:36",
+      "note": "論文に根拠が見つからない記述を取り除いた（1件）: 解法の比較が概念的・手続き的知識に与える影響を実験的に評価した研究であり、本論文…（候補の理由が、この論文の内容を主張している） / Wikipedia の確認に失敗したためリンクなし: Wikipedia APIエラー(429)"
     }
   }
 }
