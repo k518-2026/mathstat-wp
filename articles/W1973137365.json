@@ -1,0 +1,141 @@
+{
+  "paper": {
+    "id": "W1973137365",
+    "doi": "10.5539/ass.v8n16p30",
+    "title": "The Effect of a Thinking Strategy Approach through Visual Representation on Achievement and Conceptual Understanding in Solving Mathematical Word Problems",
+    "authors": [
+      "Nasarudin Abdullah",
+      "Effandi Zakaria",
+      "Lilia Halim"
+    ],
+    "authorCount": 3,
+    "venue": "Asian Social Science",
+    "volume": "8",
+    "issue": "16",
+    "pages": "",
+    "year": "2012",
+    "citedBy": 51,
+    "url": "https://doi.org/10.5539/ass.v8n16p30",
+    "license": "cc-by",
+    "pdfUrl": "https://www.ccsenet.org/journal/index.php/ass/article/download/22681/14657"
+  },
+  "article": {
+    "relevant": true,
+    "relevanceReason": "本研究は小学生193名を対象に、視覚的表現を用いた思考戦略指導の介入効果を分散分析（MANOVAおよびANOVA）を用いて統計的に検証した実証研究です。",
+    "titleJa": "視覚的表現を通じた思考戦略アプローチが数学の文章題解決における学力と概念的理解に与える影響",
+    "sections": {
+      "what": "本研究は、小学校における数学の文章題解決において、視覚的表現を活用した思考戦略アプローチが児童の学力と概念的理解に与える影響を評価することを目的としています。マレーシアのパハン州にある5つの小学校の児童193名（実験群96名、統制群97名）を対象に、10週間にわたる授業介入を実施しました。文章題の解法における学力テスト（20項目）と、問題解決に必要な概念的知識を評価する概念理解テストの2種類の尺度を用いて効果を測定しています。",
+      "novelty": "数学の文章題は言語的理解と計算処理の双方を必要とするため、多くの児童にとって難易度が高い課題です。従来の指導法が公式の暗記や反復練習などの手続き的理解に偏りがちであったのに対し、本研究は問題を理解し計画・実行・見直しを行う思考プロセスの段階（メタ認知的リフレクションを含む）と、四角形などの視覚的モデルの構築を組み合わせた体系的なアプローチを独自に開発し、その実用的効果を比較検証した点に新規性があります。",
+      "method": "非同等統制群前測後測デザインによる準実験研究です。実験群には週4時間・10週間にわたり視覚的表現による思考戦略アプローチを導入し、統制群には教科書に基づく従来のドリル中心の指導を行いました。介入前後のグループ間差を検証するため、事前テストおよび事後テストのデータを多変量分散分析（MANOVA）で処理し、全体的な効果を確認した上で、各従属変数（学力と概念理解）に対する単変量分散分析（ANOVA）を実施しました。",
+      "validation": "介入前の事前テストではMANOVAおよびANOVAともに群間に有意差は見られず、初期条件が同等であることが示されました。10週間の介入後の事後テストでは、MANOVAによりグループ間で有意な主効果（F(2,191)=92.82, p<0.01）が確認されました。ANOVAの結果、学力テスト（F(1,191)=59.18, p<0.01, η²=0.24）および概念理解テスト（F(1,191)=88.17, p<0.01, η²=0.32）の両方で実験群が統制群を大幅に上回る有意な差が示され、高い効果量が確認されました。",
+      "implications": "視覚的表現と段階的な思考戦略を組み合わせた指導法は、児童の文章題解決力や概念的理解を深める上で有効である可能性が示唆されています。単に計算手順を教えるだけでなく、問題文の情報を図式化し自問自答を促すプロセスが学習を支援すると考えられます。ただし、本研究は特定の地域（マレーシアのパハン州）の小学生を対象とした準実験研究であるため、異なる学年や地域、あるいは長期的な保持効果についての追加検証が残された課題です。",
+      "nextLead": "文章題の解決や視覚化、概念的理解と手続き的理解の相互作用についてさらに知見を深めるため、解法比較の効果や視覚的思考の役割に焦点を当てた研究を読むことが推奨されます。"
+    },
+    "nextReads": [
+      {
+        "paper": {
+          "id": "W2134870162",
+          "doi": "10.1037/0022-0663.99.3.561",
+          "title": "Does comparing solution methods facilitate conceptual and procedural knowledge? An experimental study on learning to solve equations",
+          "authors": [
+            "Bethany Rittle‐Johnson",
+            "Jon R. Star"
+          ],
+          "authorCount": 2,
+          "venue": "Journal of Educational Psychology",
+          "volume": "99",
+          "issue": "3",
+          "pages": "561–574",
+          "year": "2007",
+          "citedBy": 742,
+          "url": "https://doi.org/10.1037/0022-0663.99.3.561"
+        },
+        "reason": "本論文と主題が近い研究として、題名から選びました。内容は原論文でご確認ください。"
+      },
+      {
+        "paper": {
+          "id": "W13094848",
+          "doi": "",
+          "title": "Visualisation in High School Mathematics",
+          "authors": [
+            "Norma C. Presmeg"
+          ],
+          "authorCount": 1,
+          "venue": "for the learning of mathematics",
+          "volume": "6",
+          "issue": "3",
+          "pages": "42–46",
+          "year": "1986",
+          "citedBy": 480,
+          "url": "https://flm-journal.org/Articles/1917B083BE4534511A32616EED75A8.pdf"
+        },
+        "reason": "数学教育における視覚化の重要性や役割を考察した先行研究であり、本論文で導入された視覚的表現を用いた指導法の理論的根拠を理解するのに適しています。"
+      }
+    ],
+    "terms": [
+      {
+        "term": "MANOVA",
+        "wikiTitle": "多変量分散分析"
+      },
+      {
+        "term": "ANOVA",
+        "wikiTitle": "分散分析"
+      }
+    ],
+    "links": [],
+    "intro": "視覚的な図やモデルを描く指導は、文章題の解法や概念理解をどこまで高めるのでしょうか。小学生を対象に10週間の介入効果をMANOVAで検証した研究を紹介します。",
+    "warnings": [
+      "論文に根拠が見つからない記述を取り除いた（1件）: 解法の比較が概念的・手続き的知識に与える影響を実験的に評価した研究であり、本論文…（候補の理由が、この論文の内容を主張している）",
+      "Wikipedia の確認に失敗したためリンクなし: Wikipedia APIエラー(429)"
+    ],
+    "model": "gemini-3.6-flash"
+  },
+  "asOf": "2026-12-21",
+  "createdAt": "2026-12-21 02:36",
+  "figure": {
+    "target": [
+      {
+        "text": "パハン州の小学校5校の/児童193名",
+        "evidence": "The sample consists of 193 students in five primary schools in Pahang."
+      },
+      {
+        "text": "実験群96名と/統制群97名",
+        "evidence": "The experimental group (n = 96) was exposed to the treatment, while the control group (n = 97) received a conventional approach"
+      }
+    ],
+    "conditions": [
+      {
+        "text": "視覚表象による/思考戦略アプローチ",
+        "evidence": "treatment of the thinking strategy approach through visual representation in mathematical word problem solving."
+      },
+      {
+        "text": "従来のアプローチによる/学習指導",
+        "evidence": "conventional approach in teaching and learning mathematical problem solving."
+      }
+    ],
+    "measures": [
+      {
+        "text": "指導前の事前テスト実施",
+        "evidence": "To control the variable difference, a pretest was given to both groups before teaching."
+      },
+      {
+        "text": "10週間の指導と/事後テスト実施",
+        "evidence": "After 10 weeks of instruction, both groups were given a posttests."
+      },
+      {
+        "text": "学力と概念理解の/2つの測定用テスト",
+        "evidence": "Two types of instruments were used to collect the data: the achievement and the conceptual understanding tests."
+      }
+    ],
+    "results": [
+      {
+        "text": "学力テストでの有意差/F(1,191)=59.18",
+        "evidence": "univariate ANOVA test shows that there is a main effect of the approach towards the achievement test, F(1,191)= 59.18, p<0.01"
+      },
+      {
+        "text": "概念理解テストでの有意差/F(1,191)=88.17",
+        "evidence": "conceptual understanding test, F(1,191)= 88.17, p<0.01, η2= 0.32."
+      }
+    ]
+  }
+}

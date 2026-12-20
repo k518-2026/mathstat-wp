@@ -1,0 +1,177 @@
+{
+  "paper": {
+    "id": "W2741915037",
+    "doi": "10.12973/eurasia.2017.00965a",
+    "title": "Mathematics through the 5E Instructional Model and Mathematical Modelling: The Geometrical Objects",
+    "authors": [
+      "Murat Tezer",
+      "Meryem Cumhur"
+    ],
+    "authorCount": 2,
+    "venue": "Eurasia Journal of Mathematics Science and Technology Education",
+    "volume": "13",
+    "issue": "8",
+    "pages": "4789–4804",
+    "year": "2017",
+    "citedBy": 52,
+    "url": "https://doi.org/10.12973/eurasia.2017.00965a",
+    "license": "cc-by",
+    "pdfUrl": "https://www.ejmste.com/download/mathematics-through-the-5e-instructional-model-and-mathematical-modelling-the-geometrical-objects-4908.pdf"
+  },
+  "article": {
+    "relevant": true,
+    "relevanceReason": "本研究は、中学8年生を対象に5E指導モデルと数学的モデリング手法が幾何学習の成績や問題解決能力に与える影響を事前・事後テスト等の統計的手法で比較検証した量的実証研究であるため。",
+    "titleJa": "5E指導モデルと数学的モデリングを通じた数学：幾何学的物体",
+    "sections": {
+      "what": "北キプロスの公立中学校8年生60名を対象に、幾何学的物体の単元において5E指導モデルと数学的モデリング手法が生徒の学力や問題解決能力に与える影響を比較した研究です。生徒は無作為に2つの実験群（各30名）に分けられ、それぞれ異なる指導アプローチに基づく授業が7週間にわたって実施されました。事前・事後で幾何学的物体成績テストや問題解決能力評価フォームが実施され、両手法の効果が検証されました。",
+      "novelty": "構成主義に基づく代表的な指導法である5E指導モデルと数学的モデリング手法を、幾何学分野の単元において直接比較した点に位置づけ上の特徴があります。従来、5E指導モデルは主に理科教育を中心に研究されてきましたが、本研究では幾何教育に適用し、現実世界の問題解決と数学を結びつける数学的モデリング手法との効果の違いを明確に示した点が重要とされています。",
+      "method": "事前・事後テスト統制群デザインによる実験法が用いられました。生徒は5名ずつの小グループで学習を行いました。分析には、介入前のグループ間の同質性確認に独立標本t検定が用いられ、介入前後の成績変化には対応のある標本t検定が用いられました。さらに、指導手法と測定時期による交互作用を調べるために2元配置反復測定分散分析が使用されました。あわせてルーブリック形式の評価フォームとインタビュー調査が活用されました。",
+      "validation": "介入前の成績テストの平均点は5E指導モデル群が9.02点、数学的モデリング群が9.56点であり有意差はありませんでした。7週間の介入後、事後テストの平均点は5E指導モデル群が51.36点、数学的モデリング群が68.13点となり、両群とも事前より大幅に伸びたものの数学的モデリング群が有意に高い値を示しました。2元配置反復測定分散分析でも交互作用が有意（一部偏イータ二乗＝0.162）であり、問題解決能力においてもモデリング群がより高い効果を示しました。",
+      "implications": "5E指導モデルと数学的モデリング手法はいずれも生徒の幾何概念の理解や学力を向上させることが示唆されています。特に数学的モデリング手法は、現実の文脈との関連付けを通じて直感的な理解や問題解決行動を促進する可能性が示されています。ただし本研究は単一校の特定単元における小規模サンプルでの検証であるため、他の単元や学年への適用についてはさらなる検証が必要です。",
+      "nextLead": "幾何教育におけるモデリング手法の実践や、指導モデルの展開に関する研究をさらに深めるため、以下の文献を読むことが推奨されます。"
+    },
+    "nextReads": [
+      {
+        "paper": {
+          "id": "W1501557670",
+          "doi": "10.1023/a:1022435827400",
+          "title": "ICMI Study 14: Applications and modelling in mathematics education – Discussion document",
+          "authors": [
+            "Werner Friedrich Blum"
+          ],
+          "authorCount": 1,
+          "venue": "Educational Studies in Mathematics",
+          "volume": "51",
+          "issue": "1-2",
+          "pages": "149–171",
+          "year": "2002",
+          "citedBy": 482,
+          "url": "https://doi.org/10.1023/a:1022435827400"
+        },
+        "reason": "本論文の核心である数学的モデリングと現実世界の応用に関する理論と教育的意義を包括的に議論している代表的な文献です。"
+      },
+      {
+        "paper": {
+          "id": "W2460735474",
+          "doi": "10.1007/s11858-016-0796-6",
+          "title": "Recent research on geometry education: an ICME-13 survey team report",
+          "authors": [
+            "Nathalie Sinclair",
+            "Maria Giuseppina Bartolini",
+            "Michael D. de Villiers",
+            "Keith Jones"
+          ],
+          "authorCount": 7,
+          "venue": "ZDM",
+          "volume": "48",
+          "issue": "5",
+          "pages": "691–719",
+          "year": "2016",
+          "citedBy": 295,
+          "url": "https://doi.org/10.1007/s11858-016-0796-6"
+        },
+        "reason": "本論文の背景にある幾何教育研究の国際的なトレンドや主要課題について広く把握するのに役立ちます。"
+      },
+      {
+        "paper": {
+          "id": "W4220921674",
+          "doi": "10.3991/ijim.v16i06.27819",
+          "title": "Investigating the Potential of Integrating Augmented Reality into the 6E Instructional 3D Geometry Model in Fostering Students’ 3D Geometric Thinking Processes",
+          "authors": [
+            "Sudirman",
+            "Yaya Sukjaya Kusumah",
+            "Bambang Avip Priatna Martadiputra"
+          ],
+          "authorCount": 3,
+          "venue": "International Journal of Interactive Mobile Technologies (iJIM)",
+          "volume": "16",
+          "issue": "06",
+          "pages": "61–80",
+          "year": "2022",
+          "citedBy": 29,
+          "url": "https://doi.org/10.3991/ijim.v16i06.27819"
+        },
+        "reason": "本論文で扱われた5Eモデルを発展させた6EモデルにAR技術を取り入れ、3D幾何的思考力を育む実践を検証した後続研究です。"
+      }
+    ],
+    "terms": [
+      {
+        "term": "5E指導モデル",
+        "wikiTitle": "インストラクショナルデザイン"
+      },
+      {
+        "term": "数学的モデリング",
+        "wikiTitle": "数理モデル"
+      },
+      {
+        "term": "構成主義",
+        "wikiTitle": "構成主義 (教育)"
+      },
+      {
+        "term": "独立標本t検定",
+        "wikiTitle": "Studentのt検定"
+      },
+      {
+        "term": "2元配置反復測定分散分析",
+        "wikiTitle": "分散分析"
+      }
+    ],
+    "links": [
+      {
+        "term": "数学的モデリング",
+        "title": "数理モデル",
+        "url": "https://ja.wikipedia.org/wiki/%E6%95%B0%E7%90%86%E3%83%A2%E3%83%87%E3%83%AB"
+      },
+      {
+        "term": "構成主義",
+        "title": "構成主義 (教育)",
+        "url": "https://ja.wikipedia.org/wiki/%E6%A7%8B%E6%88%90%E4%B8%BB%E7%BE%A9_(%E6%95%99%E8%82%B2)"
+      }
+    ],
+    "intro": "幾何授業で生徒の学習意欲や成績を高めるにはどんな指導が有効でしょうか。5E指導モデルと数学的モデリング手法の効果を北キプロスの中学生を対象に比較検証した実証研究を紹介します。",
+    "warnings": [
+      "意味が合わないリンクを外した: 5E指導モデル→インストラクショナルデザイン, 2元配置反復測定分散分析→分散分析"
+    ],
+    "model": "gemini-3.6-flash"
+  },
+  "asOf": "2026-12-21",
+  "createdAt": "2026-12-21 02:32",
+  "figure": {
+    "target": [
+      {
+        "text": "北キプロスの中学8年生/60名（各群30名）",
+        "evidence": "60 students (aged 15), 30 of whom were in the Experimental group 1 while the other 30 were in the Experimental group 2, took part in the study."
+      }
+    ],
+    "conditions": [
+      {
+        "text": "5E指導モデル/（実験群1）",
+        "evidence": "One group was the experimental group to which the 5E instructional model applied, and mathematical modelling was applied to the other."
+      },
+      {
+        "text": "数学的モデリング手法/（実験群2）",
+        "evidence": "One group was the experimental group to which the 5E instructional model applied, and mathematical modelling was applied to the other."
+      }
+    ],
+    "measures": [
+      {
+        "text": "幾何オブジェクト/学力テストの適用",
+        "evidence": "As a data collection tool, the “Geometrical Objects Multiple Choice Achievement Test” was applied to the experimental groups."
+      },
+      {
+        "text": "7週間にわたる/28時間の介入授業",
+        "evidence": "The lessons lasted for 7 weeks (7x4 = 28 hours) for both experimental groups."
+      }
+    ],
+    "results": [
+      {
+        "text": "事後平均点：/実験群1 51.36点・群2 68.13点",
+        "evidence": "The post-test scores of Experiment group1 are 51.36 and Experiment group 2 is 68.13."
+      },
+      {
+        "text": "学力と問題解決能力で/モデリング群がより優位",
+        "evidence": "the mathematical modelling method was more successful in the mathematical achievement and problem-solving skills of the students."
+      }
+    ]
+  }
+}
