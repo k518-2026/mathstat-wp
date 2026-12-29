@@ -3129,6 +3129,191 @@
       "model": "gemini-3.6-flash",
       "createdAt": "2026-12-21 02:36",
       "note": "論文に根拠が見つからない記述を取り除いた（1件）: 解法の比較が概念的・手続き的知識に与える影響を実験的に評価した研究であり、本論文…（候補の理由が、この論文の内容を主張している） / Wikipedia の確認に失敗したためリンクなし: Wikipedia APIエラー(429)"
+    },
+    "W4379434855": {
+      "doi": "10.29333/ejmste/13346",
+      "title": "Chinese mathematics teachers’ TPACK and attitudes toward ICT integration in the post-pandemic era",
+      "citedBy": 50,
+      "year": "2023",
+      "status": "review",
+      "titleJa": "ポストコロナ時代における中国の算数教員のTPACKとICT統合に対する態度",
+      "model": "gemini-3.6-flash",
+      "createdAt": "2026-12-25 10:01",
+      "note": "論文に根拠が見つからない記述を取り除いた（1件）: 算数教育におけるTPACK構成要素の動的な関係を構造方程式モデリングで分析した後…（候補の理由が、この論文の内容を主張している） / 論文の本文に見つからない数値: 91.2"
+    },
+    "W4367181628": {
+      "doi": "10.3390/educsci13050448",
+      "title": "TPACK’s Roles in Predicting Technology Integration during Teaching Practicum: Structural Equation Modeling",
+      "citedBy": 50,
+      "year": "2023",
+      "status": "skipped",
+      "note": "テーマ外: 本研究は教育実習生の教育テクノロジー活用（TPACK）全般を対象とした調査研究であり、算数・数学の学習や指導を特に対象とした研究ではないため。",
+      "checkedAt": "2026-12-25 10:13",
+      "via": "pc"
+    },
+    "W4283316204": {
+      "doi": "10.1111/cdev.13817",
+      "title": "Reading to learn? The co-development of mathematics and reading during primary school",
+      "citedBy": 50,
+      "year": "2022",
+      "status": "ready",
+      "titleJa": "小学校段階における数学と読解力の相互発達プロセス",
+      "model": "gemini-3.6-flash",
+      "createdAt": "2026-12-25 10:14",
+      "note": "Wikipedia の確認に失敗したためリンクなし: Wikipedia APIエラー(429)"
+    },
+    "W4308145261": {
+      "doi": "10.1080/13664530.2022.2134195",
+      "title": "Enhancing mathematics teacher professional learning through a contextualized professional development program",
+      "citedBy": 50,
+      "year": "2022",
+      "status": "skipped",
+      "note": "PDF を取得できない",
+      "checkedAt": "2026-12-25 10:16",
+      "via": "pc"
+    },
+    "W3157160650": {
+      "doi": "10.24176/anargya.v4i1.5715",
+      "title": "Self Regulation, Self Esteem, dan Self Concept Berpengaruh Terhadap Prestasi Belajar Matematika Peserta Didik",
+      "citedBy": 50,
+      "year": "2021",
+      "status": "skipped",
+      "note": "タイトルが除外条件に一致",
+      "checkedAt": "2026-12-25 10:16",
+      "via": "pc"
+    },
+    "W3147521885": {
+      "doi": "10.31980/plusminus.v1i1.880",
+      "title": "Perbedaan Peningkatan Kemampuan Koneksi dan Disposisi Matematis Siswa antara Model Pembelajaran CTL dan BBL",
+      "citedBy": 50,
+      "year": "2021",
+      "status": "skipped",
+      "note": "タイトルが除外条件に一致",
+      "checkedAt": "2026-12-25 10:16",
+      "via": "pc"
+    },
+    "W2904258154": {
+      "doi": "10.1007/s11858-018-01020-w",
+      "title": "Metacognition and motivation as predictors for mathematics performance of Belgian elementary school children",
+      "citedBy": 50,
+      "year": "2018",
+      "status": "ready",
+      "titleJa": "ベルギーの小学生における数学のパフォーマンスの予測因子としてのメタ認知と動機づけ",
+      "model": "gemini-3.5-flash",
+      "createdAt": "2026-12-25 10:17",
+      "note": ""
+    },
+    "W2621422894": {
+      "doi": "",
+      "title": "MATEMATİKSEL DÜŞÜNME ÖLÇEĞİNİN GELİŞTİRİLMESİ",
+      "citedBy": 60,
+      "year": "2013",
+      "status": "skipped",
+      "note": "テーマ外: 本論文は英語ではなくトルコ語で執筆された論文であるため、選定条件を満たしていません。",
+      "checkedAt": "2026-12-27 10:02",
+      "via": "pc"
+    },
+    "W4220998992": {
+      "doi": "10.1007/s43545-022-00325-8",
+      "title": "Using a metacognitive learning approach to enhance students’ critical thinking skills through mathematics education",
+      "citedBy": 50,
+      "year": "2022",
+      "status": "skipped",
+      "note": "PDF を取得できない",
+      "checkedAt": "2026-12-29 10:00",
+      "via": "pc"
+    },
+    "W3152911606": {
+      "doi": "10.14742/ajet.6310",
+      "title": "Exploring preservice teacher self-reported and enacted TPACK after participating in a learning activity types short course",
+      "citedBy": 50,
+      "year": "2021",
+      "status": "skipped",
+      "note": "テーマ外: 算数・数学の学習が対象ではない（Ollama gemma4:12b-it-qat の判定）",
+      "checkedAt": "2026-12-29 10:02",
+      "via": "pc"
+    },
+    "W2619499836": {
+      "doi": "10.5281/zenodo.604751",
+      "title": "Investigating Student Teachers' Technological Pedagogical Content Knowledge (Tpack) Levels Based On Some Variables",
+      "citedBy": 50,
+      "year": "2017",
+      "status": "skipped",
+      "note": "テーマ外: 算数・数学の学習が対象ではない（Ollama gemma4:12b-it-qat の判定）",
+      "checkedAt": "2026-12-29 10:03",
+      "via": "pc"
+    },
+    "W2464188508": {
+      "doi": "10.1016/j.stueduc.2016.06.005",
+      "title": "Representing contextual mathematical problems in descriptive or depictive form: Design of an instrument and validation of its uses",
+      "citedBy": 50,
+      "year": "2016",
+      "status": "skipped",
+      "note": "PDF を取得できない",
+      "checkedAt": "2026-12-29 10:03",
+      "via": "pc"
+    },
+    "W2339071222": {
+      "doi": "10.12973/eurasia.2013.946a",
+      "title": "The Relationship Between Students’ Metacognitive Awareness and their Solutions to Similar Types of Mathematical Problems",
+      "citedBy": 50,
+      "year": "2013",
+      "status": "ready",
+      "titleJa": "学生のメタ認知意識と類似した種類の数学的問題の解決との関係",
+      "model": "gemma4:12b-it-qat",
+      "createdAt": "2026-12-29 10:05",
+      "note": ""
+    },
+    "W3170803351": {
+      "doi": "10.22342/jme.12.2.14094.331-348",
+      "title": "FACTORS INFLUENCING TEACHERS’ INTENTIONS TO USE REALISTIC MATHEMATICS EDUCATION IN VIETNAM: AN EXTENSION OF THE THEORY OF PLANNED BEHAVIOR",
+      "citedBy": 49,
+      "year": "2021",
+      "status": "skipped",
+      "note": "PDF を取得できない",
+      "checkedAt": "2026-12-29 10:06",
+      "via": "pc"
+    },
+    "W2953917180": {
+      "doi": "10.24042/djm.v2i2.4035",
+      "title": "Analisis Kemampuan Pemecahan Masalah Matematis : Dampak Blended Learning Menggunakan Edmodo",
+      "citedBy": 49,
+      "year": "2019",
+      "status": "skipped",
+      "note": "PDF を取得できない",
+      "checkedAt": "2026-12-29 10:06",
+      "via": "pc"
+    },
+    "W1488835839": {
+      "doi": "10.22342/jme.2.2.751.231-250",
+      "title": "Mathematical Understanding and Proving Abilities: Experiment With Undergraduate Student By Using Modified Moore Learning Approach",
+      "citedBy": 49,
+      "year": "2011",
+      "status": "skipped",
+      "note": "PDF を取得できない",
+      "checkedAt": "2026-12-29 10:06",
+      "via": "pc"
+    },
+    "W4372060494": {
+      "doi": "10.21831/jrpm.v9i2.49147",
+      "title": "Meta-Analysis: The Effect of Discovery Learning Models on Students' Mathematical Ability",
+      "citedBy": 48,
+      "year": "2022",
+      "status": "ready",
+      "titleJa": "発見学習モデルが学生の数学的能力に与える影響のメタ分析",
+      "model": "gemma4:12b-it-qat",
+      "createdAt": "2026-12-29 10:08",
+      "note": "論文に根拠が見つからない記述を取り除いた（1件）: 本論文で示唆された発見学習モデルの有効性を、小学校の算数における具体的なデジタル…（候補の理由が、この論文の内容を主張している）"
+    },
+    "W4306385750": {
+      "doi": "10.1080/2331186x.2022.2135851",
+      "title": "In-service mathematics teachers’ preparedness, knowledge, skills, and self-efficacy beliefs of using technology in lesson delivery",
+      "citedBy": 48,
+      "year": "2022",
+      "status": "skipped",
+      "note": "PDF を取得できない",
+      "checkedAt": "2026-12-29 10:09",
+      "via": "pc"
     }
   }
 }

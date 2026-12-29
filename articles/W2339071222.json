@@ -1,0 +1,85 @@
+{
+  "paper": {
+    "id": "W2339071222",
+    "doi": "10.12973/eurasia.2013.946a",
+    "title": "The Relationship Between Students’ Metacognitive Awareness and their Solutions to Similar Types of Mathematical Problems",
+    "authors": [
+      "Zara Ersozlu",
+      "Sevda Yıldırım"
+    ],
+    "authorCount": 2,
+    "venue": "Eurasia Journal of Mathematics, Science and Technology Education",
+    "volume": "9",
+    "issue": "4",
+    "pages": "411–415",
+    "year": "2013",
+    "citedBy": 50,
+    "url": "https://doi.org/10.12973/eurasia.2013.946a",
+    "license": "cc-by",
+    "pdfUrl": "https://www.ejmste.com/download/the-relationship-betweenstudents-metacognitive-awarenessand-their-solutions-to-similar-typesof-4283.pdf"
+  },
+  "article": {
+    "relevant": true,
+    "relevanceReason": "算数・数学の学習を対象にした量的研究（Ollama gemma4:12b-it-qat の判定）",
+    "titleJa": "学生のメタ認知意識と類似した種類の数学的問題の解決との関係",
+    "sections": {
+      "what": "この研究は、大学の数学専攻の初年次学生を対象に、学生のメタ認知意識のレベルと、類似した種類の数学的問題を解決する能力との関係を調査したものです。調査にはトルコの国立大学に在籍する97名の学生が参加しました。研究の目的は、メタ認知意識が数学の問題解決においてどのような役割を果たすのか、特に問題のタイプによってその影響が異なるのかを明らかにすることにあります。",
+      "novelty": "メタ認知意識が問題解決能力を高めることは先行研究で認められていますが、この一般論がすべての問題タイプに当てはまるのか、あるいは特定のタイプにおいて特に効果を発揮するのかについては不明でした。本研究は、日常的な問題と非日常的な問題の成功度を測定するための「数学的問題タイプ尺度」を独自に開発した点に特徴があります。メタ認知意識が数学的問題解決の有意な先行要因となり得るかを検証しようとしています。",
+      "method": "データ収集には、学生のメタ認知意識を測定する「メタ認知意識インベントリ」と、数学的問題の解決能力を測る「数学的問題タイプテスト」の2つの尺度を用いました。メタ認知意識の尺度は、認知の知識と認知の調整という2つの次元から構成されています。統計分析では、記述統計、ピアソンの相関係数、および重回帰分析を用いて、メタ認知意識のレベルが問題解決のレベルを予測する変数として有意であるかを検証しました。",
+      "validation": "分析の結果、メタ認知意識のレベルと数学的問題の解決能力の間には、正の相関（r = 0.673, p < .01）があることが示されました。また、分散分析の結果、日常的な問題のうち「比較」「グループ化による除算」「余りを含む除算」「多段階」のタイプでは、メタ認知意識のレベルによって有意な差が見られました。一方で、「分離」「結合」「乗算」のタイプでは有意な差は見られませんでした。重回帰分析では、メタ認知意識は問題解決の有意な予測因子であり、全体の分散の45%を説明することが示されました。",
+      "implications": "この研究は、メタ認知意識が特に高度なスキル、時間、知識、思考を必要とする、より挑戦的な問題において効果的である可能性を示唆しています。単純な問題ではメタ認知意識の影響が限定的である一方で、複雑な問題ほどその重要性が増すと考えられます。論文は、結果重視ではなくプロセスを重視した指導を行い、メタ認知的な行動を特定し改善することが、学生の問題解決の成功を促すために優先されるべきであると述べています。",
+      "nextLead": "メタ認知意識と問題解決の関連をより深く理解するために、次はメタ認知の構成要素や、それが学習者の思考プロセスにどのように具体的に介入するかを探る研究へと進むのが適切です。特に、共同問題解決におけるメタ認知の役割や、教育現場での具体的な介入モデルに関する知見を深めることが推奨されます。"
+    },
+    "nextReads": [
+      {
+        "paper": {
+          "id": "W4387051396",
+          "doi": "10.1007/s11409-023-09358-7",
+          "title": "How multiple levels of metacognitive awareness operate in collaborative problem solving",
+          "authors": [
+            "Ahsen Çini",
+            "Sanna Järvelä",
+            "Muhterem Dindar",
+            "Jonna Malmberg"
+          ],
+          "authorCount": 4,
+          "venue": "Metacognition and Learning",
+          "volume": "18",
+          "issue": "3",
+          "pages": "891–922",
+          "year": "2023",
+          "citedBy": 121,
+          "url": "https://doi.org/10.1007/s11409-023-09358-7"
+        },
+        "reason": "本論文を引用している後続研究であり、メタ認知意識の異なるレベルが共同問題解決においてどのように機能するかを扱っており、より複雑な学習状況への応用を考える上で有用です。"
+      },
+      {
+        "paper": {
+          "id": "W2783531578",
+          "doi": "10.15804/tner.2017.49.3.16",
+          "title": "Problem Solving Skills, Metacognitive Awareness, and Mathematics Achievement: A Mediation Model",
+          "authors": [
+            "Saemah Rahman",
+            "Nurulhuda Md Hassan"
+          ],
+          "authorCount": 2,
+          "venue": "The New Educational Review",
+          "volume": "2017",
+          "issue": "Vol. 49",
+          "pages": "201–212",
+          "year": "2017",
+          "citedBy": 78,
+          "url": "https://doi.org/10.15804/tner.2017.49.3.16"
+        },
+        "reason": "本論文を引用している後続研究で、メタ認知意識と数学の達成度の関係を媒介モデルを用いて分析しており、変数間の構造的な関係をより詳細に把握するのに役立ちます。"
+      }
+    ],
+    "terms": [],
+    "links": [],
+    "intro": "メタ認知意識は、数学の難しい問題を解く際に本当に役立つのでしょうか？単純な計算と複雑な思考を要する問題で、その効果に差があるのかを調査した研究を紹介します。",
+    "warnings": [],
+    "model": "gemma4:12b-it-qat"
+  },
+  "asOf": "2026-12-29",
+  "createdAt": "2026-12-29 10:05"
+}

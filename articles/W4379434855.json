@@ -1,0 +1,100 @@
+{
+  "paper": {
+    "id": "W4379434855",
+    "doi": "10.29333/ejmste/13346",
+    "title": "Chinese mathematics teachers’ TPACK and attitudes toward ICT integration in the post-pandemic era",
+    "authors": [
+      "Mao Li"
+    ],
+    "authorCount": 1,
+    "venue": "Eurasia Journal of Mathematics, Science and Technology Education",
+    "volume": "19",
+    "issue": "7",
+    "pages": "em2301",
+    "year": "2023",
+    "citedBy": 50,
+    "url": "https://doi.org/10.29333/ejmste/13346",
+    "license": "cc-by",
+    "pdfUrl": "https://www.ejmste.com/download/chinese-mathematics-teachers-tpack-and-attitudes-toward-ict-integration-in-the-post-pandemic-era-13346.pdf"
+  },
+  "article": {
+    "relevant": true,
+    "relevanceReason": "本研究は中国の小学校算数教員を対象に、TPACKやICT活用に対する態度に関する質問紙データを収集し、t検定やマン・ホイットニーのU検定、スピアマンの順位相関を用いて分析した量的実証研究であるため。",
+    "titleJa": "ポストコロナ時代における中国の算数教員のTPACKとICT統合に対する態度",
+    "sections": {
+      "what": "コロナ禍による大規模なオンライン授業を経たポストコロナ時代における、中国重慶市のある都市部小学校の在職算数教員31名を対象とした研究です。教員のTPACK（ICTを指導に統合するための知識体系）の各領域の状況や、授業へのICT統合に対する意識の程度を把握するとともに、性別や指導学年、指導経験年数といった属性による違いや、TPACKとICT活用態度の相関関係を明らかにすることを目的としています。",
+      "novelty": "中国における従来のTPACK研究の多くは全教科の教員を括って全体像を捉えるものが中心であり、初等教育の算数教員に特化した実証研究は限られていました。本研究は、コロナ禍での大規模オンライン指導を経験した直後の学校再開期という独自の文脈において、算数教員のTPACK尺度とICT活用に対する態度尺度を組み合わせて測定した点に新規性があります。設備整備だけでなく教員個人の内部要因の解明に焦点を当てた点も重要とされています。",
+      "method": "調査にはWeb上の構造化質問紙が用いられ、31名の有効回答（回収率約91.2%）を得ました。質問紙は先行研究のTPACK尺度（37項目）とICT態度尺度（12項目）を中国語に翻訳・試行して信頼性を確認したものを使用しています。データ分析では、性別や指導学年による差異を検証するために独立標本のt検定やマン・ホイットニーのU検定を用い、指導経験年数の違いによる比較も行われました。また、TPACKの各領域とICTに対する態度との関係はスピアマンの順位相関分析で検証されました。",
+      "validation": "分析の結果、教員はペダゴジカル・コンテント・ノレッジ（平均4.02）やペダゴジカル・ノレッジ（平均4.00）など非技術的知識に強い自信を示す一方、テクノロジカル・コンテント・ノレッジ（平均3.40）など技術関連の知識は相対的に低い数値でした。ICT活用に対する態度の平均値は4.09と肯定的でした。性別や指導学年による有意差はほとんど見られませんでしたが、指導経験年数と知識領域には有意な相関が認められました。また、TPACK全体とICTに対する態度の間には中程度の正の相関（相関係数.448、p=.011）が確認されました。",
+      "implications": "本研究は、一律の研修ではなく、教員の指導経験年数や実際の知識状況に応じた画一的でない研修プログラムを設計することの重要性を示唆しています。経験の浅い教員には指導法や内容知識の強化が必要であり、ベテラン教員にはICTツールの活用技術に関する支援が有効である可能性が提示されています。限界として、単一校の小規模標本（31名）による自己申告データであるため一般化には慎重さが必要であることや、分析手法の制約から構造妥当性の検証が不足している点が挙げられます。",
+      "nextLead": "本研究の結果を踏まえ、ポストコロナ時代における教員のTPACK発達やICT活用に影響を与える要因について、さらに視野を広げて学びを深めるための文献を紹介します。"
+    },
+    "nextReads": [
+      {
+        "paper": {
+          "id": "W4400586508",
+          "doi": "10.1007/s10639-024-12890-x",
+          "title": "Exploring the digital divide in primary education: A comparative study of urban and rural mathematics teachers’ TPACK and attitudes towards technology integration in post-pandemic China",
+          "authors": [
+            "Mao Li"
+          ],
+          "authorCount": 1,
+          "venue": "Education and Information Technologies",
+          "volume": "30",
+          "issue": "2",
+          "pages": "1913–1945",
+          "year": "2024",
+          "citedBy": 190,
+          "url": "https://doi.org/10.1007/s10639-024-12890-x"
+        },
+        "reason": "ポストコロナの中国における都市部と農村部の算数教員のTPACKおよび態度を比較した研究であり、本論文の知見を地域差の観点から発展させて読むのに適しています。"
+      },
+      {
+        "paper": {
+          "id": "W4399179126",
+          "doi": "10.1007/s10639-024-12805-w",
+          "title": "Unravelling the dynamics of technology integration in mathematics education: A structural equation modelling analysis of TPACK components",
+          "authors": [
+            "Mao Li",
+            "Bingqing Li"
+          ],
+          "authorCount": 2,
+          "venue": "Education and Information Technologies",
+          "volume": "29",
+          "issue": "17",
+          "pages": "23687–23715",
+          "year": "2024",
+          "citedBy": 75,
+          "url": "https://doi.org/10.1007/s10639-024-12805-w"
+        },
+        "reason": "本論文と主題が近い研究として、題名から選びました。内容は原論文でご確認ください。"
+      }
+    ],
+    "terms": [
+      {
+        "term": "TPACK",
+        "wikiTitle": "TPACK"
+      },
+      {
+        "term": "ICT",
+        "wikiTitle": "情報通信技術"
+      }
+    ],
+    "links": [
+      {
+        "term": "ICT",
+        "title": "情報通信技術",
+        "url": "https://ja.wikipedia.org/wiki/%E6%83%85%E5%A0%B1%E9%80%9A%E4%BF%A1%E6%8A%80%E8%A1%93"
+      }
+    ],
+    "intro": "ポストコロナの学校再開後、小学校の算数教員はICT活用にどのような意識を持っているのでしょうか。中国の教員31名を対象にTPACKとICTに対する態度を分析した研究を紹介します。",
+    "warnings": [
+      "論文に根拠が見つからない記述を取り除いた（1件）: 算数教育におけるTPACK構成要素の動的な関係を構造方程式モデリングで分析した後…（候補の理由が、この論文の内容を主張している）",
+      "論文の本文に見つからない数値: 91.2"
+    ],
+    "model": "gemini-3.6-flash",
+    "needsReview": true
+  },
+  "asOf": "2026-12-25",
+  "createdAt": "2026-12-25 10:01"
+}

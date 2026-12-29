@@ -1,0 +1,115 @@
+{
+  "paper": {
+    "id": "W4372060494",
+    "doi": "10.21831/jrpm.v9i2.49147",
+    "title": "Meta-Analysis: The Effect of Discovery Learning Models on Students' Mathematical Ability",
+    "authors": [
+      "Khairunnisa Khairunnisa",
+      "Dadang Juandi"
+    ],
+    "authorCount": 2,
+    "venue": "Jurnal Riset Pendidikan Matematika",
+    "volume": "9",
+    "issue": "2",
+    "pages": "201–211",
+    "year": "2022",
+    "citedBy": 48,
+    "url": "https://doi.org/10.21831/jrpm.v9i2.49147",
+    "license": "cc-by-sa",
+    "pdfUrl": "https://journal.uny.ac.id/index.php/jrpm/article/download/49147/19376"
+  },
+  "article": {
+    "relevant": true,
+    "relevanceReason": "算数・数学の学習を対象にした量的研究（Ollama gemma4:12b-it-qat の判定）",
+    "titleJa": "発見学習モデルが学生の数学的能力に与える影響のメタ分析",
+    "sections": {
+      "what": "この研究は、発見学習モデルが学生の数学的能力にどのような影響を与えるかを明らかにすることを目的としています。分析対象となる数学的能力には、問題解決スキル、批判的思考、理解、および数学的推論が含まれています。研究では、2012年から2021年までに発表された、小学校、中学校、高校の各段階における発見学習モデルの適用に関する実験研究を対象としています。最終的に選定された48件の論文からデータを収集し、教育段階や地域、サンプルサイズなどの特性を整理しながら分析を行っています。",
+      "novelty": "この研究の重要性は、単一の実験結果に頼るのではなく、過去10年間の広範な研究を網羅的にレビューし、メタ分析の手法を用いて効果の大きさを統合的に評価している点にあります。特に、数学的推論能力に関する研究が先行研究の中で多くを占めている現状を明らかにするとともに、教育段階や地域的な偏りといった、教育現場における研究の現状を俯瞰できる点に意義があります。これにより、教育者が適切な学習モデルを選択するための基礎的なエビデンスを提供することを目指しています。",
+      "method": "研究手法として、系統的文献レビュー（SLR）とメタ分析を組み合わせています。まず、特定のキーワードを用いてGoogle Scholar等から関連論文を抽出し、あらかじめ設定した包含基準に基づいて48件の論文を選定しました。統計的な分析にあたっては、Hedgesのgを用いて効果量を算出しています。また、データの異質性を確認するためにQ値、自由度、P値、およびI二乗を用いた異質性テストを行い、その結果に基づいてランダム効果モデルを採用して統合的な効果量を算出しています。",
+      "validation": "分析の結果、発見学習モデルの適用による数学的能力への全体的な効果量は0.815となり、これは「高い効果」のカテゴリーに分類されました。また、出版年ごとの推移を見ると、2018年から2019年にかけて研究が最も多く発表されており、近年も増加傾向にあることが示されました。教育段階別では中学校での研究が最も多く、サンプルサイズについては30以上のものが支配的でした。地域別ではジャワ島での研究が最も多く、教育段階や地域による偏りがあることもデータから確認されています。",
+      "implications": "この研究は、発見学習モデルが学生の数学的能力を向上させる上で、高い効果を持つ可能性を示唆しています。特に数学的推論能力の向上において、このモデルが有効な選択肢の一つとなることが示されています。一方で、学習の効果はモデルの採用だけでなく、使用される媒体や学生の活動の質にも左右されることが指摘されています。例えば、グループ学習における自信の欠如や、学習への集中力の欠如が効果を減退させる要因となる可能性があり、教師の指導設計や適切な環境整備が重要であることも示唆されています。",
+      "nextLead": "発見学習モデルの具体的な効果をさらに深く理解するために、特定の学習媒体や具体的な活動内容がどのように能力向上に寄与するかを詳しく示した研究へと進むことが有効です。特に、デジタル環境や具体的な操作を伴う活動との組み合わせに注目することで、より実践的な指導法への知見が得られるでしょう。"
+    },
+    "nextReads": [
+      {
+        "paper": {
+          "id": "W4401931494",
+          "doi": "10.24042/ijsme.v7i2.22621",
+          "title": "Enhancing problem-solving abilities through Geogebra-assisted discovery learning model for elementary school students",
+          "authors": [
+            "Veny Afiana",
+            "Noening Andrijati"
+          ],
+          "authorCount": 2,
+          "venue": "Indonesian Journal of Science and Mathematics Education",
+          "volume": "7",
+          "issue": "2",
+          "pages": "267–280",
+          "year": "2024",
+          "citedBy": 6,
+          "url": "https://doi.org/10.24042/ijsme.v7i2.22621"
+        },
+        "reason": "本論文と主題が近い研究として、題名から選びました。内容は原論文でご確認ください。"
+      }
+    ],
+    "terms": [],
+    "links": [],
+    "intro": "発見学習モデルは、学生の数学的能力を向上させる上でどの程度効果があるのでしょうか。最新のメタ分析の結果を詳しく見てみましょう。",
+    "warnings": [
+      "論文に根拠が見つからない記述を取り除いた（1件）: 本論文で示唆された発見学習モデルの有効性を、小学校の算数における具体的なデジタル…（候補の理由が、この論文の内容を主張している）"
+    ],
+    "model": "gemma4:12b-it-qat"
+  },
+  "asOf": "2026-12-29",
+  "createdAt": "2026-12-29 10:08",
+  "figure": {
+    "target": [
+      {
+        "text": "インドネシアの教育研究/（2012-2021年）",
+        "evidence": "Articles published between 2012 and 2021"
+      },
+      {
+        "text": "選定された48件の研究",
+        "evidence": "From the search and study selection results, 48 articles were obtained."
+      },
+      {
+        "text": "分析対象の43件の研究",
+        "evidence": "From all data, it was obtained 5 studies that are biased. Thus, from 48 data collected, only 43 data which were analyzed further."
+      }
+    ],
+    "conditions": [
+      {
+        "text": "発見学習モデルの適用",
+        "evidence": "the application of discovery learning models to the mathematical abilities of students"
+      },
+      {
+        "text": "4つの数学的能力",
+        "evidence": "problem solving skills, critical thinking, understanding, and mathematical reasoning"
+      }
+    ],
+    "measures": [
+      {
+        "text": "系統的文献レビュー/（SLR）",
+        "evidence": "This study used a quantitative approach to Systematic Literature Review (SLR) with a Meta-Analysis method."
+      },
+      {
+        "text": "メタ分析によるデータ収集",
+        "evidence": "Data were collected from experimental research connected to the application of discovery learning models to the mathematical abilities of students at the elementary, junior high, and high school levels in papers indexed from 2012 to 2021."
+      }
+    ],
+    "results": [
+      {
+        "text": "ランダム効果モデルの適用",
+        "evidence": "Thus, it is obtained that the data analyzed is a random effect model."
+      },
+      {
+        "text": "統合された効果量 0.815",
+        "evidence": "Based on Table 4, the combined effect size in this meta-analysis is 0.815, which then can be categorized into the \"high effect\" category."
+      },
+      {
+        "text": "高い効果がある",
+        "evidence": "It can be stated that the application of the discovery learning model has a significant effect on students' mathematical abilities from the primary data analyzed with a high effect size."
+      }
+    ]
+  }
+}

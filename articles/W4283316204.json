@@ -1,0 +1,159 @@
+{
+  "paper": {
+    "id": "W4283316204",
+    "doi": "10.1111/cdev.13817",
+    "title": "Reading to learn? The co-development of mathematics and reading during primary school",
+    "authors": [
+      "Nicolas Hübner",
+      "Christine H. Merrell",
+      "Helen Cramman",
+      "John B. Little"
+    ],
+    "authorCount": 6,
+    "venue": "Child Development",
+    "volume": "93",
+    "issue": "6",
+    "pages": "1760–1776",
+    "year": "2022",
+    "citedBy": 50,
+    "url": "https://doi.org/10.1111/cdev.13817",
+    "license": "cc-by",
+    "pdfUrl": "https://osf.io/v8h29/download"
+  },
+  "article": {
+    "relevant": true,
+    "relevanceReason": "イギリスの小学生約35万人の縦断データを用いて、読解力と数学能力が相互に及ぼす発達的影響を潜在変化スコアモデルなどの統計手法で検証した実証研究であるため。",
+    "titleJa": "小学校段階における数学と読解力の相互発達プロセス",
+    "sections": {
+      "what": "小学校段階（5歳から12歳、1年生から6年生に相当）における読解力と数学能力がどのように相互に影響し合いながら発達するかを検証した大規模な縦断研究です。イギリスの児童355,883人（女子49%）を対象とし、最長6年間にわたる複数時点の追跡データを用いています。早期の読解力の習得がその後の数学能力の変化に与える影響や、逆に数学能力が読解力の成長に与える影響の方向性を縦断的に分析しています。",
+      "novelty": "従来の研究では読解力と数学の相互関係について混合した結果が示されており、個人内の変化と時間的に安定した個人間の違いを区別できていないという手法上の課題が指摘されていました。本研究は、約35万人という極めて大規模かつ多数の測定時点を持つサンプルに対し、個人内変化に焦点を当てた双方向潜在変化スコアモデルを適用した点で新しさがあります。また、全体スコアだけでなくサブスコアや能力層ごとの検討も行っています。",
+      "method": "児童の成長傾向を捉える潜在成長曲線モデルと、過去の達成度が他領域の能力変化にどう関連するかを捉える二変量潜在変化スコアモデル（LCSモデル）を使用しています。LCSモデルは個人内の変化と個人間の違いを分離し、時間の経過に伴う相互のカップリング係数（一方の領域が他方の変化に与える影響）を推定できます。また、発達能力（語彙や非言語能力）やテスト実施時期を共変量として制御することで、疑似相関の影響を抑えています。",
+      "validation": "モデル適合度の比較において、読解力と数学の双方向の影響を考慮したフルカップリングモデルが最も優れた適合度を示しました。分析の結果、数学の平均成長は年間0.86ポイント（効果量d = 0.65相当）であり、過去の読解力スコアが高いほどその後の数学能力の増加変化が大きい正の関連（標準化係数β = 0.24、p < .001）が確認されました。一方、過去の数学スコアが高い児童ほど読解力の増加変化は小さくなる負の関連（β = -0.06、p < .001）が示されました。",
+      "implications": "早期からの良好な読解力の習得が、その後の数学能力の発達を支える重要な基盤となる可能性が示唆されています。特に読解力が平均以上で数学が低めの児童において数学の伸びが大きい傾向が見られました。ただし、本研究は介入実験ではなく縦断的な関連を示したものであるため、読解指導を増やせば直接数学が向上すると断定することはできません。また、社会経済的背景などの変数が含まれていない点や、高等数学を扱う高学年での検証が課題として挙げられます。",
+      "nextLead": "縦断データ分析における統計モデルの選択や、読解力と数学の相互関係についての議論をより深めたい場合は、以下の関連文献を読むことが有効です。"
+    },
+    "nextReads": [
+      {
+        "paper": {
+          "id": "W1971772643",
+          "doi": "10.1037/a0038889",
+          "title": "A critique of the cross-lagged panel model",
+          "authors": [
+            "Ellen L. Hamaker",
+            "Rebecca M. Kuiper",
+            "Raoul P. P. P. Grasman"
+          ],
+          "authorCount": 3,
+          "venue": "Psychological Methods",
+          "volume": "20",
+          "issue": "1",
+          "pages": "102–116",
+          "year": "2015",
+          "citedBy": 4849,
+          "url": "https://doi.org/10.1037/a0038889"
+        },
+        "reason": "従来の交差遅延パネルモデルの問題点を指摘し、個人内変動と個人間差を分離するモデルの必要性を論じた文献です。本論文がなぜ潜在変化スコアモデルを用いたのか、その統計的手法の背景を理解するのに適しています。"
+      },
+      {
+        "paper": {
+          "id": "W4283800026",
+          "doi": "10.1007/s11618-022-01108-w",
+          "title": "Bidirectional effects between reading and mathematics development across secondary school",
+          "authors": [
+            "Timo Gnambs",
+            "Kathrin Lockl"
+          ],
+          "authorCount": 2,
+          "venue": "Zeitschrift für Erziehungswissenschaft",
+          "volume": "26",
+          "issue": "2",
+          "pages": "345–371",
+          "year": "2022",
+          "citedBy": 18,
+          "url": "https://doi.org/10.1007/s11618-022-01108-w"
+        },
+        "reason": "本論文が小学校段階を対象としたのに対し、中等教育段階における読解力と数学能力の双方向の関係を検証した研究です。発達段階の違いによって両領域の相互影響がどのように変化するかを比べる際に役立ちます。"
+      }
+    ],
+    "terms": [
+      {
+        "term": "潜在成長曲線モデル",
+        "wikiTitle": "構造方程式モデリング"
+      },
+      {
+        "term": "二変量潜在変化スコアモデル",
+        "wikiTitle": "構造方程式モデリング"
+      },
+      {
+        "term": "適合度",
+        "wikiTitle": "適合度"
+      },
+      {
+        "term": "効果量",
+        "wikiTitle": "効果量"
+      },
+      {
+        "term": "疑似相関",
+        "wikiTitle": "疑似相関"
+      }
+    ],
+    "links": [],
+    "intro": "読解力が高い児童は、その後の数学の伸びも大きいのでしょうか。約35万人の小学生の縦断データから、読解力と数学能力が相互にどう影響し合って発達するかを検証した研究を紹介します。",
+    "warnings": [
+      "Wikipedia の確認に失敗したためリンクなし: Wikipedia APIエラー(429)"
+    ],
+    "model": "gemini-3.6-flash"
+  },
+  "asOf": "2026-12-25",
+  "createdAt": "2026-12-25 10:14",
+  "figure": {
+    "target": [
+      {
+        "text": "英国の小学生/355,883名",
+        "evidence": "This paper investigates the development of reading and mathematics in a longitudinal sample of N = 355,883 students from the UK aged 5 to 12 (49% girls)."
+      },
+      {
+        "text": "小学校1〜6年生/の児童",
+        "evidence": "First, we considered a large set of N = 355,883 students from the UK education system and followed them from Grades 1 to 6."
+      }
+    ],
+    "conditions": [
+      {
+        "text": "読解力の成績/（3つの下位尺度）",
+        "evidence": "The InCAS has three reading modules that are combined to produce an overall reading score: Word Recognition, Word Decoding, and Comprehension."
+      },
+      {
+        "text": "算数の成績/（4つの領域）",
+        "evidence": "Achievement in mathematics was assessed with the InCAS general mathematics test, which included items relevant to the national curricula"
+      },
+      {
+        "text": "発達能力/（語彙・非言語能力）",
+        "evidence": "The InCAS provides an overall developed ability score that is based on a picture vocabulary test and a nonverbal ability test"
+      }
+    ],
+    "measures": [
+      {
+        "text": "InCASコンピュータ/適応型テスト",
+        "evidence": "It consists of a suite of computer-adaptive tests, including mathematics, reading, spelling, and mental arithmetic"
+      },
+      {
+        "text": "2か月単位の/測定時期の統制",
+        "evidence": "We defined 2-month assessment windows (e.g., JAN-FEB, MAR-APR) to control for the time of assessment."
+      }
+    ],
+    "results": [
+      {
+        "text": "二変量潜在変化/スコアモデルの適用",
+        "evidence": "Finally, we specified bivariate dual latent change score models for mathematics and reading (see Figure 1)."
+      },
+      {
+        "text": "読解から算数の変化/への正の予測（β=0.24）",
+        "evidence": "whereas changes in mathematics achievement were positively related to prior reading achievement (βuadj = 0.72 and βadj = 0.24, both ps < .001)."
+      },
+      {
+        "text": "算数から読解の変化/への負の予測（β=-0.06）",
+        "evidence": "Here, changes in reading achievement were negatively related to prior achievement in mathematics (βuadj = -0.27 and βadj = -0.06, both ps < .001)"
+      }
+    ]
+  }
+}

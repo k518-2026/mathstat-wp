@@ -1,0 +1,138 @@
+{
+  "paper": {
+    "id": "W2904258154",
+    "doi": "10.1007/s11858-018-01020-w",
+    "title": "Metacognition and motivation as predictors for mathematics performance of Belgian elementary school children",
+    "authors": [
+      "Annemie Desoete",
+      "Elke Baten",
+      "Vera Vercaemst",
+      "Ann De Busschere"
+    ],
+    "authorCount": 6,
+    "venue": "ZDM",
+    "volume": "51",
+    "issue": "4",
+    "pages": "667–677",
+    "year": "2018",
+    "citedBy": 50,
+    "url": "https://doi.org/10.1007/s11858-018-01020-w",
+    "license": "other-oa",
+    "pdfUrl": "https://biblio.ugent.be/publication/8624493/file/8624497.pdf"
+  },
+  "article": {
+    "relevant": true,
+    "relevanceReason": "ベルギーの小学生2,842名を対象に、メタ認知の事後予測、内発的動機づけ、および事前学力が算数の計算の正確性と流暢性に与える影響を回帰分析や多変量分散分析により統計的に分析した実証研究であるため。",
+    "titleJa": "ベルギーの小学生における数学のパフォーマンスの予測因子としてのメタ認知と動機づけ",
+    "sections": {
+      "what": "本研究は、ベルギーの小学1年生から6年生までの児童2,842名を対象に、算数のパフォーマンス（正確性と流暢性）を予測する要因を検証した実証研究です。同年の1月と6月に縦断的な追跡調査を行い、学びの「機会–傾向（O-P）モデル」に基づき、傾向要因としてのメタ認知の事後予測スキル、内発的動機づけ、および事前の算数学力が、算数の成績にどのように影響するかを分析しました。",
+      "novelty": "従来の研究の多くが単一の予測要因や横断データに依存していたのに対し、本研究は算数の能力を「正確性」と「流暢性（速度）」という異なる二つの構成要素に分け、それぞれの予測因子を比較した点に新規性があります。さらに、同じ学年の1月と6月という横断・縦断双方のデータを組み合わせて分析することで、時間の経過に伴う各傾向要因の影響力の違いや、事前学力の強固な影響を浮き彫りにしました。",
+      "method": "統計分析には線形回帰分析と多変量分散分析（MANOVA）が用いられました。同一時点（1月）のデータから事後予測の正確さや動機づけが正確性と流暢性に与える影響を調べる同時回帰分析と、1月のデータから6月の成績を予測する縦断回帰分析を実施しました。さらに、算数の成績に基づいて児童を低群・中群・高群の3群に分け、事後予測の精度や動機づけの群間差を比較検証しました。",
+      "validation": "1月時点の同時回帰分析では、メタ認知事後予測スキルが全学年で計算の正確性を有意に予測した一方、流暢性への影響は小学3・4年生に限られました。縦断分析では、1月時点の算数の正確性が6月の正確性の分散の54〜69%を説明する強力な予測因子であることが確認されました。また、算数が苦手な児童は得意な児童に比べて内発的動機づけが低く、すべての学年で自分の出来を過大評価する傾向が示されました。",
+      "implications": "本研究は、算数の指導において計算の正確性と流暢性を区別して指導・評価する重要性を示唆しています。横断データではメタ認知事後予測が成績と関連していたものの、縦断データでは過去の事前学力の影響が極めて大きく、メタ認知や動機づけの長期予測効果は限定的でした。なお、本研究の動機づけ測定は単一の質問項目によるものであり、より多角的な尺度を用いた検証が今後の課題として挙げられています。",
+      "nextLead": "算数・数学教育におけるメタ認知や動機づけの影響をより深く理解するために、関連する後続の研究や理論的枠組みへと読み進めることが推奨されます。"
+    },
+    "nextReads": [
+      {
+        "paper": {
+          "id": "W2948261018",
+          "doi": "10.1007/s11858-019-01060-w",
+          "title": "Metacognition and mathematics education: an overview",
+          "authors": [
+            "Annemie Desoete",
+            "Brigitte De Craene"
+          ],
+          "authorCount": 2,
+          "venue": "ZDM",
+          "volume": "51",
+          "issue": "4",
+          "pages": "565–575",
+          "year": "2019",
+          "citedBy": 179,
+          "url": "https://doi.org/10.1007/s11858-019-01060-w"
+        },
+        "reason": "数学教育におけるメタ認知研究の全体像や動向を整理した総説であり、本研究の位置づけや今後の課題を俯瞰的に理解するのに役立つため。"
+      },
+      {
+        "paper": {
+          "id": "W2995110658",
+          "doi": "10.1037/edu0000444",
+          "title": "How can the blow of math difficulty on elementary school children’s motivational, cognitive, and affective experiences be dampened? The critical role of autonomy-supportive instructions",
+          "authors": [
+            "Elke Baten",
+            "Maarten Vansteenkiste",
+            "Gert‐Jan De Muynck",
+            "Eline De Poortere"
+          ],
+          "authorCount": 5,
+          "venue": "Journal of Educational Psychology",
+          "volume": "112",
+          "issue": "8",
+          "pages": "1490–1505",
+          "year": "2020",
+          "citedBy": 75,
+          "url": "https://doi.org/10.1037/edu0000444"
+        },
+        "reason": "小学生の算数における難しさが動機づけや認知に与える影響と自律性支援の役割を調べており、本研究の動機づけに関する知見を深めるのに適しているため。"
+      }
+    ],
+    "terms": [
+      {
+        "term": "MANOVA",
+        "wikiTitle": "多変量分散分析"
+      }
+    ],
+    "links": [],
+    "intro": "算数の計算速度と正確さは同じ力なのでしょうか。ベルギーの小学生2842人を調査した研究から、メタ認知や動機づけが計算の精度とスピードに与える異なる影響が判明しました。",
+    "warnings": [],
+    "model": "gemini-3.5-flash"
+  },
+  "asOf": "2026-12-25",
+  "createdAt": "2026-12-25 10:17",
+  "figure": {
+    "target": [
+      {
+        "text": "ベルギーの小1〜6児童/2,842名",
+        "evidence": "of children (n = 2842; 52% boys) participated in the crosssectional part of this study, and Grade 1 till 6 students were tested in January 2017."
+      },
+      {
+        "text": "追跡調査参加者/1,903名",
+        "evidence": "only 1903 children agreed to participate in this follow-up, and were tested twice (in January and in June of the same year)."
+      }
+    ],
+    "conditions": [
+      {
+        "text": "予測変数/（後予測・動機・事前力）",
+        "evidence": "we investigate the role of metacognitive postdiction skills, intrinsic motivation and prior proficiency in mathematics as Propensity factors"
+      },
+      {
+        "text": "成果変数/（数学の正確性・流暢性）",
+        "evidence": "The study revealed overlapping yet different predictors for mathematical accuracy and fluency"
+      }
+    ],
+    "measures": [
+      {
+        "text": "数学性能の/PCテスト（1月・6月）",
+        "evidence": "Mathematical performance was tested (in January and June) through a computerized test (Baudonck et al. 2006)."
+      },
+      {
+        "text": "メタ認知・動機づけ/PC自己報告",
+        "evidence": "Metacognition was assessed (in January and in June) through computerized self-reports."
+      }
+    ],
+    "results": [
+      {
+        "text": "線形回帰と/多変量分散分析",
+        "evidence": "Since the assumptions for parametric testing were met, linear regressions and a Multivariate Analyses of Variance (MANOVA) were carried out."
+      },
+      {
+        "text": "6月正確性の/説明率54%〜69%",
+        "evidence": "There is an explained variance between 54% (Grade 1) and 69% (Grade 3) for mathematical accuracy"
+      },
+      {
+        "text": "6月流暢性の/説明率7%〜19%",
+        "evidence": "and between 7% (Grade 4) and 19% (Grade 2) for mathematical fluency."
+      }
+    ]
+  }
+}
