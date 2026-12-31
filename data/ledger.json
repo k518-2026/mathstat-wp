@@ -3314,6 +3314,78 @@
       "note": "PDF を取得できない",
       "checkedAt": "2026-12-29 10:09",
       "via": "pc"
+    },
+    "W4281861345": {
+      "doi": "10.1111/bjdp.12423",
+      "title": "Boy's math performance, compared to girls', jumps at age 6 (in the ELFE 's data at least)",
+      "citedBy": 48,
+      "year": "2022",
+      "status": "skipped",
+      "note": "PDF を取得できない",
+      "checkedAt": "2027-01-01 02:31",
+      "via": "pc"
+    },
+    "W3183109638": {
+      "doi": "10.24042/tadris.v6i1.7288",
+      "title": "The Effect of Quizizz and Learning Independence on Mathematics Learning Outcomes",
+      "citedBy": 48,
+      "year": "2021",
+      "status": "skipped",
+      "note": "PDF を取得できない",
+      "checkedAt": "2027-01-01 02:31",
+      "via": "pc"
+    },
+    "W3146001091": {
+      "doi": "10.18178/ijiet.2021.11.5.1517",
+      "title": "A Sequential Explanatory Investigation of TPACK: Malaysian Science Teachers‟ Survey and Perspective",
+      "citedBy": 48,
+      "year": "2021",
+      "status": "skipped",
+      "note": "テーマ外: 算数・数学の学習が対象ではない（Ollama gemma4:12b-it-qat の判定）",
+      "checkedAt": "2027-01-01 02:33",
+      "via": "pc"
+    },
+    "W2999895174": {
+      "doi": "10.3389/fpsyg.2019.02888",
+      "title": "Persistent Effects of Musical Training on Mathematical Skills of Children With Developmental Dyscalculia",
+      "citedBy": 48,
+      "year": "2020",
+      "status": "ready",
+      "titleJa": "計算障害を持つ子供の数学スキルに対する音楽トレーニングの持続的な効果",
+      "model": "gemma4:12b-it-qat",
+      "createdAt": "2027-01-01 02:34",
+      "note": ""
+    },
+    "W2946864962": {
+      "doi": "10.30926/ecnuroe2018010301",
+      "title": "Students’ Mathematical Reasoning, Communication, and Language Representations: A Video-Narrative Analysis",
+      "citedBy": 48,
+      "year": "2018",
+      "status": "skipped",
+      "note": "PDF を取得できない",
+      "checkedAt": "2027-01-01 02:37",
+      "via": "pc"
+    },
+    "W7118506942": {
+      "doi": "10.1080/2331186x.2025.2612395",
+      "title": "Influence of ethnomathematics-based instruction on students’ attitudes, participation, and cultural connections in mathematics learning in Ghana",
+      "citedBy": 47,
+      "year": "2026",
+      "status": "skipped",
+      "note": "PDF を取得できない",
+      "checkedAt": "2027-01-01 02:37",
+      "via": "pc"
+    },
+    "W4380987447": {
+      "doi": "10.30998/formatif.v13i1.15205",
+      "title": "Comparison of Problem-Based Learning and Discovery Learning To Improve Students' Mathematical Critical Thinking Skills",
+      "citedBy": 47,
+      "year": "2023",
+      "status": "ready",
+      "titleJa": "生徒の数学的批判的思考力を向上させるための問題解決型学習と発見学習の比較",
+      "model": "gemma4:12b-it-qat",
+      "createdAt": "2027-01-01 02:38",
+      "note": "Wikipedia の確認に失敗したためリンクなし: Wikipedia APIエラー(429)"
     }
   }
 }

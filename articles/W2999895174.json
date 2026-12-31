@@ -1,0 +1,134 @@
+{
+  "paper": {
+    "id": "W2999895174",
+    "doi": "10.3389/fpsyg.2019.02888",
+    "title": "Persistent Effects of Musical Training on Mathematical Skills of Children With Developmental Dyscalculia",
+    "authors": [
+      "Fabiana Silva Ribeiro",
+      "Flavia Heloisa Santos"
+    ],
+    "authorCount": 2,
+    "venue": "Frontiers in Psychology",
+    "volume": "10",
+    "issue": "",
+    "pages": "2888",
+    "year": "2020",
+    "citedBy": 48,
+    "url": "https://doi.org/10.3389/fpsyg.2019.02888",
+    "license": "cc-by",
+    "pdfUrl": "https://www.frontiersin.org/articles/10.3389/fpsyg.2019.02888/pdf"
+  },
+  "article": {
+    "relevant": true,
+    "relevanceReason": "算数・数学の学習を対象にした量的研究（Ollama gemma4:12b-it-qat の判定）",
+    "titleJa": "計算障害を持つ子供の数学スキルに対する音楽トレーニングの持続的な効果",
+    "sections": {
+      "what": "この研究は、発達性計算障害（DD）を持つ子供と、典型的な発達を遂げた子供（TD）の2つのグループを対象に、音楽トレーニング（MT）が数値認知能力や抽象的な視覚的推論に与える影響を調査したものです。ブラジルの地方の公立学校に通う小学3年生（約8歳）の子供40名を対象としており、DDグループは22名、TDグループは22名で構成されています。研究の目的は、音楽教育が算数の学習において補完的な支援策として機能するかどうかを、長期的な視点から明らかにすることにあります。",
+      "novelty": "音楽と認知機能の関連については先行研究が存在しますが、計算障害という特定の学習障害に対する音楽トレーニングの効果、特にその持続性を調査した縦断的研究は非常に少ないのが現状です。本研究は、臨床的な診断基準に基づいたサンプルを用い、介入後10ヶ月という長期的なフォローアップ調査を含んでいる点が特徴です。また、高価な楽器を必要としない、身体や歌を用いた「有機的な」音楽トレーニングを用いることで、経済的に恵まれない環境でも適用可能な支援策を模索している点に重要性があります。",
+      "method": "統計手法として、グループ間の比較と時間の経過による変化を同時に評価するため、混合デザインを用いた分析が行われました。具体的には、抽象的視覚的推論、指の記憶、および数値認知能力の各指標について、2（グループ：DDとTD）× 4（測定時点：ベースライン、中間、事後、フォローアップ）の反復測定分散分析（ANOVA）および多変量分散分析（MANOVA）が実施されました。これにより、特定の能力における変化が、単なる時間の経過によるものか、あるいは介入によるものかを統計的に識別できる構成となっています。",
+      "validation": "分析の結果、DDグループにおいてのみ、数値の生成、数値の理解、および計算の項目で有意な変化が確認されました。特に数値の生成については、中間テスト時点でベースラインより有意に改善し、その効果は10ヶ月後のフォローアップ時まで持続していることが示されました。一方で、抽象的な視覚的推論については、両グループ間で有意な変化は見られませんでした。また、事後評価の自己申告では、DDグループの子供の多くが、音楽トレーニングによって算数の学習や記憶能力が向上したと自覚していることが示唆されました。",
+      "implications": "本研究の結果は、音楽トレーニングが計算障害を持つ子供の数値認知能力を補完する有用なツールとなる可能性を示唆しています。特に数値の理解や生成において持続的な効果が見られたことは、基礎的な数概念の構築に寄与する可能性があります。ただし、計算能力の改善は依然として課題として残っており、より長期的な介入が必要かもしれません。また、視覚的推論には効果が見られなかったことから、音楽のどの要素がどの認知機能に寄与するのかについては、さらなる詳細な検討が必要な点として残されています。",
+      "nextLead": "本研究では、音楽が数値認知の基礎的な構成要素に与える影響を明らかにしました。今後は、こうした認知的な基礎が、より複雑な数学的思考や、より広範な知能の構成要素とどのように結びついているのかを深く理解するために、数学的障害の神経心理学的側面や、より広い認知メカニズムの枠組みから検討を進めることが有効です。"
+    },
+    "nextReads": [
+      {
+        "paper": {
+          "id": "W1977651424",
+          "doi": "10.1037/0033-2909.114.2.345",
+          "title": "Mathematical disabilities: Cognitive, neuropsychological, and genetic components",
+          "authors": [
+            "David C. Geary"
+          ],
+          "authorCount": 1,
+          "venue": "Psychological Bulletin",
+          "volume": "114",
+          "issue": "2",
+          "pages": "345–362",
+          "year": "1993",
+          "citedBy": 1406,
+          "url": "https://doi.org/10.1037/0033-2909.114.2.345"
+        },
+        "reason": "本論文で扱った計算障害の認知的な側面や神経心理学的な構成要素について、より包括的な背景知識を得るために有用な文献です。"
+      },
+      {
+        "paper": {
+          "id": "W4280567969",
+          "doi": "10.3390/brainsci12050653",
+          "title": "Discerning Developmental Dyscalculia and Neurodevelopmental Models of Numerical Cognition in a Disadvantaged Educational Context",
+          "authors": [
+            "Flavia Heloisa Santos",
+            "Fabiana Silva Ribeiro",
+            "Ana Luiza Dias-Piovezana",
+            "Caterina Primi"
+          ],
+          "authorCount": 6,
+          "venue": "Brain Sciences",
+          "volume": "12",
+          "issue": "5",
+          "pages": "653",
+          "year": "2022",
+          "citedBy": 37,
+          "url": "https://doi.org/10.3390/brainsci12050653"
+        },
+        "reason": "本論文を引用している後続研究であり、より困難な教育環境における計算障害の診断と介入に関する最新の知見を補完できます。"
+      }
+    ],
+    "terms": [],
+    "links": [],
+    "intro": "計算障害を持つ子供への支援として、音楽トレーニングは有効な手段になるでしょうか。最新の縦断的研究から、その持続的な効果と可能性を探ります。",
+    "warnings": [],
+    "model": "gemma4:12b-it-qat"
+  },
+  "asOf": "2027-01-01",
+  "createdAt": "2027-01-01 02:34",
+  "figure": {
+    "target": [
+      {
+        "text": "ブラジルの公立学校/児童",
+        "evidence": "The participants were selected from a total cohort of 407 students enrolled in the 3rd school year of four different public schools in the countryside of São Paulo State, in Brazil."
+      }
+    ],
+    "conditions": [
+      {
+        "text": "DD群とTD群",
+        "evidence": "the design of the study comprised the two groups of DD and TD children (between-subjects factor)"
+      },
+      {
+        "text": "音楽トレーニング/MT",
+        "evidence": "which received the same treatment over time (within-subjects factor)."
+      },
+      {
+        "text": "数値認知/抽象的視覚的推論",
+        "evidence": "the between-groups comparison tested for effects of the MT in children with DD compared to children with TD in measures of numerical cognition and abstract visual reasoning"
+      }
+    ],
+    "measures": [
+      {
+        "text": "選別と診断の手順",
+        "evidence": "The DD was indicated by a cut-oﬀ value of <9 points in the arithmetic’s subtest of SAT (Stein, 1994), which means a substantial delay according to the criterion for the diagnosis of DD by the International Classification of Diseases (ICD10, F81.2; World Health Organization [WHO], 2018)."
+      },
+      {
+        "text": "音楽トレーニング/MTの実施",
+        "evidence": "The MT was conducted with five mixed (DD and TD) and balanced (age and gender) training classes once a week for 60 min (two classes with n = 8, two classes with n = 9, and one class with n = 10)."
+      },
+      {
+        "text": "4つの時点での測定",
+        "evidence": "Numerical cognition measurement was carried out at four different time points: Baseline (pre-MT assessment), mid-test (after 7 weeks of MT), post-test (after 14 weeks of MT), and follow-up (10 weeks after the end of MT)."
+      }
+    ],
+    "results": [
+      {
+        "text": "DD群における数値認知/改善",
+        "evidence": "Significant interactions were found between time and group for numerical cognition performance, in which the DD group showed higher scores in number comprehension, number production at mid-test, and calculation at post-test compared to baseline."
+      },
+      {
+        "text": "DD群の効果の持続",
+        "evidence": "A key finding was that number production, number comprehension, and calculation effects were time-resistant for the DD group since changes remained on follow-up."
+      },
+      {
+        "text": "抽象的視覚的推論/有意な変化なし",
+        "evidence": "Moreover, no significant differences over time were found for abstract visual reasoning for both groups."
+      }
+    ]
+  }
+}

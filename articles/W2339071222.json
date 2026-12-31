@@ -81,5 +81,51 @@
     "model": "gemma4:12b-it-qat"
   },
   "asOf": "2026-12-29",
-  "createdAt": "2026-12-29 10:05"
+  "createdAt": "2026-12-29 10:05",
+  "figure": {
+    "target": [
+      {
+        "text": "トルコの国立大学/数学科の1年生 97名",
+        "evidence": "The sample of the research is the 97 first-year students from the department of mathematics in a state university."
+      },
+      {
+        "text": "女子57名/男子40名",
+        "evidence": "Of the 97 students, 57 were females and 40 were males."
+      }
+    ],
+    "conditions": [
+      {
+        "text": "メタ認知意識/と数学の問題解決レベル",
+        "evidence": "the relationship between the metacognitive awareness of university students and their solutions to the similar mathematical problem types."
+      },
+      {
+        "text": "ルーチン問題/と非ルーチン問題",
+        "evidence": "problem solving levels regarding routine and non-routine problems."
+      }
+    ],
+    "measures": [
+      {
+        "text": "メタ認知意識調査/（BFE）",
+        "evidence": "The Metacognitive Awareness Inventory, which was developed by Scraw and Dennison (1994) and translated into Turkish by Akın, Çetin and Abacı (2007), was used in order to determine the university students’ levels of metacognitive awareness."
+      },
+      {
+        "text": "数学の問題タイプテスト/（MPT）",
+        "evidence": "The MPT test was one developed by Yildirim (2010) to see what mathematical problem types the students can solve."
+      }
+    ],
+    "results": [
+      {
+        "text": "メタ認知意識/と問題解決の正の相関",
+        "evidence": "There was a positive relation between levels of metacognitive awareness and solving mathematical problem types (r= 0.673, p<.01)."
+      },
+      {
+        "text": "ルーチン問題/の特定の種類で有意差なし",
+        "evidence": "No significant differences between the students with different levels of metacognitive awareness was found for “Separation” [F(2-94)= .93, p> .01] , “Combining” [F(2-94)= 2.88, p< .01], and “Multiplication” [F(2-94)= 4.27, p>.01] problem types."
+      },
+      {
+        "text": "メタ認知意識/が問題解決の45%の分散を説明",
+        "evidence": "The results of the regression indicated that metacognitive awareness significantly predicted problem solving levels and both predictors explained 45% of the total variance."
+      }
+    ]
+  }
 }

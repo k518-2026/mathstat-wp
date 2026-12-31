@@ -1,0 +1,131 @@
+{
+  "paper": {
+    "id": "W4380987447",
+    "doi": "10.30998/formatif.v13i1.15205",
+    "title": "Comparison of Problem-Based Learning and Discovery Learning To Improve Students' Mathematical Critical Thinking Skills",
+    "authors": [
+      "Anderson Leonardo Palinussa",
+      "Johanis Stefanus Lakusa",
+      "La Moma"
+    ],
+    "authorCount": 3,
+    "venue": "Formatif: Jurnal Ilmiah Pendidikan MIPA",
+    "volume": "13",
+    "issue": "1",
+    "pages": "",
+    "year": "2023",
+    "citedBy": 47,
+    "url": "https://doi.org/10.30998/formatif.v13i1.15205",
+    "license": "cc-by-nc-nd",
+    "pdfUrl": "https://journal.lppmunindra.ac.id/index.php/Formatif/article/download/15205/5652"
+  },
+  "article": {
+    "relevant": true,
+    "relevanceReason": "算数・数学の学習を対象にした量的研究（Ollama gemma4:12b-it-qat の判定）",
+    "titleJa": "生徒の数学的批判的思考力を向上させるための問題解決型学習と発見学習の比較",
+    "sections": {
+      "what": "この研究は、数学の学習において生徒の批判的思考力を形成・向上させるための効果的な学習モデルを分析することを目的としています。インドネシアの公立高校の11年生を対象に、問題解決型学習（PBL）と発見学習（DL）の2つのモデルが、生徒の数学的批判的思考力の向上にどのような違いをもたらすかを調査しました。調査では、生徒の初期の数学的能力（EMA）を高い、中間、低いの3つのカテゴリーに分類して分析を行っています。",
+      "novelty": "数学教育において、批判的思考力は前提の検討や証拠の評価、結論の判断を含む重要なスキルとして認識されています。本研究は、2013年カリキュラムで重視される科学的アプローチに基づいた2つの主要な革新的学習モデル（PBLとDL）を直接比較した点に特徴があります。特に、生徒の初期の数学的能力という要因を考慮に入れ、学習モデルの効果を多角的に評価しようとしている点が重要です。",
+      "method": "研究手法として、準実験デザインを用いた2×3の要因計画を採用しています。独立変数は学習モデル（PBLとDL）と初期の数学的能力（高・中・低）の2つであり、統計手法には二元配置分散分析を用いました。データ収集には、Facioneの指標に基づく「解釈」「分析」「評価」「推論」の4つの指標を含む記述的な質問形式のテストを使用しています。また、学習の進歩を測定するために、事前テストと事後テストの結果から算出される獲得指数（N-Gain）を用いて分析を行いました。",
+      "validation": "分析の結果、学習モデルによる数学的批判的思考力の向上の違いについては、有意水準0.05において有意差は認められませんでした（p=0.770）。しかし、初期の数学的能力（EMA）による違いについては有意な差が認められました（p=0.005）。グラフの分析では、高い初期能力を持つ生徒においてPBLモデルの獲得指数がDLモデルを上回る傾向が見られ、逆に中・低レベルの初期能力を持つ生徒ではDLモデルの方が高い獲得指数を示す傾向が示唆されています。",
+      "implications": "本研究は、PBLとDLのどちらのモデルも数学的批判的思考力の向上に寄与する可能性を示唆しています。一方で、生徒の初期能力によって学習モデルの適性が異なる可能性についても触れています。特にPBLは、現実的な問題を通じて高いレベルの思考を促す効果がある一方で、DLも特定の能力層において有効である可能性が示されています。教師は生徒の初期能力を把握した上で、適切なモデルを選択することが重要である可能性を論文は示唆しています。",
+      "nextLead": "次に、より具体的な学習環境や技術の導入が批判的思考力に与える影響、あるいは特定の教育理論が認知的な達成度をどのように改善するかという視点で進むと、より深い知見が得られるでしょう。"
+    },
+    "nextReads": [
+      {
+        "paper": {
+          "id": "W2755774768",
+          "doi": "10.12973/ejmste/76959",
+          "title": "How Does Realistic Mathematics Education (RME) Improve Students’ Mathematics Cognitive Achievement?",
+          "authors": [
+            "John Rafafy Batlolona",
+            "Theresia Laurens",
+            "Florence Adolfina Batlolona",
+            "Marleny Leasa"
+          ],
+          "authorCount": 4,
+          "venue": "Eurasia Journal of Mathematics, Science and Technology Education",
+          "volume": "14",
+          "issue": "2",
+          "pages": "569–578",
+          "year": "2017",
+          "citedBy": 607,
+          "url": "https://doi.org/10.12973/ejmste/76959"
+        },
+        "reason": "本研究で扱った批判的思考力の向上と関連する、現実的な数学教育（RME）が数学的な認知達成に与える影響について、より理論的な背景を補完するのに役立ちます。"
+      },
+      {
+        "paper": {
+          "id": "W3042089948",
+          "doi": "10.1007/s10798-020-09608-8",
+          "title": "T/E design based learning: assessing student critical thinking and problem solving abilities",
+          "authors": [
+            "Susheela Shanta",
+            "John G. Wells"
+          ],
+          "authorCount": 2,
+          "venue": "International Journal of Technology and Design Education",
+          "volume": "32",
+          "issue": "1",
+          "pages": "267–285",
+          "year": "2020",
+          "citedBy": 285,
+          "url": "https://doi.org/10.1007/s10798-020-09608-8"
+        },
+        "reason": "本研究の分析対象である批判的思考力と問題解決能力を評価する枠組みについて、別のデザインに基づいた評価手法を比較する際に参考になります。"
+      }
+    ],
+    "terms": [
+      {
+        "term": "N-Gain",
+        "wikiTitle": "獲得指数"
+      }
+    ],
+    "links": [],
+    "intro": "問題解決型学習と発見学習、どちらが数学の思考力を高めるのか？生徒の初期能力との関係を含めた比較研究を紹介します。",
+    "warnings": [
+      "Wikipedia の確認に失敗したためリンクなし: Wikipedia APIエラー(429)"
+    ],
+    "model": "gemma4:12b-it-qat"
+  },
+  "asOf": "2027-01-01",
+  "createdAt": "2027-01-01 02:38",
+  "figure": {
+    "target": [
+      {
+        "text": "インドネシア/公立高校6校",
+        "evidence": "This research took place at Public Senior High School 6 Ambon, Amahusu."
+      }
+    ],
+    "conditions": [
+      {
+        "text": "初期の数学能力/EMA",
+        "evidence": "Initial Mathematical Ability /EMA (B)"
+      }
+    ],
+    "measures": [
+      {
+        "text": "準実験/2x3要因デザイン",
+        "evidence": "The type of research used was quasi-experimental. The research design used was a 2 x 3 factorial design with a two-way analysis of variance (Two Way Anova) technique."
+      },
+      {
+        "text": "事前テスト/事後テスト",
+        "evidence": "To find out the amount of the increase in students' mathematical critical thinking skills, and analysis was carried out on the results of the pretest and posttest."
+      }
+    ],
+    "results": [
+      {
+        "text": "学習モデル/有意差なし",
+        "evidence": "the value of Sig. for both experimental classes of 0.770 is greater than the value of = 0.05. It means that H0 is accepted and H1 is rejected or it can be said that there is no difference in increasing mathematical critical thinking skills of students who learn by using the PBL learning model and those who learn by using the DL learning model."
+      },
+      {
+        "text": "初期能力/有意な差あり",
+        "evidence": "the value of Sig. for EMA, 0.005, is smaller than the value of = 0.05. It means that H0 is rejected and H1 is accepted, or it can be said that there is a difference in the increase in mathematical critical thinking skills of students who have high, medium, and low initial abilities."
+      },
+      {
+        "text": "交互作用/95%の影響",
+        "evidence": "the value of Sig. for class and EMA of 0.050. It means the same as the value of = 0.05. This means that the learning model and the initial mathematical ability of students are believed to be 95 percent able to affect the improvement of students' mathematical critical thinking skills."
+      }
+    ]
+  }
+}
